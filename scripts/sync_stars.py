@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync Theblackcat98's GitHub stars into data/stars.json and README.md.
+"""Sync Theblackcat98's GitHub stars into data/stars.json and CATALOG.md.
 
 Runs in GitHub Actions (daily) and locally. Stdlib only.
 
@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 STARS_JSON = os.path.join(DATA_DIR, "stars.json")
 CATEGORIES_JSON = os.path.join(DATA_DIR, "categories.json")
-README = os.path.join(ROOT, "README.md")
+CATALOG = os.path.join(ROOT, "CATALOG.md")
 
 START_MARKER = "<!-- STARS:START -->"
 END_MARKER = "<!-- STARS:END -->"
@@ -166,13 +166,13 @@ def main():
 
     body = "\n".join(lines)
 
-    with open(README) as f:
-        readme = f.read()
-    start = readme.index(START_MARKER) + len(START_MARKER)
-    end = readme.index(END_MARKER)
-    new_readme = readme[:start] + "\n" + body + readme[end:]
-    with open(README, "w") as f:
-        f.write(new_readme)
+    with open(CATALOG, encoding="utf-8") as f:
+        catalog = f.read()
+    start = catalog.index(START_MARKER) + len(START_MARKER)
+    end = catalog.index(END_MARKER)
+    new_catalog = catalog[:start] + "\n" + body + catalog[end:]
+    with open(CATALOG, "w", encoding="utf-8") as f:
+        f.write(new_catalog)
 
     print(f"synced {len(stars)} stars across {len(order)} categories")
 
