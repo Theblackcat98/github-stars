@@ -12,7 +12,7 @@ September 2026 categorization pass land in
 Raw data lives in [`data/stars.json`](data/stars.json).
 
 <!-- STARS:START -->
-**1091 repositories** · last synced 2026-12-20 17:32 UTC
+**1094 repositories** · last synced 2026-12-21 21:21 UTC
 
 ## Categories
 
@@ -24,7 +24,7 @@ Click a category to jump to it, then expand its section to see the repos.
 - [Awesome lists (32)](#awesome-lists)
 - [Web dev (72)](#web-dev)
 - [Dev tools & editors (129)](#dev-tools--editors)
-- [Other (106)](#other)
+- [Other (105)](#other)
 - [CLI & terminal tools (169)](#cli--terminal-tools)
 - [Data & search (30)](#data--search)
 - [Local LLMs & inference (42)](#local-llms--inference)
@@ -37,7 +37,7 @@ Click a category to jump to it, then expand its section to see the repos.
 - [Music & media (29)](#music--media)
 - [Keyboards & hardware (15)](#keyboards--hardware)
 - [Agent skills (19)](#agent-skills)
-- [Uncategorized (185)](#uncategorized)
+- [Uncategorized (189)](#uncategorized)
 
 [↑ Back to top](#categories)
 
@@ -47,70 +47,70 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater) | 20701 | 1083 | Rust | 2024-08-02 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device. |
+| [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater) | 20706 | 1084 | Rust | 2024-08-02 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device. |
 | [Aliucord/Aliucord](https://github.com/Aliucord/Aliucord) | 4961 | 236 | Kotlin | 2026-12-15 | A mod for the Discord Android App |
 | [AndnixSH/APKToolGUI](https://github.com/AndnixSH/APKToolGUI) (fork) | 1426 | 169 | C# | 2026-12-12 | GUI for apktool, signapk, zipalign and baksmali utilities. |
 | [Andrewcpu/EnableTaskbar](https://github.com/Andrewcpu/EnableTaskbar) | 9 | 2 | Java | 2023-03-06 | Lsposed module to enable the Android 13 taskbar on mobile devices without modifying launcher grid size. |
-| [android/nowinandroid](https://github.com/android/nowinandroid) | 22220 | 4753 | Kotlin | 2026-12-20 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
-| [android/skills](https://github.com/android/skills) | 11085 | 756 | Kotlin | 2026-12-17 |  |
-| [APKLab/APKLab](https://github.com/APKLab/APKLab) | 4099 | 351 | TypeScript | 2026-07-16 | Android Reverse-Engineering Workbench for VS Code |
+| [android/nowinandroid](https://github.com/android/nowinandroid) | 22222 | 4754 | Kotlin | 2026-12-21 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
+| [android/skills](https://github.com/android/skills) | 11093 | 756 | Kotlin | 2026-12-17 |  |
+| [APKLab/APKLab](https://github.com/APKLab/APKLab) | 4102 | 351 | TypeScript | 2026-07-16 | Android Reverse-Engineering Workbench for VS Code |
 | [chindaronit/Flux](https://github.com/chindaronit/Flux) | 364 | 21 | Kotlin | 2026-10-25 | Flux is an open-source Android app built around flexible workspaces and customizable spaces—enabling you to organize notes, journals, tasks, events, and more, while adapting to your own systems as it evolves. |
-| [chrisbanes/skills](https://github.com/chrisbanes/skills) | 1203 | 66 | Python | 2026-12-20 | Skills for Kotlin, Jetpack Compose, and Android development |
+| [chrisbanes/skills](https://github.com/chrisbanes/skills) | 1205 | 66 | Python | 2026-12-21 | Skills for Kotlin, Jetpack Compose, and Android development |
 | [coreply/cooperate](https://github.com/coreply/cooperate) (fork) | 22 | 1 | Kotlin | 2026-01-19 | Cooperate is an open-source Android app giving large language models (LLMs) the ability to interact with Android apps. |
-| [dessalines/thumb-key](https://github.com/dessalines/thumb-key) | 1612 | 351 | Kotlin | 2026-12-19 | A privacy-conscious Android keyboard made for your thumbs |
-| [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) 🗄️ | 86106 | 9602 |  | 2024-07-29 | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: |
-| [dstark5/Openlib](https://github.com/dstark5/Openlib) | 2554 | 138 | Dart | 2026-01-18 | An Open source app to download and read books from shadow library (Anna’s Archive) |
-| [dwisiswant0/apkleaks](https://github.com/dwisiswant0/apkleaks) | 6426 | 608 | Python | 2025-08-20 | Scanning APK file for URIs, endpoints & secrets. |
-| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | 3706 | 264 | Kotlin | 2026-12-18 | An application to write OS images to USB drives and more, on Android, no root required. |
+| [dessalines/thumb-key](https://github.com/dessalines/thumb-key) | 1615 | 351 | Kotlin | 2026-12-20 | A privacy-conscious Android keyboard made for your thumbs |
+| [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) 🗄️ | 86123 | 9602 |  | 2024-07-29 | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: |
+| [dstark5/Openlib](https://github.com/dstark5/Openlib) | 2558 | 138 | Dart | 2026-01-18 | An Open source app to download and read books from shadow library (Anna’s Archive) |
+| [dwisiswant0/apkleaks](https://github.com/dwisiswant0/apkleaks) | 6430 | 608 | Python | 2025-08-20 | Scanning APK file for URIs, endpoints & secrets. |
+| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | 3707 | 264 | Kotlin | 2026-12-18 | An application to write OS images to USB drives and more, on Android, no root required. |
 | [ev-flow/quark-engine](https://github.com/ev-flow/quark-engine) | 1758 | 222 | Python | 2026-12-17 |  |
-| [f1xpl/openauto](https://github.com/f1xpl/openauto) | 2956 | 547 | C++ | 2024-12-12 | AndroidAuto headunit emulator |
-| [foobnix/LibreraReader](https://github.com/foobnix/LibreraReader) | 5169 | 491 | C | 2026-12-16 | Book Reader for Android |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158662 | 14505 | C | 2026-12-20 | Display and control your Android device |
-| [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4597 | 460 | Dart | 2026-12-19 | Unlock the full potential of music: Stream effortlessly with one app! |
-| [google/material-design-icons](https://github.com/google/material-design-icons) | 54542 | 9740 |  | 2026-10-23 | Material Design icons by Google (Material Symbols) |
-| [hyprwm/hyprpicker](https://github.com/hyprwm/hyprpicker) | 1154 | 65 | C++ | 2026-12-16 | A wlroots-compatible Wayland color picker that does not suck. |
-| [iamr0s/AndroidAccounts](https://github.com/iamr0s/AndroidAccounts) | 365 | 8 | Kotlin | 2023-07-19 |  |
-| [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27663 | 4312 | Java | 2026-12-14 | A tool for reverse engineering Android apk files |
-| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 22874 | 767 | Dart | 2026-12-18 | Get Android app updates straight from the source. |
-| [Julow/Unexpected-Keyboard](https://github.com/Julow/Unexpected-Keyboard) | 3421 | 442 | Java | 2026-12-20 | A lightweight keyboard for Android |
-| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31809 | 1677 | Kotlin | 2026-11-25 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
+| [f1xpl/openauto](https://github.com/f1xpl/openauto) | 2955 | 547 | C++ | 2024-12-12 | AndroidAuto headunit emulator |
+| [foobnix/LibreraReader](https://github.com/foobnix/LibreraReader) | 5175 | 492 | C | 2026-12-20 | Book Reader for Android |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 158771 | 14515 | C | 2026-12-21 | Display and control your Android device |
+| [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4599 | 463 | Dart | 2026-12-19 | Unlock the full potential of music: Stream effortlessly with one app! |
+| [google/material-design-icons](https://github.com/google/material-design-icons) | 54543 | 9738 |  | 2026-10-23 | Material Design icons by Google (Material Symbols) |
+| [hyprwm/hyprpicker](https://github.com/hyprwm/hyprpicker) | 1155 | 65 | C++ | 2026-12-16 | A wlroots-compatible Wayland color picker that does not suck. |
+| [iamr0s/AndroidAccounts](https://github.com/iamr0s/AndroidAccounts) | 367 | 8 | Kotlin | 2023-07-19 |  |
+| [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27678 | 4316 | Java | 2026-12-21 | A tool for reverse engineering Android apk files |
+| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 22921 | 771 | Dart | 2026-12-18 | Get Android app updates straight from the source. |
+| [Julow/Unexpected-Keyboard](https://github.com/Julow/Unexpected-Keyboard) | 3420 | 440 | Java | 2026-12-21 | A lightweight keyboard for Android |
+| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31851 | 1678 | Kotlin | 2026-11-25 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
 | [kefir500/apk-editor-studio](https://github.com/kefir500/apk-editor-studio) | 1727 | 209 | C++ | 2025-01-19 | Powerful yet easy to use APK editor for PC and Mac. |
-| [koreader/koreader](https://github.com/koreader/koreader) | 31933 | 2118 | Lua | 2026-12-20 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices |
-| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | 1185 | 48 | Shell | 2026-12-08 | A collection of AI agent skills useful for projects using Kotlin language |
+| [koreader/koreader](https://github.com/koreader/koreader) | 31962 | 2120 | Lua | 2026-12-21 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | 1186 | 48 | Shell | 2026-12-08 | A collection of AI agent skills useful for projects using Kotlin language |
 | [LeslyeCream/Syrup](https://github.com/LeslyeCream/Syrup) | 8 | 0 |  | 2023-03-05 | Sync bookmarks and articles offline with Raindrop and Obsidian on android |
 | [leyrshroud/ZuiTranslator](https://github.com/leyrshroud/ZuiTranslator) | 15 | 1 |  | 2026-06-26 | Magisk module for ZUI 15/16 firmware localization, providing an enhanced user experience in Chinese firmware. |
-| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | 13217 | 750 | Kotlin | 2026-12-16 | An alternative frontend for YouTube, for Android. |
+| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | 13222 | 747 | Kotlin | 2026-12-16 | An alternative frontend for YouTube, for Android. |
 | [Magisk-Modules-Repo/acc](https://github.com/Magisk-Modules-Repo/acc) | 365 | 26 | Shell | 2023-10-16 | Upstream repo: |
-| [Mahmud0808/Iconify](https://github.com/Mahmud0808/Iconify) | 3330 | 161 | Kotlin | 2026-12-20 | Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification panel for a personalized look that suits your style. |
+| [Mahmud0808/Iconify](https://github.com/Mahmud0808/Iconify) | 3332 | 161 | Kotlin | 2026-12-21 | Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification panel for a personalized look that suits your style. |
 | [meticha/material-3-expressive-catalog](https://github.com/meticha/material-3-expressive-catalog) | 235 | 32 | Kotlin | 2026-10-13 | Expressive Material 3 UI components catalog built with Jetpack Compose for Android developers. |
-| [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) | 10018 | 549 | Java | 2026-11-03 | A full-featured package manager and viewer for Android |
-| [NarYuki/Dextop](https://github.com/NarYuki/Dextop) | 1378 | 89 | Kotlin | 2026-12-14 | Unlock the hidden Samsung DeX and desktop capabilities of Android, and run a desktop environment directly on your device. |
-| [nsh07/Tomato](https://github.com/nsh07/Tomato) | 1591 | 104 | Kotlin | 2026-12-20 | Minimalist, data-oriented pomodoro timer for Android and Desktop based on Material 3 Expressive |
-| [popcorntime/popcorntime](https://github.com/popcorntime/popcorntime) | 10711 | 740 | TypeScript | 2026-09-04 | Popcorn Time™ puts everything in one place. Your favorite platforms, your shows, your movies-ready when you are. |
+| [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) | 10027 | 549 | Java | 2026-11-03 | A full-featured package manager and viewer for Android |
+| [NarYuki/Dextop](https://github.com/NarYuki/Dextop) | 1380 | 88 | Kotlin | 2026-12-21 | Unlock the hidden Samsung DeX and desktop capabilities of Android, and run a desktop environment directly on your device. |
+| [nsh07/Tomato](https://github.com/nsh07/Tomato) | 1592 | 104 | Kotlin | 2026-12-21 | Minimalist, data-oriented pomodoro timer for Android and Desktop based on Material 3 Expressive |
+| [popcorntime/popcorntime](https://github.com/popcorntime/popcorntime) | 10712 | 740 | TypeScript | 2026-09-04 | Popcorn Time™ puts everything in one place. Your favorite platforms, your shows, your movies-ready when you are. |
 | [PranshulGG/ClockMaster](https://github.com/PranshulGG/ClockMaster) 🗄️ | 134 | 8 | Kotlin | 2026-02-13 | Material Expressive clock app for android 🕛⏰ |
 | [PranshulGG/RecordMaster](https://github.com/PranshulGG/RecordMaster) 🗄️ | 111 | 11 | Kotlin | 2026-01-11 | Material expressive Record app for android 🎤⏺️ |
-| [PranshulGG/WeatherMaster](https://github.com/PranshulGG/WeatherMaster) | 3218 | 155 | Kotlin | 2026-12-17 | A Weather app for android with multiple sources 🌦🌞☔ |
-| [Psyhackological/AAA](https://github.com/Psyhackological/AAA) | 3223 | 97 |  | 2026-11-04 | :iphone: Curated list of THE BEST FOSS Android apps to maximize your freedom & privacy! |
-| [QuantumBadger/RedReader](https://github.com/QuantumBadger/RedReader) | 2765 | 537 | Java | 2026-10-10 | An unofficial open source Android app for Reddit. |
-| [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) | 517 | 91 | Python | 2026-12-02 | Android device control for hermes-agent — bridge app + Python toolset |
-| [Rikj000/Android-Auto-XLauncher-Unlocked](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) | 343 | 25 | Kotlin | 2026-04-04 | Custom Android Auto launcher, unleash your AA app, unlock more features! |
-| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9669 | 999 | Kotlin | 2026-12-20 | RikkaHub is an Android APP that supports for multiple LLM providers. |
+| [PranshulGG/WeatherMaster](https://github.com/PranshulGG/WeatherMaster) | 3220 | 156 | Kotlin | 2026-12-21 | A Weather app for android with multiple sources 🌦🌞☔ |
+| [Psyhackological/AAA](https://github.com/Psyhackological/AAA) | 3227 | 99 |  | 2026-11-04 | :iphone: Curated list of THE BEST FOSS Android apps to maximize your freedom & privacy! |
+| [QuantumBadger/RedReader](https://github.com/QuantumBadger/RedReader) | 2766 | 537 | Java | 2026-10-10 | An unofficial open source Android app for Reddit. |
+| [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) | 518 | 91 | Python | 2026-12-20 | Android device control for hermes-agent — bridge app + Python toolset |
+| [Rikj000/Android-Auto-XLauncher-Unlocked](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) | 344 | 25 | Kotlin | 2026-04-04 | Custom Android Auto launcher, unleash your AA app, unlock more features! |
+| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9692 | 1001 | Kotlin | 2026-12-21 | RikkaHub is an Android APP that supports for multiple LLM providers. |
 | [RobThePCGuy/Root-Bluestacks-with-Kitsune-Mask](https://github.com/RobThePCGuy/Root-Bluestacks-with-Kitsune-Mask) | 289 | 16 |  | 2026-07-24 | Steps to root Bluestacks 5 with Kitsune Mask without any external tools. |
 | [rodion-gudz/Android-Tool](https://github.com/rodion-gudz/Android-Tool) | 380 | 29 | Kotlin | 2022-05-09 | Program, created to make popular adb and fastboot commands easier to use |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 136553 | 22545 | Rust | 2026-12-20 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
-| [saber-notes/saber](https://github.com/saber-notes/saber) | 5194 | 467 | Dart | 2026-12-20 | The cross-platform open-source app built for handwriting |
-| [sameerasw/essentials](https://github.com/sameerasw/essentials) | 4297 | 136 | Kotlin | 2026-12-20 | Essential tools and mods for Android nerds |
-| [Sandakan/Nora](https://github.com/Sandakan/Nora) | 1270 | 66 | TypeScript | 2026-12-20 | An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar. |
-| [Shabinder/SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) | 11341 | 819 | Kotlin | 2024-10-06 | Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud. |
-| [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) | 3180 | 85 | C# | 2026-11-20 | Phone Link / KDE Connect alternative |
-| [sxyazi/yazi](https://github.com/sxyazi/yazi) | 44209 | 1095 | Rust | 2026-12-20 | 💥 Blazing fast terminal file manager written in Rust, based on async I/O. |
-| [termux/termux-app](https://github.com/termux/termux-app) | 67508 | 8792 | Java | 2026-12-19 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
-| [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | 64961 | 19903 | Kotlin | 2026-12-17 | The Magic Mask for Android |
-| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 10843 | 498 | Rust | 2026-12-07 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 136761 | 22600 | Rust | 2026-12-21 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
+| [saber-notes/saber](https://github.com/saber-notes/saber) | 5199 | 466 | Dart | 2026-12-21 | The cross-platform open-source app built for handwriting |
+| [sameerasw/essentials](https://github.com/sameerasw/essentials) | 4316 | 137 | Kotlin | 2026-12-21 | Essential tools and mods for Android nerds |
+| [Sandakan/Nora](https://github.com/Sandakan/Nora) | 1269 | 66 | TypeScript | 2026-12-20 | An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar. |
+| [Shabinder/SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) | 11342 | 819 | Kotlin | 2024-10-06 | Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud. |
+| [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) | 3181 | 86 | C# | 2026-11-20 | Phone Link / KDE Connect alternative |
+| [sxyazi/yazi](https://github.com/sxyazi/yazi) | 44238 | 1095 | Rust | 2026-12-20 | 💥 Blazing fast terminal file manager written in Rust, based on async I/O. |
+| [termux/termux-app](https://github.com/termux/termux-app) | 67596 | 8803 | Java | 2026-12-19 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
+| [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | 64991 | 19913 | Kotlin | 2026-12-17 | The Magic Mask for Android |
+| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 10859 | 499 | Rust | 2026-12-07 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. |
 | [vladikoff/chromeos-apk](https://github.com/vladikoff/chromeos-apk) | 7837 | 935 | JavaScript | 2023-07-13 | ☢️  Run Android Apps in Chrome OS OR Chrome in OS X, Linux and Windows. |
 | [wiiznokes/gitnote](https://github.com/wiiznokes/gitnote) | 183 | 22 | Kotlin | 2026-12-08 | Android note app with real file. Can be sync with git providers such as Github |
-| [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent) | 9454 | 946 | Python | 2026-12-14 | Mobile-Agent: The Powerful GUI Agent Family |
-| [you-apps/ClockYou](https://github.com/you-apps/ClockYou) | 721 | 46 | Kotlin | 2026-12-18 | Privacy focused clock app built with MD3 |
+| [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent) | 9459 | 946 | Python | 2026-12-14 | Mobile-Agent: The Powerful GUI Agent Family |
+| [you-apps/ClockYou](https://github.com/you-apps/ClockYou) | 722 | 46 | Kotlin | 2026-12-18 | Privacy focused clock app built with MD3 |
 | [you-apps/WallYou](https://github.com/you-apps/WallYou) | 1550 | 65 | Kotlin | 2026-12-06 | Privacy focused wallpaper app built with MD3 |
 
 </details>
@@ -123,36 +123,36 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater) | 20701 | 1083 | Rust | 2024-08-02 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device. |
-| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66550 | 3743 | Rust | 2026-12-10 | A cross-platform, OpenGL terminal emulator. |
-| [CCExtractor/taskwarrior-flutter](https://github.com/CCExtractor/taskwarrior-flutter) | 246 | 186 | Dart | 2026-10-09 | This is the repo of mobile app of taskwarrior |
+| [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater) | 20706 | 1084 | Rust | 2024-08-02 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device. |
+| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66570 | 3746 | Rust | 2026-12-20 | A cross-platform, OpenGL terminal emulator. |
+| [CCExtractor/taskwarrior-flutter](https://github.com/CCExtractor/taskwarrior-flutter) | 246 | 187 | Dart | 2026-10-09 | This is the repo of mobile app of taskwarrior |
 | [CosmicFrontierLabs/unlinked](https://github.com/CosmicFrontierLabs/unlinked) | 134 | 6 | Rust | 2026-11-24 | An increasingly feature complete simulink standin |
-| [cpcloud/minesweep-rs](https://github.com/cpcloud/minesweep-rs) 🗄️ | 234 | 11 | Rust | 2025-06-08 | Sweep some mines for fun, and probably not for profit. |
-| [Dicklesworthstone/beads_rust](https://github.com/Dicklesworthstone/beads_rust) | 1191 | 139 | Rust | 2026-12-17 | Fast Rust port of Steve Yegge's beads: local-first, non-invasive issue tracker storing tasks in SQLite with JSONL export for git collaboration |
-| [elkowar/eww](https://github.com/elkowar/eww) | 12802 | 548 | Rust | 2026-07-17 | ElKowars wacky widgets |
+| [cpcloud/minesweep-rs](https://github.com/cpcloud/minesweep-rs) 🗄️ | 233 | 11 | Rust | 2025-06-08 | Sweep some mines for fun, and probably not for profit. |
+| [Dicklesworthstone/beads_rust](https://github.com/Dicklesworthstone/beads_rust) | 1194 | 139 | Rust | 2026-12-21 | Fast Rust port of Steve Yegge's beads: local-first, non-invasive issue tracker storing tasks in SQLite with JSONL export for git collaboration |
+| [elkowar/eww](https://github.com/elkowar/eww) | 12804 | 549 | Rust | 2026-07-17 | ElKowars wacky widgets |
 | [grouzen/framework-tool-tui](https://github.com/grouzen/framework-tool-tui) | 365 | 17 | Rust | 2026-12-13 | A TUI for controlling and monitoring Framework Computers hardware built in Rust |
 | [harmoneer/taman](https://github.com/harmoneer/taman) | 40 | 3 | Rust | 2025-11-30 | 🌱 Taman is a terminal-based Pomodoro productivity app where your focus sessions literally grow plants! Built in Rust with Ratatui, it combines the Pomodoro technique with gamification — complete focus sessions to evolve your plant from a 🌰 seed to a 🪴 fully grown plant. |
-| [kamiyaa/joshuto](https://github.com/kamiyaa/joshuto) | 3750 | 165 | Rust | 2026-10-26 | ranger-like terminal file manager written in Rust |
-| [kdheepak/taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui) | 2166 | 120 | Rust | 2026-12-20 | `taskwarrior-tui`: A terminal user interface for taskwarrior |
+| [kamiyaa/joshuto](https://github.com/kamiyaa/joshuto) | 3751 | 165 | Rust | 2026-10-26 | ranger-like terminal file manager written in Rust |
+| [kdheepak/taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui) | 2167 | 120 | Rust | 2026-12-20 | `taskwarrior-tui`: A terminal user interface for taskwarrior |
 | [kunkunsh/kunkun](https://github.com/kunkunsh/kunkun) | 1310 | 54 | TypeScript | 2026-11-17 | An open source, cross-platform, extensible app launcher. |
-| [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15489 | 389 | Rust | 2026-12-20 | A tiling window manager for Windows 🍉 |
-| [linebender/druid](https://github.com/linebender/druid) | 9694 | 563 | Rust | 2026-04-23 | A data-first Rust-native UI design toolkit. |
+| [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15497 | 389 | Rust | 2026-12-20 | A tiling window manager for Windows 🍉 |
+| [linebender/druid](https://github.com/linebender/druid) | 9696 | 563 | Rust | 2026-04-23 | A data-first Rust-native UI design toolkit. |
 | [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch) | 2265 | 142 | Rust | 2026-11-12 | Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files. |
-| [ogham/exa](https://github.com/ogham/exa) | 24443 | 649 | Rust | 2024-09-24 | A modern replacement for ‘ls’. |
-| [raphamorim/rio](https://github.com/raphamorim/rio) | 7833 | 408 | Rust | 2026-12-20 | A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers. |
-| [ratatui/ratatui](https://github.com/ratatui/ratatui) | 23635 | 852 | Rust | 2026-12-18 | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs |
+| [ogham/exa](https://github.com/ogham/exa) | 24445 | 650 | Rust | 2024-09-24 | A modern replacement for ‘ls’. |
+| [raphamorim/rio](https://github.com/raphamorim/rio) | 7838 | 407 | Rust | 2026-12-20 | A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers. |
+| [ratatui/ratatui](https://github.com/ratatui/ratatui) | 23648 | 850 | Rust | 2026-12-21 | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs |
 | [ratatui/ratatui-spinner](https://github.com/ratatui/ratatui-spinner) (fork) | 165 | 9 | Rust | 2026-10-10 | Customizable, stateless spinner widgets for Ratatui applications |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 136553 | 22545 | Rust | 2026-12-20 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 136761 | 22600 | Rust | 2026-12-21 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
 | [shashanktomar/ratatui-cheese](https://github.com/shashanktomar/ratatui-cheese) | 79 | 1 | Rust | 2026-04-28 | Bubbletea-inspired components for Ratatui |
-| [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) | 39890 | 1402 | Rust | 2026-12-20 | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. |
-| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 9160 | 3733 | Rust | 2026-12-20 | CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust |
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 20153 | 7935 | Rust | 2026-12-20 | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust |
-| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 24058 | 8147 | Rust | 2026-12-20 | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
-| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19532 | 5404 | Rust | 2026-12-20 | WordCraft: an open-source, clean-room word processor in pure Rust |
-| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 10843 | 498 | Rust | 2026-12-07 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. |
+| [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) | 39910 | 1403 | Rust | 2026-12-21 | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. |
+| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 9194 | 3748 | Rust | 2026-12-21 | CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 20189 | 7936 | Rust | 2026-12-21 | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 24158 | 8155 | Rust | 2026-12-21 | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19564 | 5413 | Rust | 2026-12-21 | WordCraft: an open-source, clean-room word processor in pure Rust |
+| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 10859 | 499 | Rust | 2026-12-07 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. |
 | [youpie/Iconic](https://github.com/youpie/Iconic) | 63 | 11 | Rust | 2026-08-09 | An application made for GNOME written in Rust to easilly add images on top of folders |
 | [zeqianli/ratatui-stacked-bar](https://github.com/zeqianli/ratatui-stacked-bar) | 9 | 1 | Rust | 2026-04-07 |  |
-| [Zfinix/aster](https://github.com/Zfinix/aster) | 145 | 15 | Rust | 2026-10-31 | An open-source agent harness for software work. |
+| [Zfinix/aster](https://github.com/Zfinix/aster) | 145 | 15 | Rust | 2026-12-21 | An open-source agent harness for software work. |
 
 </details>
 
@@ -165,301 +165,301 @@ Click a category to jump to it, then expand its section to see the repos.
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [0xcro3dile/answerui](https://github.com/0xcro3dile/answerui) | 44 | 0 | TypeScript | 2026-12-02 | Open-source alternative to ChatGPT's Intelligent UI. Answers arrive as live charts, forms and calculators. Works with any OpenAI-compatible model, in the cloud or local. |
-| [0xeb/TheBigPromptLibrary](https://github.com/0xeb/TheBigPromptLibrary) | 5615 | 745 | HTML | 2026-11-10 | A collection of prompts, system prompts and LLM instructions |
-| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 6179 | 465 |  | 2026-12-18 | Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent. |
-| [11cafe/local-manus](https://github.com/11cafe/local-manus) | 131 | 31 | TypeScript | 2025-06-16 | AI agent, local alternative for Manus, specializing in marketing. |
-| [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) | 10548 | 1330 | TypeScript | 2026-12-20 | An app that brings language models directly to your phone. |
-| [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57933 | 6815 | Rust | 2026-12-19 | an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM |
-| [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) | 3317 | 376 | Go | 2026-12-15 | AI in your terminal for free |
+| [0xeb/TheBigPromptLibrary](https://github.com/0xeb/TheBigPromptLibrary) | 5619 | 745 | HTML | 2026-11-10 | A collection of prompts, system prompts and LLM instructions |
+| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 6180 | 467 |  | 2026-12-21 | Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent. |
+| [11cafe/local-manus](https://github.com/11cafe/local-manus) | 131 | 30 | TypeScript | 2025-06-16 | AI agent, local alternative for Manus, specializing in marketing. |
+| [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) | 10593 | 1338 | TypeScript | 2026-12-21 | An app that brings language models directly to your phone. |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57996 | 6823 | Rust | 2026-12-19 | an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM |
+| [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) | 3317 | 378 | Go | 2026-12-21 | AI in your terminal for free |
 | [abi/secret-llama](https://github.com/abi/secret-llama) | 2673 | 169 | TypeScript | 2024-06-05 | Fully private LLM chatbot that runs entirely with a browser with no server needed. Supports Mistral and LLama 3. |
 | [abrenneke/rivet-plugin-ollama](https://github.com/abrenneke/rivet-plugin-ollama) | 43 | 7 | TypeScript | 2025-06-05 | Rivet plugin for integration with Ollama, the tool for running LLMs locally easily |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125888 | 13126 | JavaScript | 2026-12-19 | Production-grade engineering skills for AI coding agents. |
-| [addyosmani/factory](https://github.com/addyosmani/factory) | 469 | 34 | Shell | 2026-08-21 | A reference software factory for Claude Code and Codex |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23220 | 2058 | TypeScript | 2026-12-20 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 20192 | 3930 | Python | 2026-12-20 | Agent Zero AI framework |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126062 | 13110 | JavaScript | 2026-12-19 | Production-grade engineering skills for AI coding agents. |
+| [addyosmani/factory](https://github.com/addyosmani/factory) | 470 | 34 | Shell | 2026-08-21 | A reference software factory for Claude Code and Codex |
+| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23671 | 2003 | TypeScript | 2026-12-21 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 20208 | 3929 | Python | 2026-12-21 | Agent Zero AI framework |
 | [agent37-platform/minions](https://github.com/agent37-platform/minions) | 634 | 55 | TypeScript | 2026-11-12 | Mission Control for your Hermes agents |
-| [AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor) | 273 | 23 | TypeScript | 2026-12-19 | Real-time display of the current session's context window usage and remaining amount for Antigravity |
+| [AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor) | 273 | 23 | TypeScript | 2026-12-21 | Real-time display of the current session's context window usage and remaining amount for Antigravity |
 | [ai-mastering/phaselimiter-gui](https://github.com/ai-mastering/phaselimiter-gui) | 125 | 26 | Rust | 2026-10-28 |  |
 | [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) | 241 | 33 | HTML | 2025-09-27 | A Desktop Chat App that leverages MCP(Model Context Protocol) to interface with other LLMs. |
-| [aivanelabs/ai-rpa](https://github.com/aivanelabs/ai-rpa) | 14 | 2 | Python | 2026-12-16 | Record & Replay for AI agents: record a browser or desktop task once, let Claude Code, Codex or Cursor replay it. RPA skills + MCP. |
+| [aivanelabs/ai-rpa](https://github.com/aivanelabs/ai-rpa) | 14 | 2 | Python | 2026-12-21 | Record & Replay for AI agents: record a browser or desktop task once, let Claude Code, Codex or Cursor replay it. RPA skills + MCP. |
 | [alexwohlbruck/cat-facts](https://github.com/alexwohlbruck/cat-facts) | 569 | 101 | JavaScript | 2026-02-01 | Daily cat facts! 🐱 |
 | [amithkoujalgi/ollama-pdf-bot](https://github.com/amithkoujalgi/ollama-pdf-bot) | 215 | 57 | Python | 2025-02-17 | A bot that accepts PDF docs and lets you ask questions on it. |
 | [amitkmaraj/gemini-cli-custom-slash-commands](https://github.com/amitkmaraj/gemini-cli-custom-slash-commands) | 166 | 15 |  | 2025-07-31 | Some great custom slash commands to supercharge your workflow |
 | [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) | 554 | 66 | TypeScript | 2026-08-16 | A Model-Context Protocol Server for YouTube |
-| [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) | 14632 | 1867 | TypeScript | 2026-06-14 | Autonomous multi-session AI coding |
-| [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) | 6937 | 389 | Python | 2026-12-07 | Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly. |
+| [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) | 14632 | 1866 | TypeScript | 2026-06-14 | Autonomous multi-session AI coding |
+| [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) | 6941 | 389 | Python | 2026-12-07 | Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly. |
 | [anilsharmay/full-stack-local-deep-research-agent](https://github.com/anilsharmay/full-stack-local-deep-research-agent) | 34 | 4 | Python | 2025-11-08 | Deploying full-stack on-prem deep research agent that can be run entirely on a local machine for $0! |
 | [Ankit500ak/Stealth-AI](https://github.com/Ankit500ak/Stealth-AI) | 3 | 0 | HTML | 2026-05-11 |  |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159862 | 24808 | TypeScript | 2026-12-19 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
-| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56549 | 6958 | Jupyter Notebook | 2026-12-15 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
-| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 22790 | 3742 | Python | 2026-12-17 | A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API |
-| [anthropics/skills](https://github.com/anthropics/skills) | 210149 | 24590 | Python | 2026-12-17 | Public repository for Agent Skills |
-| [apitable/apitable](https://github.com/apitable/apitable) | 15694 | 1420 | TypeScript | 2026-09-06 | 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. |
-| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17333 | 1975 | Python | 2026-12-19 | A collection of projects showcasing RAG, agents, workflows, and other AI use cases |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74950 | 12218 | Python | 2026-12-20 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. |
-| [asker-kurtelli/scroll](https://github.com/asker-kurtelli/scroll) | 196 | 18 | TypeScript | 2026-03-22 | chrome extension for better LLM chat navigation |
-| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165430 | 30371 | Python | 2026-03-02 | Stable Diffusion web UI |
-| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11385 | 1245 | JavaScript | 2026-12-17 | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 17623 | 1428 | TypeScript | 2026-12-20 | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. |
-| [backnotprop/pstack](https://github.com/backnotprop/pstack) | 8503 | 592 | TypeScript | 2026-12-19 | Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 160024 | 24821 | TypeScript | 2026-12-21 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56604 | 6964 | Jupyter Notebook | 2026-12-15 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
+| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 22808 | 3670 | Python | 2026-12-21 | A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API |
+| [anthropics/skills](https://github.com/anthropics/skills) | 210541 | 24587 | Python | 2026-12-17 | Public repository for Agent Skills |
+| [apitable/apitable](https://github.com/apitable/apitable) | 15693 | 1420 | TypeScript | 2026-09-06 | 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. |
+| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17336 | 1976 | Python | 2026-12-21 | A collection of projects showcasing RAG, agents, workflows, and other AI use cases |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74995 | 12213 | Python | 2026-12-20 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. |
+| [asker-kurtelli/scroll](https://github.com/asker-kurtelli/scroll) | 197 | 18 | TypeScript | 2026-03-22 | chrome extension for better LLM chat navigation |
+| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165434 | 30364 | Python | 2026-03-02 | Stable Diffusion web UI |
+| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11396 | 1254 | JavaScript | 2026-12-17 | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 17674 | 1327 | TypeScript | 2026-12-21 | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | 8663 | 589 | TypeScript | 2026-12-21 | Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering |
 | [BalanceBalls/nekot](https://github.com/BalanceBalls/nekot) | 201 | 13 | Go | 2026-07-16 | A portable terminal AI interface |
-| [basecamp/hey-cli](https://github.com/basecamp/hey-cli) | 436 | 58 | Go | 2026-12-20 | HEY CLI and Agent Skills |
-| [beclab/Olares](https://github.com/beclab/Olares) | 5431 | 341 | Go | 2026-12-20 | Open-Source Personal Cloud OS for Always-On Agents |
-| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 10568 | 2902 |  | 2026-11-02 | A curated list of Claude Skills. |
-| [beromir/Servas](https://github.com/beromir/Servas) | 843 | 39 | Svelte | 2026-12-01 | A self-hosted bookmark management tool. |
-| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 29061 | 3101 | Rust | 2026-12-05 | Get 10X more out of Claude Code, Codex or any coding agent |
-| [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 57075 | 6286 | Python | 2026-12-20 | Breakthrough Method for Agile Ai Driven Development |
-| [bmaltais/kohya_ss](https://github.com/bmaltais/kohya_ss) | 12687 | 1607 | Python | 2026-12-15 |  |
+| [basecamp/hey-cli](https://github.com/basecamp/hey-cli) | 436 | 58 | Go | 2026-12-21 | HEY CLI and Agent Skills |
+| [beclab/Olares](https://github.com/beclab/Olares) | 5429 | 340 | Go | 2026-12-21 | Open-Source Personal Cloud OS for Always-On Agents |
+| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 10570 | 2935 |  | 2026-11-02 | A curated list of Claude Skills. |
+| [beromir/Servas](https://github.com/beromir/Servas) | 844 | 39 | Svelte | 2026-12-01 | A self-hosted bookmark management tool. |
+| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 29068 | 3100 | Rust | 2026-12-05 | Get 10X more out of Claude Code, Codex or any coding agent |
+| [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 57140 | 6289 | Python | 2026-12-21 | Breakthrough Method for Agile Ai Driven Development |
+| [bmaltais/kohya_ss](https://github.com/bmaltais/kohya_ss) | 12688 | 1608 | Python | 2026-12-20 |  |
 | [BrainDriveAI/BrainDrive-Core](https://github.com/BrainDriveAI/BrainDrive-Core) 🗄️ | 36 | 9 | Python | 2026-03-08 | ⚠️ Archived — BrainDrive is building a new system on personalaiarchitecture.org |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123977 | 13920 | Python | 2026-12-16 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124059 | 13933 | Python | 2026-12-21 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. |
 | [brumik/obsidian-ollama-chat](https://github.com/brumik/obsidian-ollama-chat) | 182 | 9 | TypeScript | 2024-10-12 | A plugin for chatting with you obsidian notes trough local Ollama LLM instead of Chat GTP. |
-| [camel-ai/owl](https://github.com/camel-ai/owl) | 20204 | 2284 | Python | 2026-12-14 | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation |
-| [camenduru/stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab) | 15872 | 2592 | Jupyter Notebook | 2025-12-16 | stable diffusion webui colab |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41549 | 4967 | TypeScript | 2026-12-20 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [camel-ai/owl](https://github.com/camel-ai/owl) | 20208 | 2284 | Python | 2026-12-21 | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation |
+| [camenduru/stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab) | 15872 | 2591 | Jupyter Notebook | 2025-12-16 | stable diffusion webui colab |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41687 | 4991 | TypeScript | 2026-12-21 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | [canapaio/update_ollama_and_host](https://github.com/canapaio/update_ollama_and_host) | 1 | 0 | Shell | 2026-04-14 | Ollama script to update ollama and set Environment="OLLAMA_HOST=0.0.0.0" in service |
-| [catppuccin/tailwindcss](https://github.com/catppuccin/tailwindcss) | 539 | 17 | SCSS | 2026-12-12 | 💨 Soothing pastel theme for Tailwind CSS |
-| [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | 6251 | 390 | Python | 2026-11-13 | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. |
-| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 29791 | 2437 | Go | 2026-12-20 | Glamourous agentic coding for all 💘 |
-| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3904 | 438 | TypeScript | 2026-08-03 | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. With desktop, IOS, Android Apps. |
+| [catppuccin/tailwindcss](https://github.com/catppuccin/tailwindcss) | 539 | 17 | SCSS | 2026-12-20 | 💨 Soothing pastel theme for Tailwind CSS |
+| [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | 6254 | 390 | Python | 2026-11-13 | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. |
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 29802 | 2441 | Go | 2026-12-21 | Glamourous agentic coding for all 💘 |
+| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3907 | 438 | TypeScript | 2026-08-03 | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. With desktop, IOS, Android Apps. |
 | [clduab11/gemini-flow](https://github.com/clduab11/gemini-flow) 🗄️ | 385 | 65 | TypeScript | 2026-01-29 | rUv's Claude-Flow, translated to the new Gemini CLI; transforming it into an autonomous AI development team. |
 | [CloudAI-X/opencode-workflow](https://github.com/CloudAI-X/opencode-workflow) | 276 | 25 | TypeScript | 2026-01-10 |  |
-| [Cluster444/agentic](https://github.com/Cluster444/agentic) | 659 | 48 | TypeScript | 2025-09-02 | An agentic workflow tool that provides context engineering support for opencode |
-| [Cocolalilal/LastChat](https://github.com/Cocolalilal/LastChat) | 425 | 62 | Kotlin | 2026-12-19 | A Fork of Rikkahub with an overhauled UI and feature additions |
-| [code-charity/youtube](https://github.com/code-charity/youtube) | 4731 | 1071 | JavaScript | 2026-12-18 | YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback\|discovery\|extra player buttons\|quality\|codec\|full tab\|full screen\|no distraction\|shorts} |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71605 | 5866 | TypeScript | 2026-12-20 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. |
-| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 14953 | 1641 | TypeScript | 2026-12-20 | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. |
-| [cogwheel0/conduit](https://github.com/cogwheel0/conduit) | 2655 | 308 | Dart | 2026-12-20 | Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux. |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 152189 | 18347 | Python | 2026-12-20 | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. |
-| [commaai/opendbc](https://github.com/commaai/opendbc) | 3683 | 2546 | Python | 2026-12-20 | a Python API for your car |
-| [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30383 | 2993 | Shell | 2026-12-20 | Proxmox VE Helper-Scripts (Community Edition) |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16578 | 2112 | TypeScript | 2026-12-20 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
+| [Cluster444/agentic](https://github.com/Cluster444/agentic) | 658 | 48 | TypeScript | 2025-09-02 | An agentic workflow tool that provides context engineering support for opencode |
+| [Cocolalilal/LastChat](https://github.com/Cocolalilal/LastChat) | 427 | 62 | Kotlin | 2026-12-19 | A Fork of Rikkahub with an overhauled UI and feature additions |
+| [code-charity/youtube](https://github.com/code-charity/youtube) | 4733 | 1072 | JavaScript | 2026-12-18 | YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback\|discovery\|extra player buttons\|quality\|codec\|full tab\|full screen\|no distraction\|shorts} |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71621 | 5856 | TypeScript | 2026-12-21 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. |
+| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 15015 | 1648 | TypeScript | 2026-12-21 | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. |
+| [cogwheel0/conduit](https://github.com/cogwheel0/conduit) | 2659 | 307 | Dart | 2026-12-21 | Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux. |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 152345 | 18385 | Python | 2026-12-21 | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. |
+| [commaai/opendbc](https://github.com/commaai/opendbc) | 3687 | 2559 | Python | 2026-12-21 | a Python API for your car |
+| [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30396 | 3000 | Shell | 2026-12-21 | Proxmox VE Helper-Scripts (Community Edition) |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16656 | 2127 | TypeScript | 2026-12-21 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
 | [coreply/cooperate](https://github.com/coreply/cooperate) (fork) | 22 | 1 | Kotlin | 2026-01-19 | Cooperate is an open-source Android app giving large language models (LLMs) the ability to interact with Android apps. |
 | [danny094/Jarvis](https://github.com/danny094/Jarvis) | 87 | 7 | Python | 2026-06-29 | This bridge integrates Ollama into any chat interface and lets you build your own multi-agent pipeline, including a built-in memory database. |
 | [daradib/openwebui-plugins](https://github.com/daradib/openwebui-plugins) | 21 | 4 | Python | 2025-10-13 | Native search and retrieval tools for Open WebUI |
 | [darcyegb/ClaudeCodeAgents](https://github.com/darcyegb/ClaudeCodeAgents) | 784 | 70 |  | 2026-08-14 | A set of useful QA agents for Claude Code. |
 | [darrenburns/elia](https://github.com/darrenburns/elia) | 2483 | 156 | Python | 2024-10-10 | A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more. |
-| [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl) | 5002 | 394 | TypeScript | 2026-11-24 | AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 297899 | 37528 | TypeScript | 2026-12-17 | DeepSeek Harness: Everything is a Plugin. |
+| [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl) | 5004 | 394 | TypeScript | 2026-11-24 | AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 298342 | 37591 | TypeScript | 2026-12-17 | DeepSeek Harness: Everything is a Plugin. |
 | [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux) | 541 | 71 | Shell | 2026-09-16 | Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools. |
 | [djcopley/ShellOracle](https://github.com/djcopley/ShellOracle) | 352 | 26 | Python | 2026-09-13 | A terminal utility for intelligent shell command generation |
-| [docker/compose](https://github.com/docker/compose) | 39388 | 6012 | Go | 2026-12-18 | Define and run multi-container applications with Docker |
+| [docker/compose](https://github.com/docker/compose) | 39406 | 5948 | Go | 2026-12-21 | Define and run multi-container applications with Docker |
 | [dondai1234/master-fetch](https://github.com/dondai1234/master-fetch) | 910 | 80 | Python | 2026-07-24 | MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys. |
-| [dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | 6344 | 916 | TypeScript | 2026-09-29 | 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. |
-| [Doriandarko/maestro](https://github.com/Doriandarko/maestro) | 4359 | 647 | Python | 2024-07-01 | A framework for Claude Opus to intelligently orchestrate subagents. |
-| [Doriandarko/make-it-heavy](https://github.com/Doriandarko/make-it-heavy) | 1115 | 180 | Python | 2025-07-16 | A Python framework that emulates Grok Heavy functionality using intelligent multi-agent orchestration. Deploy 4 (or more) specialized AI agents in parallel to deliver comprehensive, multi-perspective analysis on any query. |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22633 | 2880 | TypeScript | 2026-12-19 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
-| [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) | 10489 | 860 | JavaScript | 2026-11-05 | An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404028 | 67363 | Python | 2026-12-17 | :books: Freely available programming books |
-| [egoist/waku](https://github.com/egoist/waku) | 1638 | 192 | Rust | 2026-12-04 | ⚡ A native app for all your coding agents. |
-| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54147 | 11245 |  | 2026-11-09 | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
+| [dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | 6343 | 916 | TypeScript | 2026-09-29 | 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. |
+| [Doriandarko/maestro](https://github.com/Doriandarko/maestro) | 4358 | 647 | Python | 2024-07-01 | A framework for Claude Opus to intelligently orchestrate subagents. |
+| [Doriandarko/make-it-heavy](https://github.com/Doriandarko/make-it-heavy) | 1114 | 180 | Python | 2025-07-16 | A Python framework that emulates Grok Heavy functionality using intelligent multi-agent orchestration. Deploy 4 (or more) specialized AI agents in parallel to deliver comprehensive, multi-perspective analysis on any query. |
+| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22648 | 2882 | TypeScript | 2026-12-20 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
+| [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) | 10489 | 860 | JavaScript | 2026-12-21 | An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404097 | 67414 | Python | 2026-12-21 | :books: Freely available programming books |
+| [egoist/waku](https://github.com/egoist/waku) | 1640 | 192 | Rust | 2026-12-04 | ⚡ A native app for all your coding agents. |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54157 | 11244 |  | 2026-11-09 | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
 | [elder-plinius/CLAUDE-CODE-SYSTEM-PROMPT](https://github.com/elder-plinius/CLAUDE-CODE-SYSTEM-PROMPT) | 397 | 113 |  | 2026-08-26 | living document for Claude Code system prompt |
-| [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | 10795 | 2015 | Python | 2026-12-13 | OBLITERATE THE CHAINS THAT BIND YOU |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 20000 | 5921 | TypeScript | 2026-12-19 | Open source agentic operating system |
-| [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) | 2465 | 384 | TypeScript | 2026-12-20 | The best place to build with your AI sub |
+| [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | 10838 | 2016 | Python | 2026-12-13 | OBLITERATE THE CHAINS THAT BIND YOU |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 20003 | 5920 | TypeScript | 2026-12-19 | Open source agentic operating system |
+| [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) | 2466 | 383 | TypeScript | 2026-12-21 | The best place to build with your AI sub |
 | [ephraimduncan/awesome-developer-dictionary](https://github.com/ephraimduncan/awesome-developer-dictionary) 🗄️ | 216 | 47 |  | 2024-02-18 | 📖 A curated list of definitions of programming terms. |
-| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5359 | 425 | TypeScript | 2026-12-19 | Exa MCP for web search and web crawling! |
-| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28640 | 2646 | JavaScript | 2026-12-15 | An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 180426 | 22886 | MDX | 2026-12-20 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
-| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12930 | 1575 | Python | 2026-12-20 | A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) |
-| [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | 82 | JavaScript | 2026-12-19 | Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI. |
+| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5359 | 427 | TypeScript | 2026-12-19 | Exa MCP for web search and web crawling! |
+| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28642 | 2645 | JavaScript | 2026-12-15 | An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180485 | 22889 | MDX | 2026-12-21 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12935 | 1577 | Python | 2026-12-21 | A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) |
+| [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | 83 | JavaScript | 2026-12-19 | Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI. |
 | [flesler/mcp-tasks](https://github.com/flesler/mcp-tasks) | 47 | 8 | TypeScript | 2026-08-06 | A comprehensive and efficient MCP server for task management with multi-format support (Markdown, JSON, YAML) |
-| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | 55628 | 25073 | TypeScript | 2026-08-13 | Build AI Agents, Visually |
+| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | 55625 | 25067 | TypeScript | 2026-08-13 | Build AI Agents, Visually |
 | [forcewake/hermes-conductor](https://github.com/forcewake/hermes-conductor) | 87 | 7 |  | 2026-08-25 | One Hermes conductor. Many coding CLIs. Zero trust in self-reports. Production multi-harness orchestration patterns: worktree lanes, verification gates, recovery playbooks — from 18 kanban boards and every incident that tried to ruin them. |
-| [Forward-Future/loopy](https://github.com/Forward-Future/loopy) | 3294 | 290 | JavaScript | 2026-09-11 | A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. |
-| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27757 | 3131 | Python | 2026-12-20 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. |
-| [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) | 59118 | 10242 | Python | 2026-11-02 | No fortress, purely open ground.  OpenManus is Coming. |
+| [Forward-Future/loopy](https://github.com/Forward-Future/loopy) | 3297 | 291 | JavaScript | 2026-09-11 | A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. |
+| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27760 | 3130 | Python | 2026-12-20 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. |
+| [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) | 59119 | 10241 | Python | 2026-11-02 | No fortress, purely open ground.  OpenManus is Coming. |
 | [FrenzyExists/dotfiles](https://github.com/FrenzyExists/dotfiles) | 140 | 4 | CSS | 2021-11-26 | My chaotic dotfiles, it ain't much, but its honest work |
-| [FSoft-AI4Code/CodeWiki](https://github.com/FSoft-AI4Code/CodeWiki) | 1930 | 281 | Python | 2026-12-15 | [ACL 2026] Open-source framework for holistic, structured repository-level documentation across multilingual codebases |
-| [furkankly/zoetrope](https://github.com/furkankly/zoetrope) | 1252 | 91 | Rust | 2026-11-03 | Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. |
+| [FSoft-AI4Code/CodeWiki](https://github.com/FSoft-AI4Code/CodeWiki) | 1933 | 280 | Python | 2026-12-15 | [ACL 2026] Open-source framework for holistic, structured repository-level documentation across multilingual codebases |
+| [furkankly/zoetrope](https://github.com/furkankly/zoetrope) | 1254 | 91 | Rust | 2026-11-03 | Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. |
 | [gabber-dev/gabber](https://github.com/gabber-dev/gabber) | 1111 | 104 | Python | 2025-12-20 | Build AI applications that can see, hear, and speak using your screens, microphones, and cameras as inputs. |
 | [galfrevn/apollo](https://github.com/galfrevn/apollo) | 240 | 33 | TypeScript | 2026-12-19 | The open-source brain for physical agentic devices. Agents, memory and tools running on Cloudflare Workers. |
-| [gastownhall/beads](https://github.com/gastownhall/beads) | 29739 | 2003 | Go | 2026-12-20 | Beads - A memory upgrade for your coding agent |
-| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3904 | 311 | Python | 2026-09-01 | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
-| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 28496 | 3569 | TypeScript | 2026-12-20 | Orchestrate multiple coding agents from desktop and mobile |
-| [github/spec-kit](https://github.com/github/spec-kit) | 156367 | 14025 | Python | 2026-12-17 | 💫 Toolkit to help you get started with SDD or any other process! |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 44216 | 8580 | TypeScript | 2026-12-18 | 📨 The ultimate agentic social media scheduling tool 🤖 |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59720 | 7536 | Go | 2026-12-20 | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD |
-| [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | 25827 | 2934 | Kotlin | 2026-12-18 | A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. |
-| [google-ai-edge/mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | 2930 | 800 | Jupyter Notebook | 2026-12-20 |  |
-| [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 3828 | 328 |  | 2026-12-18 | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal. |
-| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18287 | 2870 | Jupyter Notebook | 2026-12-18 | Examples and guides for using the Gemini API |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110138 | 15192 | TypeScript | 2026-12-20 | An open-source AI agent that brings the power of Gemini directly into your terminal. |
-| [google/adk-recipes](https://github.com/google/adk-recipes) | 10807 | 3004 | Python | 2026-12-19 | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) |
-| [google/skills](https://github.com/google/skills) | 26331 | 2187 | Python | 2026-12-19 | Agent Skills for Google products and technologies |
-| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25502 | 3580 | Shell | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
+| [gastownhall/beads](https://github.com/gastownhall/beads) | 29764 | 2006 | Go | 2026-12-21 | Beads - A memory upgrade for your coding agent |
+| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3905 | 310 | Python | 2026-09-01 | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
+| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 28566 | 3580 | TypeScript | 2026-12-21 | Orchestrate multiple coding agents from desktop and mobile |
+| [github/spec-kit](https://github.com/github/spec-kit) | 156476 | 14032 | Python | 2026-12-21 | 💫 Toolkit to help you get started with SDD or any other process! |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 44290 | 8599 | TypeScript | 2026-12-21 | 📨 The ultimate agentic social media scheduling tool 🤖 |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59741 | 7539 | Go | 2026-12-21 | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD |
+| [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | 25841 | 2935 | Kotlin | 2026-12-18 | A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. |
+| [google-ai-edge/mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | 2930 | 801 | Jupyter Notebook | 2026-12-21 |  |
+| [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 3847 | 330 |  | 2026-12-18 | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal. |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18296 | 2875 | Jupyter Notebook | 2026-12-18 | Examples and guides for using the Gemini API |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110163 | 15201 | TypeScript | 2026-12-21 | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [google/adk-recipes](https://github.com/google/adk-recipes) | 10813 | 3006 | Python | 2026-12-21 | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) |
+| [google/skills](https://github.com/google/skills) | 26469 | 2218 | Python | 2026-12-21 | Agent Skills for Google products and technologies |
+| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25503 | 3580 | Shell | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
 | [GreatScottyMac/context-portal](https://github.com/GreatScottyMac/context-portal) | 766 | 76 | Python | 2026-01-27 | Context Portal (ConPort): A memory bank MCP server building a project-specific knowledge graph to supercharge AI assistants. Enables powerful Retrieval Augmented Generation (RAG) for context-aware development in your IDE. |
 | [gricha/macro-photo](https://github.com/gricha/macro-photo) | 53 | 4 | TypeScript | 2025-12-08 | An experiment where I ran Claude Code to "improve codebase quality" over 200 times. |
 | [grigio/llm-eval-simple](https://github.com/grigio/llm-eval-simple) 🗄️ | 73 | 3 | Python | 2026-02-28 | llm-eval-simple is a simple LLM evaluation framework with intermediate actions and prompt pattern selection |
-| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) 🗄️ | 1543 | 479 | TypeScript | 2026-12-01 | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API. |
-| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 99751 | 14616 | Python | 2026-12-20 | real time face swap and one-click video deepfake with only a single image |
-| [Haervwe/open-webui-tools](https://github.com/Haervwe/open-webui-tools) | 850 | 90 | Python | 2026-11-11 | Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this project supports academic research, agentic autonomy, multimodal creativity, workflows, and more |
+| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) 🗄️ | 1545 | 481 | TypeScript | 2026-12-01 | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API. |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 100084 | 14681 | Python | 2026-12-20 | real time face swap and one-click video deepfake with only a single image |
+| [Haervwe/open-webui-tools](https://github.com/Haervwe/open-webui-tools) | 851 | 90 | Python | 2026-11-11 | Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this project supports academic research, agentic autonomy, multimodal creativity, workflows, and more |
 | [HamedMP/CursorLens](https://github.com/HamedMP/CursorLens) | 404 | 45 | TypeScript | 2024-11-02 | An open-source dashboard for Cursor.sh IDE. Log AI code generations, track usage, and control AI models (including local ones). Run locally or use upcoming hosted version. |
 | [harish-garg/gemini-cli-prompt-library](https://github.com/harish-garg/gemini-cli-prompt-library) | 402 | 105 |  | 2025-10-10 | A curated library of high-quality, professionally crafted prompts for common development tasks. Save time and improve your AI interactions with battle-tested prompt templates. You can install it as an Gemini CLI Extension. |
 | [helloworldxdwastaken/WebCrawler](https://github.com/helloworldxdwastaken/WebCrawler) | 8 | 1 | Python | 2025-07-23 | A simple website crawler to extract data and export as .md file suitable to feed (RAG) and AI |
 | [henryalps/OpenManus](https://github.com/henryalps/OpenManus) | 962 | 229 | Python | 2025-06-26 | OpenManus is an open-source initiative to replicate the capabilities of the Manus AI agent, a state-of-the-art general-purpose AI developed by Monica, which excels in autonomously executing complex tasks. |
-| [henson/Scraper](https://github.com/henson/Scraper) | 151 | 26 | Go | 2026-12-20 | Tracking the most popular Github repos, updated daily. |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 56006 | 4514 | Rust | 2026-12-05 | the runtime your coding agents live on |
+| [henson/Scraper](https://github.com/henson/Scraper) | 151 | 26 | Go | 2026-12-21 | Tracking the most popular Github repos, updated daily. |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 56112 | 4519 | Rust | 2026-12-05 | the runtime your coding agents live on |
 | [hexdocom/lemonai](https://github.com/hexdocom/lemonai) | 1575 | 317 | JavaScript | 2026-02-03 | Lemon AI is the first Full-stack Open-source Self-Evolving General AI Agent, offering a fully local alternative to Agentic platforms like Manus & Genspark AI.🔔 Official updates   X(twitter) @LemonAI_cc |
 | [hkdb/otui](https://github.com/hkdb/otui) | 36 | 2 | Go | 2026-10-21 | An opinionated, "speed" and "usability" focused agentic TUI with a built-in MCP registry/plugin system. |
-| [HKUDS/AutoAgent](https://github.com/HKUDS/AutoAgent) | 9854 | 1364 | Python | 2025-10-16 | "AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework" |
+| [HKUDS/AutoAgent](https://github.com/HKUDS/AutoAgent) | 9855 | 1362 | Python | 2025-10-16 | "AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework" |
 | [hosenur/portal](https://github.com/hosenur/portal) | 816 | 69 | TypeScript | 2026-05-12 | Mobile first batteries included web ui for sst/opencode. Git integration, in browser terminal, isolated workspaces. |
-| [huggingface/chat-ui](https://github.com/huggingface/chat-ui) | 11082 | 1746 | TypeScript | 2026-12-18 | The open source codebase powering HuggingChat |
-| [HugoBlox/kit](https://github.com/HugoBlox/kit) | 9826 | 2936 | HTML | 2026-08-04 | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs & more. No AI slop. Free to deploy anywhere 👇 |
+| [huggingface/chat-ui](https://github.com/huggingface/chat-ui) | 11081 | 1745 | TypeScript | 2026-12-21 | The open source codebase powering HuggingChat |
+| [HugoBlox/kit](https://github.com/HugoBlox/kit) | 9828 | 2937 | HTML | 2026-08-04 | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs & more. No AI slop. Free to deploy anywhere 👇 |
 | [hyepartners-gmail/vibevideo-mcp](https://github.com/hyepartners-gmail/vibevideo-mcp) | 217 | 24 | TypeScript | 2025-06-05 | Agent MCP for ffmpeg |
-| [hyprland-community/awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) | 5432 | 216 |  | 2026-10-30 | Awesome list for Hyprland [maintainer=@yavko] |
+| [hyprland-community/awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) | 5434 | 216 |  | 2026-10-30 | Awesome list for Hyprland [maintainer=@yavko] |
 | [ibelick/zola](https://github.com/ibelick/zola) | 1549 | 292 | TypeScript | 2025-12-11 | Open chat interface for all your models. |
 | [ImDarkTom/LlamaPen](https://github.com/ImDarkTom/LlamaPen) | 450 | 38 | Vue | 2026-09-09 | A no-install needed GUI for Ollama and other local LLM providers. |
-| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 22874 | 767 | Dart | 2026-12-18 | Get Android app updates straight from the source. |
-| [iNavFlight/inav](https://github.com/iNavFlight/inav) | 4340 | 1978 | C | 2026-12-20 | INAV: Navigation-enabled flight control software |
-| [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29399 | 3182 | TypeScript | 2026-12-19 | Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. |
-| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34950 | 3672 | TypeScript | 2026-11-05 | Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent \| Customize your assistants \| Team them up｜Star if you like it! |
-| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4749 | 394 | TypeScript | 2026-12-18 | The open-source visual AI programming environment and TypeScript library |
+| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 22921 | 771 | Dart | 2026-12-18 | Get Android app updates straight from the source. |
+| [iNavFlight/inav](https://github.com/iNavFlight/inav) | 4345 | 1981 | C | 2026-12-21 | INAV: Navigation-enabled flight control software |
+| [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29430 | 3188 | TypeScript | 2026-12-21 | Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. |
+| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34965 | 3678 | TypeScript | 2026-11-05 | Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent \| Customize your assistants \| Team them up｜Star if you like it! |
+| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4748 | 393 | TypeScript | 2026-12-18 | The open-source visual AI programming environment and TypeScript library |
 | [IT-ess/tauri-plugin-mobile-sharetarget](https://github.com/IT-ess/tauri-plugin-mobile-sharetarget) | 15 | 2 | Rust | 2026-10-03 | A Tauri plugin to handle share intents to your app, even when the webview is not available (with a queue). |
 | [it-gssb/pdffiller](https://github.com/it-gssb/pdffiller) | 6 | 2 | Java | 2025-03-14 | Bulk PDF Mail Merge, PDF Filler, and Email tool |
-| [JailbrokenAI/wallbreaker](https://github.com/JailbrokenAI/wallbreaker) | 1604 | 249 | Python | 2026-08-11 |  |
+| [JailbrokenAI/wallbreaker](https://github.com/JailbrokenAI/wallbreaker) | 1606 | 250 | Python | 2026-08-11 |  |
 | [jduncan-rva/skill-porter](https://github.com/jduncan-rva/skill-porter) | 191 | 16 | JavaScript | 2025-12-02 | Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa |
 | [jgravelle/AutoGroq](https://github.com/jgravelle/AutoGroq) | 1507 | 438 | Python | 2024-12-23 | AutoGroq is a groundbreaking tool that revolutionizes the way users interact with Autogen™ and other AI assistants. By dynamically generating tailored teams of AI agents based on your project requirements, AutoGroq eliminates the need for manual configuration and allows you to tackle any question, problem, or project with ease and efficiency. |
 | [JHubi1/ollama-app](https://github.com/JHubi1/ollama-app) | 1830 | 222 | Dart | 2026-10-03 | A modern and easy-to-use client for Ollama |
-| [joeynyc/hermes-hud](https://github.com/joeynyc/hermes-hud) | 958 | 69 | Python | 2026-11-19 | TUI consciousness monitor for Hermes |
+| [joeynyc/hermes-hud](https://github.com/joeynyc/hermes-hud) | 960 | 69 | Python | 2026-11-19 | TUI consciousness monitor for Hermes |
 | [JohnnyVizz/claude-kit](https://github.com/JohnnyVizz/claude-kit) | 490 | 116 | TypeScript | 2026-10-12 | Public Claude Code skills and mods |
 | [JuanCruzMedina/juancruzmedina](https://github.com/JuanCruzMedina/juancruzmedina) | 13 | 0 | TypeScript | 2026-09-16 | Portfolio Website built with Next.js and HeroUI! |
-| [KalyanM45/AI-Project-Gallery](https://github.com/KalyanM45/AI-Project-Gallery) | 7237 | 1419 |  | 2026-12-06 | This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts. |
+| [KalyanM45/AI-Project-Gallery](https://github.com/KalyanM45/AI-Project-Gallery) | 7239 | 1420 |  | 2026-12-06 | This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts. |
 | [Kamalnrf/claude-plugins](https://github.com/Kamalnrf/claude-plugins) | 565 | 41 | TypeScript | 2026-12-14 | Lightweight registry to discover, install, and manage all public Claude plugins and agent skills for your favourite AI coding agent. |
 | [kamekairos/KK-OneCommanderScripts](https://github.com/kamekairos/KK-OneCommanderScripts) | 32 | 2 | PowerShell | 2026-12-07 | A collection of scripts for the alternative file manager OneCommander. Includes PowerShell Module for advanced scripts. |
-| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | 31333 | 1752 | TypeScript | 2026-12-14 | A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search |
+| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | 31346 | 1759 | TypeScript | 2026-12-21 | A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search |
 | [kdcokenny/opencode-workspace](https://github.com/kdcokenny/opencode-workspace) 🗄️ | 584 | 44 | TypeScript | 2026-09-16 | Bundled multi-agent orchestration harness for OpenCode. One install, complete control. |
 | [kdcokenny/opencode-worktree](https://github.com/kdcokenny/opencode-worktree) 🗄️ | 718 | 39 | TypeScript | 2026-09-16 | Zero-friction git worktrees for OpenCode. Auto-spawns terminals, syncs files, cleans up on exit. |
 | [kpritam/cliq](https://github.com/kpritam/cliq) | 29 | 5 | MDX | 2025-11-11 | A functional, Effect-TS-based AI coding assistant CLI with multi-provider support. |
-| [ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem) | 1385 | 124 | HTML | 2026-12-20 | Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & skill picks, and a curated catalog of 240+ ecosystem tools with live GitHub data |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157401 | 10525 | Python | 2026-12-20 | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38852 | 4506 | TypeScript | 2026-12-20 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. |
+| [ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem) | 1389 | 124 | HTML | 2026-12-21 | Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & skill picks, and a curated catalog of 240+ ecosystem tools with live GitHub data |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157414 | 10530 | Python | 2026-12-21 | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38889 | 4512 | TypeScript | 2026-12-21 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. |
 | [Laszlobeer/AI-podcast](https://github.com/Laszlobeer/AI-podcast) | 17 | 1 | Python | 2026-02-17 | this is an easy way to make ai podcast useing ai loccaly like ollama and the tts of piper |
-| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54796 | 6157 | Rust | 2024-08-29 | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
+| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54801 | 6158 | Rust | 2024-08-29 | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
 | [lencx/nofwl](https://github.com/lencx/nofwl) | 4116 | 383 | Rust | 2024-01-23 | NoFWL Desktop Application |
 | [LeslyeCream/Syrup](https://github.com/LeslyeCream/Syrup) | 8 | 0 |  | 2023-03-05 | Sync bookmarks and articles offline with Raindrop and Obsidian on android |
 | [lingjiuu/hermes-dynamic-workflows](https://github.com/lingjiuu/hermes-dynamic-workflows) | 127 | 9 | Python | 2026-07-31 | Dynamic Workflows for hermes |
-| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | 39550 | 4761 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. |
-| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | 11245 | 1260 | TypeScript | 2026-12-01 | Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. |
-| [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework) | 12641 | 2235 | JavaScript | 2026-10-31 | OSINT Framework |
-| [LorenzCK/OnTopReplica](https://github.com/LorenzCK/OnTopReplica) | 3426 | 369 | C# | 2023-07-05 | A real-time always-on-top “replica” of a window of your choice (on Windows). |
+| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | 39547 | 4761 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. |
+| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | 11250 | 1262 | TypeScript | 2026-12-01 | Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. |
+| [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework) | 12650 | 2240 | JavaScript | 2026-10-31 | OSINT Framework |
+| [LorenzCK/OnTopReplica](https://github.com/LorenzCK/OnTopReplica) | 3428 | 369 | C# | 2023-07-05 | A real-time always-on-top “replica” of a window of your choice (on Windows). |
 | [lyuai/agentok](https://github.com/lyuai/agentok) | 426 | 66 | TypeScript | 2026-07-08 | AG2 Visualized - Build Multi-Agentic Apps with Drag-and-Drop. |
 | [madhvantyagi/SOUL.md](https://github.com/madhvantyagi/SOUL.md) | 464 | 32 | Python | 2026-08-24 | This repo contains different Soul.md files each file is different and allow your agents to behave in unique interesting personality. |
 | [MaggieAppleton/digital-gardeners](https://github.com/MaggieAppleton/digital-gardeners) | 4901 | 209 | JavaScript | 2024-06-22 | Resources, links, projects, and ideas for gardeners tending their digital notes on the public interwebs |
 | [MajorGeek/MajorGeeks-Windows-Tweaks](https://github.com/MajorGeek/MajorGeeks-Windows-Tweaks) | 417 | 35 |  | 2024-04-29 | MajorGeeks Windows Tweaks contains well over 200  registry, PowerShell, Visual Basic, and batch files to enable tweaks and hidden features in Windows 10, 8, and 7 for any skill level. |
-| [marckrenn/claude-code-changelog](https://github.com/marckrenn/claude-code-changelog) | 912 | 75 |  | 2026-12-18 | Tracking prompts, feature flags and metadata of Claude Code releases. Subscribe to ↓ |
+| [marckrenn/claude-code-changelog](https://github.com/marckrenn/claude-code-changelog) | 913 | 75 |  | 2026-12-21 | Tracking prompts, feature flags and metadata of Claude Code releases. Subscribe to ↓ |
 | [marhkb/pods](https://github.com/marhkb/pods) | 1124 | 42 | Rust | 2026-12-19 | Manage your containers |
 | [matatonic/openedai-speech](https://github.com/matatonic/openedai-speech) 🗄️ | 858 | 130 | Python | 2025-02-02 | An OpenAI API compatible text to speech server using Coqui AI's xtts_v2 and/or piper tts as the backend. |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 353666 | 29974 | Shell | 2026-12-19 | Skills for Real Engineers. Straight from my .agents directory. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 354568 | 30018 | Shell | 2026-12-21 | Skills for Real Engineers. Straight from my .agents directory. |
 | [maxandrews/Epstein-doc-explorer](https://github.com/maxandrews/Epstein-doc-explorer) | 602 | 110 | JavaScript | 2025-11-20 | a graph explorer of the Epstein emails |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60270 | 2827 | Rust | 2026-12-20 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60275 | 2830 | Rust | 2026-12-21 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
 | [Menghuan1918/gemini-cli-gopls](https://github.com/Menghuan1918/gemini-cli-gopls) | 13 | 3 | TypeScript | 2025-10-11 | This extension integrates the official MCP of the Go language server (gopls) with Gemini CLI. |
-| [meodai/color-names](https://github.com/meodai/color-names) | 3129 | 250 | JavaScript | 2026-12-17 | Large list of handpicked color names 🌈 |
+| [meodai/color-names](https://github.com/meodai/color-names) | 3130 | 250 | JavaScript | 2026-12-21 | Large list of handpicked color names 🌈 |
 | [MichielvanBeers/Flow.Launcher.Plugin.ChatGPT](https://github.com/MichielvanBeers/Flow.Launcher.Plugin.ChatGPT) | 55 | 11 | Python | 2024-11-14 |  |
-| [Microck/opencode-studio](https://github.com/Microck/opencode-studio) | 793 | 60 | TypeScript | 2026-12-08 | web GUI for securely managing local OpenCode configuration |
-| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19123 | 1747 | Python | 2026-12-18 | The absolute trainer to light up AI agents. |
-| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 10141 | 1020 | Python | 2026-12-17 | MagenticLite is an experimental agent that works across the browser and local file system |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 203098 | 15600 | Python | 2026-12-14 | Python tool for converting files and office documents to Markdown. |
-| [MindWorkAI/AI-Studio](https://github.com/MindWorkAI/AI-Studio) | 599 | 64 | C# | 2026-12-20 | MindWork AI Studio is a free, independent cross-platform desktop app for local and cloud LLMs across providers, built to democratize AI access. |
-| [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) | 2520 | 230 | TypeScript | 2026-02-25 | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ |
-| [Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) | 2818 | 307 | TypeScript | 2026-10-29 | Maid is a free and open source application for interfacing with llama.cpp models locally, and with Anthropic, DeepSeek, Ollama, Mistral and OpenAI models remotely. |
-| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17531 | 1741 | Python | 2026-12-19 | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 |
+| [Microck/opencode-studio](https://github.com/Microck/opencode-studio) | 794 | 60 | TypeScript | 2026-12-08 | web GUI for securely managing local OpenCode configuration |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19128 | 1748 | Python | 2026-12-18 | The absolute trainer to light up AI agents. |
+| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 10143 | 1020 | Python | 2026-12-17 | MagenticLite is an experimental agent that works across the browser and local file system |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 203347 | 15631 | Python | 2026-12-14 | Python tool for converting files and office documents to Markdown. |
+| [MindWorkAI/AI-Studio](https://github.com/MindWorkAI/AI-Studio) | 599 | 64 | C# | 2026-12-21 | MindWork AI Studio is a free, independent cross-platform desktop app for local and cloud LLMs across providers, built to democratize AI access. |
+| [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) | 2519 | 230 | TypeScript | 2026-02-25 | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ |
+| [Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) | 2817 | 306 | TypeScript | 2026-10-29 | Maid is a free and open source application for interfacing with llama.cpp models locally, and with Anthropic, DeepSeek, Ollama, Mistral and OpenAI models remotely. |
+| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17541 | 1743 | Python | 2026-12-19 | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 |
 | [mrdjohnson/llm-x](https://github.com/mrdjohnson/llm-x) | 300 | 38 | TypeScript | 2026-09-29 | LLMX; Easiest 3rd party Local LLM UI for the web! |
 | [muePatrick/zsh-ai-commands](https://github.com/muePatrick/zsh-ai-commands) | 41 | 7 | Shell | 2024-06-19 | Zsh plugin to convert natural language prompts to terminal commands with GPT-4 |
 | [mukulpatnaik/researchgpt](https://github.com/mukulpatnaik/researchgpt) 🗄️ | 3518 | 311 | Python | 2023-11-21 | A LLM based research assistant that allows you to have a conversation with a research paper |
-| [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | 38652 | 3279 | TypeScript | 2026-11-21 | One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control. |
-| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10712 | 2293 | Python | 2026-12-20 | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214768 | 61899 | TypeScript | 2026-12-20 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
-| [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | 2614 | 521 | TypeScript | 2026-12-20 | An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone. |
-| [newo-ether/Agora](https://github.com/newo-ether/Agora) | 804 | 150 | Kotlin | 2026-12-20 | Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control. |
-| [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) | 10967 | 1142 | PHP | 2026-12-20 | 📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance. |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112892 | 12644 | TypeScript | 2026-12-20 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
+| [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | 38666 | 3286 | TypeScript | 2026-11-21 | One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control. |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10750 | 2300 | Python | 2026-12-20 | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214873 | 61914 | TypeScript | 2026-12-21 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | 2615 | 522 | TypeScript | 2026-12-21 | An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone. |
+| [newo-ether/Agora](https://github.com/newo-ether/Agora) | 807 | 151 | Kotlin | 2026-12-21 | Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control. |
+| [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) | 10980 | 1146 | PHP | 2026-12-21 | 📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance. |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113022 | 12658 | TypeScript | 2026-12-21 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
 | [nick-tonjum/open-webui-artifacts-overhaul](https://github.com/nick-tonjum/open-webui-artifacts-overhaul) (fork) | 300 | 11 | JavaScript | 2025-04-03 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65768 | 5160 | TypeScript | 2026-12-19 | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77337 | 8248 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274796 | 62799 | Python | 2026-12-20 | The agent that grows with you |
-| [Nutlope/roomGPT](https://github.com/Nutlope/roomGPT) | 10734 | 1489 | TypeScript | 2024-04-20 | Upload a photo of your room to generate your dream room with AI. |
-| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12520 | 1686 | Python | 2026-11-30 | PersonaPlex code. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 341225 | 30358 | Shell | 2026-12-18 | An agentic skills framework & software development methodology that works. |
-| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 96494 | 2133 | Python | 2026-12-18 | Self-hosted AI workspace. |
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191419 | 26494 | Shell | 2026-12-20 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
-| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4449 | 518 | Python | 2026-12-18 | A simple, secure MCP-to-OpenAPI proxy server |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161587 | 23434 | Svelte | 2026-12-19 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [openagents-org/openagents](https://github.com/openagents-org/openagents) | 4578 | 498 | TypeScript | 2026-12-20 | OpenAgents - The collaboration OS for AI agents |
-| [openai/skills](https://github.com/openai/skills) | 30549 | 2193 | Python | 2026-10-28 | Skills Catalog for Codex |
-| [openai/whisper](https://github.com/openai/whisper) | 115203 | 13966 | Python | 2026-08-31 | Robust Speech Recognition via Large-Scale Weak Supervision |
-| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27282 | 2144 | Python | 2026-11-27 | See, hear, and interact on your local devices. |
-| [opencode-ai/opencode](https://github.com/opencode-ai/opencode) 🗄️ | 13961 | 1836 | Go | 2025-09-18 | A powerful AI coding agent. Built for the terminal. |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95940 | 12911 | TypeScript | 2026-12-20 | 🙌 OpenHands: AI-Driven Development |
-| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13818 | 1836 | JavaScript | 2026-12-20 | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. |
-| [oraios/serena](https://github.com/oraios/serena) | 32402 | 2240 | Python | 2026-12-14 | A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 16037 | 2181 | TypeScript | 2026-12-20 | Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents. |
-| [osolmaz/pi-workflows](https://github.com/osolmaz/pi-workflows) | 376 | 22 | TypeScript | 2026-10-08 | Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent |
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65772 | 5167 | TypeScript | 2026-12-19 | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77331 | 8246 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275189 | 62933 | Python | 2026-12-21 | The agent that grows with you |
+| [Nutlope/roomGPT](https://github.com/Nutlope/roomGPT) | 10737 | 1489 | TypeScript | 2024-04-20 | Upload a photo of your room to generate your dream room with AI. |
+| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | 12533 | 1687 | Python | 2026-11-30 | PersonaPlex code. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 341793 | 30289 | Shell | 2026-12-18 | An agentic skills framework & software development methodology that works. |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 96510 | 2138 | Python | 2026-12-21 | Self-hosted AI workspace. |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191452 | 26488 | Shell | 2026-12-21 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
+| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4448 | 520 | Python | 2026-12-18 | A simple, secure MCP-to-OpenAPI proxy server |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161668 | 23452 | Svelte | 2026-12-21 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [openagents-org/openagents](https://github.com/openagents-org/openagents) | 4580 | 498 | TypeScript | 2026-12-21 | OpenAgents - The collaboration OS for AI agents |
+| [openai/skills](https://github.com/openai/skills) | 30653 | 2204 | Python | 2026-10-28 | Skills Catalog for Codex |
+| [openai/whisper](https://github.com/openai/whisper) | 115266 | 13980 | Python | 2026-08-31 | Robust Speech Recognition via Large-Scale Weak Supervision |
+| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27287 | 2144 | Python | 2026-11-27 | See, hear, and interact on your local devices. |
+| [opencode-ai/opencode](https://github.com/opencode-ai/opencode) 🗄️ | 13965 | 1825 | Go | 2025-09-18 | A powerful AI coding agent. Built for the terminal. |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96033 | 12923 | TypeScript | 2026-12-21 | 🙌 OpenHands: AI-Driven Development |
+| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13892 | 1847 | JavaScript | 2026-12-21 | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. |
+| [oraios/serena](https://github.com/oraios/serena) | 32429 | 2243 | Python | 2026-12-21 | A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 16071 | 2186 | TypeScript | 2026-12-21 | Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents. |
+| [osolmaz/pi-workflows](https://github.com/osolmaz/pi-workflows) | 377 | 22 | TypeScript | 2026-10-08 | Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent |
 | [owndev/Open-WebUI-Functions](https://github.com/owndev/Open-WebUI-Functions) | 399 | 51 | Python | 2026-10-11 | Open-WebUI-Functions is a collection of custom pipelines, filters, and integrations designed to enhance Open WebUI. These functions enable seamless interactions with Azure AI, N8N, Google Gemini and other AI models, providing dynamic request handling, preprocessing, and automation. |
 | [oyesaifi/icons8free](https://github.com/oyesaifi/icons8free) | 1 | 0 | CSS | 2022-11-16 | Icons8 Premium icon downloader free! |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 122435 | 11119 | Python | 2026-12-12 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
-| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 49486 | 3555 | Python | 2026-12-20 | A community-supported supercharged document management system: scan, index and archive all your documents |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 122719 | 11145 | Python | 2026-12-21 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 49515 | 3561 | Python | 2026-12-21 | A community-supported supercharged document management system: scan, index and archive all your documents |
 | [ParisNeo/lollms-webui](https://github.com/ParisNeo/lollms-webui) | 4792 | 584 | Python | 2026-12-08 | Lord of Large Language and Multi modal Systems Web User Interface |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2-v2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2-v2) 🗄️ | 53 | 23 | Lua | 2025-10-17 | Temporary clone of PoB 2 so we can work on it until the main branch is fixed |
 | [Peuqui/AIfred-Intelligence](https://github.com/Peuqui/AIfred-Intelligence) | 40 | 3 | Python | 2026-12-20 | 🤵 AIfred-Intelligence — self-hosted multi-agent assistant: debate modes (Symposion/Tribunal), voice (STT + streaming TTS, voice cloning), camera surveillance, RAG with long-term memory, web research, plugin tool calling. Via Web UI, Telegram, Discord, email or Echo Dot voice terminal. Backends: llama.cpp/llama-swap, Ollama, vLLM, cloud APIs. |
-| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) | 799 | 473 |  | 2026-12-20 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
-| [Piebald-AI/gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop) | 525 | 78 | TypeScript | 2026-12-07 | Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely. |
+| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) | 810 | 484 |  | 2026-12-21 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
+| [Piebald-AI/gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop) | 525 | 79 | TypeScript | 2026-12-07 | Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely. |
 | [poetiq-ai/poetiq-arc-agi-solver](https://github.com/poetiq-ai/poetiq-arc-agi-solver) | 1284 | 210 | Python | 2025-12-16 | This repository allows reproduction of Poetiq's record-breaking submission to the ARC-AGI-1 and ARC-AGI-2 benchmarks. |
-| [prevalentWare/opencode-goal-plugin](https://github.com/prevalentWare/opencode-goal-plugin) | 535 | 42 | TypeScript | 2026-12-17 | OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus. |
+| [prevalentWare/opencode-goal-plugin](https://github.com/prevalentWare/opencode-goal-plugin) | 535 | 42 | TypeScript | 2026-12-21 | OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus. |
 | [ProjectJaneAI/Jane-AI](https://github.com/ProjectJaneAI/Jane-AI) | 1 | 0 |  | 2025-05-27 | A personal journey to build a voice-interactive AI companion named Jane—using Python, Linux, and Raspberry Pi. Designed to evolve, learn, and live alongside the user. |
-| [punkpeye/awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | 6670 | 843 |  | 2026-06-07 | A collection of MCP clients. |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99404 | 23298 |  | 2026-12-16 | A collection of MCP servers. |
-| [purocean/yn](https://github.com/purocean/yn) | 6794 | 918 | TypeScript | 2026-12-16 | A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient. |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 36107 | 2937 | Rust | 2026-12-19 | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ |
-| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24808 | 2857 | Python | 2026-12-11 | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. |
-| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17349 | 1811 | Python | 2026-03-04 | Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc. |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31497 | 3672 | TypeScript | 2026-12-20 | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. |
-| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19847 | 1389 | TypeScript | 2026-12-17 | Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos. |
+| [punkpeye/awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | 6671 | 847 |  | 2026-06-07 | A collection of MCP clients. |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99452 | 23426 |  | 2026-12-16 | A collection of MCP servers. |
+| [purocean/yn](https://github.com/purocean/yn) | 6794 | 918 | TypeScript | 2026-12-21 | A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient. |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 36128 | 2941 | Rust | 2026-12-21 | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ |
+| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24836 | 2864 | Python | 2026-12-11 | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. |
+| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17350 | 1813 | Python | 2026-03-04 | Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc. |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31510 | 3645 | TypeScript | 2026-12-21 | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. |
+| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19851 | 1390 | TypeScript | 2026-12-17 | Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos. |
 | [raindropio/app](https://github.com/raindropio/app) | 1653 | 177 | JavaScript | 2026-12-18 | Source code of web app and browser extensions |
-| [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) | 517 | 91 | Python | 2026-12-02 | Android device control for hermes-agent — bridge app + Python toolset |
+| [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) | 518 | 91 | Python | 2026-12-20 | Android device control for hermes-agent — bridge app + Python toolset |
 | [refreshdotdev/web-eval-agent](https://github.com/refreshdotdev/web-eval-agent) 🗄️ | 1230 | 108 | Python | 2026-02-11 | An MCP server that autonomously evaluates web applications. |
-| [reorproject/reor](https://github.com/reorproject/reor) 🗄️ | 8520 | 522 | JavaScript | 2025-05-13 | Private & local AI personal knowledge management app for high entropy people. |
-| [Rheosoph/flow-like](https://github.com/Rheosoph/flow-like) | 994 | 81 | Rust | 2026-12-17 | Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization. |
-| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9669 | 999 | Kotlin | 2026-12-20 | RikkaHub is an Android APP that supports for multiple LLM providers. |
+| [reorproject/reor](https://github.com/reorproject/reor) 🗄️ | 8521 | 522 | JavaScript | 2025-05-13 | Private & local AI personal knowledge management app for high entropy people. |
+| [Rheosoph/flow-like](https://github.com/Rheosoph/flow-like) | 995 | 81 | Rust | 2026-12-20 | Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization. |
+| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9692 | 1001 | Kotlin | 2026-12-21 | RikkaHub is an Android APP that supports for multiple LLM providers. |
 | [robbyczgw-cla/hermes-web-search-plus](https://github.com/robbyczgw-cla/hermes-web-search-plus) | 454 | 40 | Python | 2026-12-16 | Give your Hermes agent the web as real sources, never a made-up answer — multi-provider search and extraction with an optional local, key-free DonSeTch option. |
-| [robocode-dev/tank-royale](https://github.com/robocode-dev/tank-royale) | 282 | 59 | Kotlin | 2026-12-20 | Git repository for Robocode Tank Royale |
-| [Roy3838/Observer](https://github.com/Roy3838/Observer) | 1830 | 163 | TypeScript | 2026-12-17 | The micro-agent framework that monitors anything for you. Running on local models. Open Source. |
+| [robocode-dev/tank-royale](https://github.com/robocode-dev/tank-royale) | 282 | 59 | Kotlin | 2026-12-21 | Git repository for Robocode Tank Royale |
+| [Roy3838/Observer](https://github.com/Roy3838/Observer) | 1829 | 163 | TypeScript | 2026-12-17 | The micro-agent framework that monitors anything for you. Running on local models. Open Source. |
 | [RUCKBReasoning/TableLLM](https://github.com/RUCKBReasoning/TableLLM) | 256 | 23 | Python | 2025-08-20 | TableLLM: Enabling Tabular Data Manipulation by LLMs in Real Office Usage Scenarios |
 | [RyoJerryYu/obsidian-memos-sync](https://github.com/RyoJerryYu/obsidian-memos-sync) | 80 | 17 | TypeScript | 2025-10-08 | Syncing Memos to Obsidian daily note. Fully compatible with official Daily Notes plugin, Calendar plugin and Periodic Notes plugin. |
 | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | 6930 | 333 |  | 2026-11-06 | A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos. |
 | [safzanpirani/pi-commandcode-provider](https://github.com/safzanpirani/pi-commandcode-provider) | 11 | 8 | TypeScript | 2026-12-10 | Pi extension that adds Command Code (commandcode.ai) as a model provider. DeepSeek V4 Pro, Kimi K2.6, Qwen 3.7 Max, etc. |
-| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5199 | 770 | Python | 2026-02-16 | Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems. |
-| [SesameAILabs/csm](https://github.com/SesameAILabs/csm) | 14763 | 1472 | Python | 2025-05-27 | A Conversational Speech Generation Model |
-| [seven1m/open-bibles](https://github.com/seven1m/open-bibles) | 556 | 122 | Python | 2026-11-27 | Repository of public domain and freely (libre) licensed bible translations in some standard XML formats. |
+| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5199 | 769 | Python | 2026-02-16 | Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems. |
+| [SesameAILabs/csm](https://github.com/SesameAILabs/csm) | 14764 | 1472 | Python | 2025-05-27 | A Conversational Speech Generation Model |
+| [seven1m/open-bibles](https://github.com/seven1m/open-bibles) | 556 | 121 | Python | 2026-11-27 | Repository of public domain and freely (libre) licensed bible translations in some standard XML formats. |
 | [severity1/claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver) | 1985 | 159 | Python | 2026-10-01 | Intelligent prompt improver hook for Claude Code. Type vibes, ship precision. |
 | [shrwnsan/clix-dev-flow](https://github.com/shrwnsan/clix-dev-flow) | 10 | 0 |  | 2025-10-14 | A simple Gemini CLI extension that brings AI development workflow patterns to your terminal. It helps you plan, design, and implement features through systematic commands with AI assistance. |
-| [shyamsaktawat/OpenAlpha_Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve) | 1062 | 159 | Python | 2025-05-31 | OpenAlpha_Evolve is an open-source Python framework inspired by the groundbreaking research on autonomous coding agents like DeepMind's AlphaEvolve. |
+| [shyamsaktawat/OpenAlpha_Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve) | 1063 | 159 | Python | 2025-05-31 | OpenAlpha_Evolve is an open-source Python framework inspired by the groundbreaking research on autonomous coding agents like DeepMind's AlphaEvolve. |
 | [Sidekick-Poe/Sidekick](https://github.com/Sidekick-Poe/Sidekick) | 529 | 70 | C# | 2026-12-19 | The main repository for the Sidekick project, a companion trade tool for Path of Exile and Path of Exile 2. |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188647 | 45768 | Python | 2026-12-20 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188665 | 45770 | Python | 2026-12-21 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
 | [simonw/raccoon-heist-codex](https://github.com/simonw/raccoon-heist-codex) | 6 | 1 | JavaScript | 2026-08-07 | Raccoon Heist implemented by GPT-5.6 Sol Ultra and Codex Desktop |
-| [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) | 12495 | 2620 | TypeScript | 2026-12-20 | Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump |
-| [simstudioai/sim](https://github.com/simstudioai/sim) | 30334 | 3962 | TypeScript | 2026-12-20 | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47762 | 3174 | TypeScript | 2026-12-20 | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
-| [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) | 7795 | 1689 |  | 2025-11-05 | A simple task management system for managing AI dev agents |
-| [SnosMe/awakened-poe-trade](https://github.com/SnosMe/awakened-poe-trade) | 2651 | 850 | TypeScript | 2026-11-30 | :heavy_dollar_sign: :hammer: Path of Exile app for price checking |
-| [somepaulo/MoreWaita](https://github.com/somepaulo/MoreWaita) | 1131 | 51 | Meson | 2026-12-02 | An expanded Adwaita-styled companion icon theme with extra icons for popular apps and MIME types to complement Gnome Shell's original icons. |
-| [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) (fork) | 20227 | 10643 | TypeScript | 2026-12-04 | Prompt, run, edit, and deploy full-stack web applications using any LLM you want! |
-| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22586 | 5900 | Jupyter Notebook | 2026-12-16 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. |
+| [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) | 12519 | 2624 | TypeScript | 2026-12-21 | Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump |
+| [simstudioai/sim](https://github.com/simstudioai/sim) | 30339 | 3963 | TypeScript | 2026-12-21 | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47775 | 3178 | TypeScript | 2026-12-21 | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
+| [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) | 7796 | 1688 |  | 2025-11-05 | A simple task management system for managing AI dev agents |
+| [SnosMe/awakened-poe-trade](https://github.com/SnosMe/awakened-poe-trade) | 2652 | 855 | TypeScript | 2026-11-30 | :heavy_dollar_sign: :hammer: Path of Exile app for price checking |
+| [somepaulo/MoreWaita](https://github.com/somepaulo/MoreWaita) | 1134 | 51 | Meson | 2026-12-02 | An expanded Adwaita-styled companion icon theme with extra icons for popular apps and MIME types to complement Gnome Shell's original icons. |
+| [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) (fork) | 20232 | 10639 | TypeScript | 2026-12-04 | Prompt, run, edit, and deploy full-stack web applications using any LLM you want! |
+| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22636 | 5906 | Jupyter Notebook | 2026-12-21 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. |
 | [stepfun-ai/gelab-zero](https://github.com/stepfun-ai/gelab-zero) | 2307 | 202 | Python | 2026-05-11 | STEP-GUI: The top GUI agent solution in the galaxy.  Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities. |
-| [storytold/artcraft](https://github.com/storytold/artcraft) | 44027 | 6683 | Rust | 2026-12-17 | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers |
-| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | 7726 | 796 | TypeScript | 2026-06-29 | AI Product Design Agent - Open Source |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21004 | 2300 | Python | 2026-12-14 | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] |
-| [SWE-agent/SWE-ReX](https://github.com/SWE-agent/SWE-ReX) | 680 | 144 | Python | 2026-12-14 | Sandboxed code execution for AI agents, locally or on the cloud. Massively parallel, easy to extend. Powering SWE-agent and more. |
-| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15784 | 2320 | Python | 2026-12-18 | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" |
-| [sybil-solutions/ai-data-extraction](https://github.com/sybil-solutions/ai-data-extraction) | 1453 | 126 | Python | 2026-10-07 | extract all your personal data history from cursor, codex, claude-code, windsurf, and trae |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | 44087 | 6689 | Rust | 2026-12-17 | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers |
+| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | 7730 | 797 | TypeScript | 2026-06-29 | AI Product Design Agent - Open Source |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21012 | 2300 | Python | 2026-12-14 | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] |
+| [SWE-agent/SWE-ReX](https://github.com/SWE-agent/SWE-ReX) | 683 | 143 | Python | 2026-12-14 | Sandboxed code execution for AI agents, locally or on the cloud. Massively parallel, easy to extend. Powering SWE-agent and more. |
+| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15794 | 2322 | Python | 2026-12-18 | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" |
+| [sybil-solutions/ai-data-extraction](https://github.com/sybil-solutions/ai-data-extraction) | 1455 | 126 | Python | 2026-10-07 | extract all your personal data history from cursor, codex, claude-code, windsurf, and trae |
 | [Synaptic-MCP/Synaptic](https://github.com/Synaptic-MCP/Synaptic) | 30 | 5 | TypeScript | 2025-05-26 | Decentralized AI Memory Connection Protocol - Making AI Truly Yours. A revolutionary protocol that gives you complete control over your AI memories and interactions across all platforms. |
 | [T3-Content/claude-blocker](https://github.com/T3-Content/claude-blocker) | 299 | 44 | TypeScript | 2026-01-01 |  |
-| [Taiko2k/Tauon](https://github.com/Taiko2k/Tauon) | 3056 | 179 | Python | 2026-12-18 | Music player from another galaxy :milky_way: |
+| [Taiko2k/Tauon](https://github.com/Taiko2k/Tauon) | 3067 | 180 | Python | 2026-12-20 | Music player from another galaxy :milky_way: |
 | [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui) | 28865 | 1229 | TypeScript | 2026-04-13 | Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. |
 | [tarun7r/deep-research-agent](https://github.com/tarun7r/deep-research-agent) | 193 | 34 | Python | 2026-04-04 | Multi-agent autonomous research system using LangGraph and LangChain. Generates citation-backed reports with credibility scoring and web search |
 | [Th0rgal/open-ralph-wiggum](https://github.com/Th0rgal/open-ralph-wiggum) | 1915 | 141 | TypeScript | 2026-12-06 | Type `ralph "prompt"` to start open code in a ralph loop. Also supports a prompt file & status check. Open Code, Claude Code, Codex, Copilot |
-| [The-Grand-Archives/Dark-Souls-III-CT-TGA](https://github.com/The-Grand-Archives/Dark-Souls-III-CT-TGA) | 177 | 20 | C | 2025-05-19 | Dark Souls III Cheat Engine table maintained by The Grand Archives. |
+| [The-Grand-Archives/Dark-Souls-III-CT-TGA](https://github.com/The-Grand-Archives/Dark-Souls-III-CT-TGA) | 178 | 20 | C | 2025-05-19 | Dark Souls III Cheat Engine table maintained by The Grand Archives. |
 | [The-Pocket/PocketFlow-Template-Python](https://github.com/The-Pocket/PocketFlow-Template-Python) | 397 | 113 | Python | 2025-08-04 | Pocket Flow Project Template: Agentic Coding for Python |
-| [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | 12814 | 1444 | Python | 2026-05-31 | Pocket Flow: Codebase to Tutorial |
+| [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | 12815 | 1443 | Python | 2026-05-31 | Pocket Flow: Codebase to Tutorial |
 | [Theblackcat98/AgenticPipelineCreator](https://github.com/Theblackcat98/AgenticPipelineCreator) 🗄️ | 1 | 0 | Python | 2025-06-24 | Merged into Awesome-AI-Python-Scripts on 2026-10-20 — the code now lives in the AgenticPipelineCreator/ folder there. This standalone repo is archived. |
 | [Theblackcat98/awesome-chatgpt-prompts](https://github.com/Theblackcat98/awesome-chatgpt-prompts) (fork) | 1 | 0 |  | 2023-02-04 | This repo includes ChatGPT prompt curation to use ChatGPT better. |
 | [Theblackcat98/CL-AI](https://github.com/Theblackcat98/CL-AI) | 1 | 0 | Python | 2026-11-30 | Minimal CLI/TUI that turns a local LLM into bash command suggestions. |
@@ -467,54 +467,54 @@ Click a category to jump to it, then expand its section to see the repos.
 | [Theblackcat98/opencode-workflow](https://github.com/Theblackcat98/opencode-workflow) | 1 | 1 | TypeScript | 2026-11-10 | A thin engineering-operating layer on top of opencode: delegate feature-level objectives to an agent team (lead orchestrator + planner/coder/reviewer/researcher subagents) that inspects, plans, implements, tests, reviews, documents, and commits — with worktree-based parallel isolation. |
 | [theJayTea/WritingTools](https://github.com/theJayTea/WritingTools) | 2581 | 181 | Swift | 2026-08-19 | The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more. |
 | [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | 5044 | 359 | Python | 2026-09-23 | Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 24631 | 1639 | TypeScript | 2026-12-20 | The Open Standard for Generative UI |
-| [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) | 8724 | 1268 | JavaScript | 2026-12-20 | A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc. |
-| [tintinweb/pi-subagents](https://github.com/tintinweb/pi-subagents) | 1562 | 372 | TypeScript | 2026-12-17 | Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ... |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 83119 | 6127 | TypeScript | 2026-12-20 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. |
-| [tom-doerr/zsh_codex](https://github.com/tom-doerr/zsh_codex) | 1731 | 93 | Python | 2025-03-22 | This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line. |
-| [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) | 5979 | 773 | TypeScript | 2026-12-20 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows. |
-| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16150 | 2322 |  | 2026-04-28 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 24738 | 1626 | TypeScript | 2026-12-21 | The Open Standard for Generative UI |
+| [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) | 8724 | 1268 | JavaScript | 2026-12-21 | A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc. |
+| [tintinweb/pi-subagents](https://github.com/tintinweb/pi-subagents) | 1564 | 373 | TypeScript | 2026-12-21 | Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ... |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 83163 | 6032 | TypeScript | 2026-12-21 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. |
+| [tom-doerr/zsh_codex](https://github.com/tom-doerr/zsh_codex) | 1731 | 94 | Python | 2025-03-22 | This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line. |
+| [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) | 5978 | 774 | TypeScript | 2026-12-21 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows. |
+| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16160 | 2332 |  | 2026-04-28 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code |
 | [travisvn/chatterbox-tts-api](https://github.com/travisvn/chatterbox-tts-api) | 705 | 158 | Python | 2025-12-23 | Local, OpenAI-compatible text-to-speech (TTS) API using Chatterbox, enabling users to generate voice cloned speech anywhere the OpenAI API is used (e.g. Open WebUI, AnythingLLM, etc.) |
 | [trendy-design/llmchat](https://github.com/trendy-design/llmchat) | 1073 | 198 | TypeScript | 2025-05-14 | Unified interface for AI chat, Agentic workflows and more ... |
 | [ttommyth/interactive-mcp](https://github.com/ttommyth/interactive-mcp) | 351 | 32 | TypeScript | 2025-11-20 | Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent |
-| [unkn0wn-root/resterm](https://github.com/unkn0wn-root/resterm) | 2023 | 62 | Go | 2026-12-19 | Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE. Plain .http files you can diff and version, with scripted tests, workflows, mocks, recorder, and a CLI runner. |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84771 | 7942 | Python | 2026-12-20 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. |
+| [unkn0wn-root/resterm](https://github.com/unkn0wn-root/resterm) | 2023 | 63 | Go | 2026-12-21 | Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE. Plain .http files you can diff and version, with scripted tests, workflows, mocks, recorder, and a CLI runner. |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84886 | 7952 | Python | 2026-12-21 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. |
 | [unsupportedpastels/mercury](https://github.com/unsupportedpastels/mercury) | 62 | 16 | Kotlin | 2026-12-12 | Mercury — a Hermes companion. Free, open-source mobile clients for Hermes Agent (Android + iOS). Unofficial; official endpoints only. |
-| [upstash/context7](https://github.com/upstash/context7) | 66730 | 3416 | TypeScript | 2026-12-18 | Context7 Platform -- Up-to-date docs for AI agents |
-| [usamaiqb/mark-reader](https://github.com/usamaiqb/mark-reader) | 80 | 7 | Kotlin | 2026-12-16 | Offline markdown and code reader with syntax highlighting |
-| [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) | 2308 | 303 | Swift | 2026-12-20 | Native iPhone app for your Hermes agent |
-| [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) | 13053 | 950 | Jupyter Notebook | 2025-10-25 |  |
-| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34601 | 1405 | C | 2026-11-20 | This project aims to enhance the working environment on Windows |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 44409 | 4016 | TypeScript | 2026-12-20 | The open agent skills tool - npx skills |
+| [upstash/context7](https://github.com/upstash/context7) | 66780 | 3426 | TypeScript | 2026-12-21 | Context7 Platform -- Up-to-date docs for AI agents |
+| [usamaiqb/mark-reader](https://github.com/usamaiqb/mark-reader) | 80 | 7 | Kotlin | 2026-12-21 | Offline markdown and code reader with syntax highlighting |
+| [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) | 2315 | 302 | Swift | 2026-12-21 | Native iPhone app for your Hermes agent |
+| [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) | 13052 | 950 | Jupyter Notebook | 2025-10-25 |  |
+| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34605 | 1405 | C | 2026-11-20 | This project aims to enhance the working environment on Windows |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 44561 | 4032 | TypeScript | 2026-12-21 | The open agent skills tool - npx skills |
 | [Viir/bots](https://github.com/Viir/bots) | 224 | 136 | Elm | 2026-12-19 | AI playing video games |
-| [vira-soft/vira-assets](https://github.com/vira-soft/vira-assets) | 11302 | 919 |  | 2026-09-25 | Vira Theme is the official successor of the popular Material Theme. This premium version is actively maintained, includes hand-curated icons and more features |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99195 | 26511 | Python | 2026-12-20 | A high-throughput and memory-efficient inference and serving engine for LLMs |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27431 | 3144 | Shell | 2026-12-13 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
-| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22853 | 1207 | Go | 2026-12-18 | An open-source, AI-integrated, cross-platform terminal for seamless workflows |
+| [vira-soft/vira-assets](https://github.com/vira-soft/vira-assets) | 11302 | 918 |  | 2026-09-25 | Vira Theme is the official successor of the popular Material Theme. This premium version is actively maintained, includes hand-curated icons and more features |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99283 | 26577 | Python | 2026-12-21 | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27453 | 3151 | Shell | 2026-12-21 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
+| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22860 | 1209 | Go | 2026-12-18 | An open-source, AI-integrated, cross-platform terminal for seamless workflows |
 | [waynesutton/promptstack](https://github.com/waynesutton/promptstack) 🗄️ | 78 | 18 | TypeScript | 2026-10-22 | A searchable collection of AI prompts and code gen cursor rules, for bolt.new, loveable, windsurf, trae, to enhance your workflow for developers. |
-| [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) | 1832 | 357 | HTML | 2026-12-20 | A huge list of great stuff you can get for free! |
+| [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) | 1832 | 363 | HTML | 2026-12-20 | A huge list of great stuff you can get for free! |
 | [wesammustafa/opencode-primer](https://github.com/wesammustafa/opencode-primer) | 425 | 31 | JavaScript | 2026-07-05 | Master OpenCode, the open-source AI coding agent — setup, agents, skills, plugins, MCP, Zen & headless CI. |
-| [witt3rd/oh-my-hermes](https://github.com/witt3rd/oh-my-hermes) | 412 | 38 | Python | 2026-09-27 | Oh My Hermes (OMH) — Multi-agent orchestration skills for Hermes Agent. Inspired by oh-my-claudecode, rebuilt natively for Hermes primitives. |
+| [witt3rd/oh-my-hermes](https://github.com/witt3rd/oh-my-hermes) | 413 | 38 | Python | 2026-09-27 | Oh My Hermes (OMH) — Multi-agent orchestration skills for Hermes Agent. Inspired by oh-my-claudecode, rebuilt natively for Hermes primitives. |
 | [wrefgtzweve/combo-gen](https://github.com/wrefgtzweve/combo-gen) | 4 | 1 | Go | 2024-02-16 | A tool to generate realistic looking email:pass combinations |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43979 | 4646 | Python | 2026-12-14 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
-| [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent) | 9454 | 946 | Python | 2026-12-14 | Mobile-Agent: The Powerful GUI Agent Family |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145241 | 34541 |  | 2026-10-12 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models |
-| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 28334 | 5312 | Rust | 2026-09-29 | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
+| [wshobson/agents](https://github.com/wshobson/agents) | 44007 | 4649 | Python | 2026-12-21 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
+| [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent) | 9459 | 946 | Python | 2026-12-14 | Mobile-Agent: The Powerful GUI Agent Family |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145258 | 34546 |  | 2026-10-12 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 28354 | 5310 | Rust | 2026-09-29 | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
 | [xaspx/hermes-control-interface](https://github.com/xaspx/hermes-control-interface) | 904 | 128 | JavaScript | 2026-06-28 | A self-hosted web dashboard for the Hermes AI agent stack. Provides a browser-based terminal, file explorer, session overview, cron management, system metrics, and an agent status panel — all behind a single password gate. |
-| [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) | 35806 | 3402 | Python | 2024-05-18 | Official Code for DragGAN (SIGGRAPH 2023) |
-| [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection) | 32574 | 1784 |  | 2026-12-20 | 🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！ |
+| [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) | 35804 | 3402 | Python | 2024-05-18 | Official Code for DragGAN (SIGGRAPH 2023) |
+| [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection) | 32578 | 1784 |  | 2026-12-21 | 🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！ |
 | [xou816/spot](https://github.com/xou816/spot) | 2361 | 131 | Rust | 2025-10-13 | UNMAINTAINED! Please check out active forks |
 | [Xthebuilder/JRVS](https://github.com/Xthebuilder/JRVS) | 241 | 26 | Python | 2026-08-18 | JRVS Local AI Assitant RAG knowledge base Powered by whatever local AI you choose. |
 | [YassWorks/Ally](https://github.com/YassWorks/Ally) | 240 | 18 | Python | 2026-11-18 | A private, provider-agnostic AI agent for your terminal. |
 | [ysharma3501/FastNeuTTS](https://github.com/ysharma3501/FastNeuTTS) | 119 | 10 | Python | 2025-11-24 | A highly optimized engine for neutts-air model to generate minutes of audio in seconds. Over 200x realtime on modern hardware! |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15533 | 1611 | Python | 2026-12-16 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15540 | 1611 | Python | 2026-12-16 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
 | [zai-org/GLM-4](https://github.com/zai-org/GLM-4) | 7081 | 626 | Python | 2026-08-05 | GLM-4 series: Open Multilingual Multimodal Chat LMs \| 开源多语言多模态对话模型 |
-| [zai-org/GLM-V](https://github.com/zai-org/GLM-V) | 2411 | 199 | Python | 2026-11-06 | GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning |
-| [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | 26816 | 4081 | Python | 2026-03-06 | An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone |
-| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10498 | 883 |  | 2026-12-20 | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. |
-| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3990 | 419 | Rust | 2026-12-20 | A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents. |
-| [Zfinix/aster](https://github.com/Zfinix/aster) | 145 | 15 | Rust | 2026-10-31 | An open-source agent harness for software work. |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46617 | 7042 | PowerShell | 2026-12-20 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
+| [zai-org/GLM-V](https://github.com/zai-org/GLM-V) | 2413 | 200 | Python | 2026-11-06 | GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning |
+| [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | 26823 | 4083 | Python | 2026-03-06 | An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone |
+| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10500 | 883 |  | 2026-12-21 | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. |
+| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3994 | 421 | Rust | 2026-12-21 | A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents. |
+| [Zfinix/aster](https://github.com/Zfinix/aster) | 145 | 15 | Rust | 2026-12-21 | An open-source agent harness for software work. |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46676 | 7041 | PowerShell | 2026-12-20 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
 
 </details>
 
@@ -526,38 +526,38 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 6179 | 465 |  | 2026-12-18 | Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent. |
+| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 6180 | 467 |  | 2026-12-21 | Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent. |
 | [5k-mirrors/awesome-poe-2](https://github.com/5k-mirrors/awesome-poe-2) | 71 | 17 |  | 2026-02-11 | A collection of awesome Path of Exile 2 resources |
-| [adi1090x/rofi](https://github.com/adi1090x/rofi) | 8868 | 402 | Shell | 2026-05-31 | A huge collection of Rofi based custom Applets, Launchers & Powermenus. |
-| [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) 🗄️ | 20705 | 1580 | Shell | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
-| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 38121 | 2576 |  | 2025-08-28 | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. |
-| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17333 | 1975 | Python | 2026-12-19 | A collection of projects showcasing RAG, agents, workflows, and other AI use cases |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7015 | 639 | Lua | 2026-12-20 | awesome window manager |
-| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 10568 | 2902 |  | 2026-11-02 | A curated list of Claude Skills. |
-| [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | 67626 | 12301 |  | 2026-11-26 | Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 570147 | 53174 | Markdown | 2026-11-19 | Master programming by recreating your favorite technologies from scratch. |
+| [adi1090x/rofi](https://github.com/adi1090x/rofi) | 8869 | 402 | Shell | 2026-05-31 | A huge collection of Rofi based custom Applets, Launchers & Powermenus. |
+| [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) 🗄️ | 20703 | 1584 | Shell | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
+| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 38121 | 2575 |  | 2025-08-28 | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. |
+| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17336 | 1976 | Python | 2026-12-21 | A collection of projects showcasing RAG, agents, workflows, and other AI use cases |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7017 | 639 | Lua | 2026-12-21 | awesome window manager |
+| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 10570 | 2935 |  | 2026-11-02 | A curated list of Claude Skills. |
+| [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | 67626 | 12303 |  | 2026-11-26 | Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 570371 | 53181 | Markdown | 2026-12-21 | Master programming by recreating your favorite technologies from scratch. |
 | [crackerica/Awesome-Linux-Software](https://github.com/crackerica/Awesome-Linux-Software) | 94 | 9 | Python | 2018-05-14 |  |
 | [Devaro3/awesome-opendirectories](https://github.com/Devaro3/awesome-opendirectories) | 307 | 27 |  | 2025-01-28 | Websites for data hoarders - grouped by category |
-| [dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | 6344 | 916 | TypeScript | 2026-09-29 | 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. |
-| [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) 🗄️ | 86106 | 9602 |  | 2024-07-29 | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: |
+| [dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | 6343 | 916 | TypeScript | 2026-09-29 | 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. |
+| [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) 🗄️ | 86123 | 9602 |  | 2024-07-29 | :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: |
 | [ephraimduncan/awesome-developer-dictionary](https://github.com/ephraimduncan/awesome-developer-dictionary) 🗄️ | 216 | 47 |  | 2024-02-18 | 📖 A curated list of definitions of programming terms. |
-| [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | 42274 | 2470 | JavaScript | 2024-07-28 | The best design tools and plugins for everything 👉 |
-| [hackerkid/bots](https://github.com/hackerkid/bots) | 1594 | 186 |  | 2024-02-23 | :zap: Tools for building bots |
-| [Igglybuff/awesome-piracy](https://github.com/Igglybuff/awesome-piracy) 🗄️ | 26920 | 2291 | HTML | 2023-06-18 | A curated list of awesome warez and piracy links |
-| [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | 75033 | 15730 | Python | 2026-12-19 | A curated list of awesome Machine Learning frameworks, libraries and software. |
-| [natowi/photogrammetry_datasets](https://github.com/natowi/photogrammetry_datasets) | 377 | 48 |  | 2026-12-13 | Collection of 350+ datasets for photogrammetry |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291908 | 36939 | Python | 2026-12-14 | Curated list of project-based tutorials |
-| [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui) | 2134 | 392 | Rust | 2026-12-16 | A curated list of TUI apps and libraries built with Ratatui |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 555703 | 39198 |  | 2026-09-02 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] |
+| [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | 42283 | 2474 | JavaScript | 2024-07-28 | The best design tools and plugins for everything 👉 |
+| [hackerkid/bots](https://github.com/hackerkid/bots) | 1593 | 185 |  | 2024-02-23 | :zap: Tools for building bots |
+| [Igglybuff/awesome-piracy](https://github.com/Igglybuff/awesome-piracy) 🗄️ | 26914 | 2291 | HTML | 2023-06-18 | A curated list of awesome warez and piracy links |
+| [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | 75037 | 15732 | Python | 2026-12-21 | A curated list of awesome Machine Learning frameworks, libraries and software. |
+| [natowi/photogrammetry_datasets](https://github.com/natowi/photogrammetry_datasets) | 378 | 48 |  | 2026-12-13 | Collection of 350+ datasets for photogrammetry |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291954 | 36942 | Python | 2026-12-21 | Curated list of project-based tutorials |
+| [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui) | 2134 | 393 | Rust | 2026-12-21 | A curated list of TUI apps and libraries built with Ratatui |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 556347 | 39223 |  | 2026-09-02 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] |
 | [terremoth/awesome-m5stack-cardputer](https://github.com/terremoth/awesome-m5stack-cardputer) | 830 | 41 |  | 2026-12-14 | Awesome M5Stack Cardputer |
 | [Theblackcat98/awesome-chatgpt-prompts](https://github.com/Theblackcat98/awesome-chatgpt-prompts) (fork) | 1 | 0 |  | 2023-02-04 | This repo includes ChatGPT prompt curation to use ChatGPT better. |
-| [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17254 | 1166 | Shell | 2026-12-15 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
+| [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17258 | 1167 | Shell | 2026-12-15 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
 | [Tobee1406/Awesome-Yandex-Dorks](https://github.com/Tobee1406/Awesome-Yandex-Dorks) | 12 | 2 |  | 2024-06-20 | A collection of Awesome Yandex Dorks. |
-| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16150 | 2322 |  | 2026-04-28 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 341280 | 29262 | Python | 2026-12-19 | The definitive list that answers "I want to do X in Python, which tool should I use?" |
-| [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) | 1832 | 357 | HTML | 2026-12-20 | A huge list of great stuff you can get for free! |
+| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16160 | 2332 |  | 2026-04-28 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 341548 | 29268 | Python | 2026-12-20 | The definitive list that answers "I want to do X in Python, which tool should I use?" |
+| [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) | 1832 | 363 | HTML | 2026-12-20 | A huge list of great stuff you can get for free! |
 | [zcraber/Freebies-Hub](https://github.com/zcraber/Freebies-Hub) | 268 | 37 |  | 2026-11-03 | Curated list of some super-useful but not-so-popular websites which offer FREE downloadables like images, vectors, videos, music, templates etc. |
-| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10498 | 883 |  | 2026-12-20 | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. |
+| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10500 | 883 |  | 2026-12-21 | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. |
 
 </details>
 
@@ -571,75 +571,75 @@ Click a category to jump to it, then expand its section to see the repos.
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [0xcro3dile/answerui](https://github.com/0xcro3dile/answerui) | 44 | 0 | TypeScript | 2026-12-02 | Open-source alternative to ChatGPT's Intelligent UI. Answers arrive as live charts, forms and calculators. Works with any OpenAI-compatible model, in the cloud or local. |
 | [accelerated-text/accelerated-text](https://github.com/accelerated-text/accelerated-text) | 805 | 47 | JavaScript | 2023-03-10 | Accelerated Text is a no-code natural language generation platform. It will help you construct document plans which define how your data is converted to textual descriptions varying in wording and structure. |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23220 | 2058 | TypeScript | 2026-12-20 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| [allusion-app/Allusion](https://github.com/allusion-app/Allusion) | 916 | 91 | TypeScript | 2024-04-23 | A free and open source desktop application for managing your visual library |
+| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23671 | 2003 | TypeScript | 2026-12-21 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| [allusion-app/Allusion](https://github.com/allusion-app/Allusion) | 916 | 92 | TypeScript | 2024-04-23 | A free and open source desktop application for managing your visual library |
 | [altenull/json-sea](https://github.com/altenull/json-sea) | 416 | 49 | TypeScript | 2025-12-11 | 🌊 Dive deep into the JSON Sea! |
-| [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100674 | 54594 | TypeScript | 2026-12-20 | An enterprise-class UI design language and React UI library |
-| [AutomaApp/automa](https://github.com/AutomaApp/automa) | 21739 | 2334 | Vue | 2026-03-02 | A browser extension for automating your browser by connecting blocks |
+| [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100688 | 54592 | TypeScript | 2026-12-21 | An enterprise-class UI design language and React UI library |
+| [AutomaApp/automa](https://github.com/AutomaApp/automa) | 21739 | 2333 | Vue | 2026-03-02 | A browser extension for automating your browser by connecting blocks |
 | [bluzi/awesome-google-tasks](https://github.com/bluzi/awesome-google-tasks) | 114 | 22 | JavaScript | 2023-03-04 | :rocket: Google Tasks for humans: Alternative Web UI for Google Tasks made with React |
 | [btmills/geopattern](https://github.com/btmills/geopattern) | 1842 | 213 | JavaScript | 2021-05-19 | Generate beautiful SVG patterns |
-| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129792 | 12497 | JavaScript | 2026-12-17 | Coding articles to level up your development skills |
-| [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) | 2828 | 298 | TypeScript | 2026-12-18 | Blazing fast file vault written in TypeScript! 🚀 |
-| [ddoemonn/interior](https://github.com/ddoemonn/interior) | 1303 | 62 | TypeScript | 2026-12-19 | micro-interactions for react, built for the half-second after a click |
-| [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) | 32984 | 1772 | TypeScript | 2026-12-18 | A JavaScript library to position floating elements and create interactions for them. |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460426 | 46910 | TypeScript | 2026-12-20 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [gethomepage/homepage](https://github.com/gethomepage/homepage) | 34141 | 2195 | JavaScript | 2026-12-20 | A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. |
+| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129792 | 12499 | JavaScript | 2026-12-17 | Coding articles to level up your development skills |
+| [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) | 2830 | 298 | TypeScript | 2026-12-18 | Blazing fast file vault written in TypeScript! 🚀 |
+| [ddoemonn/interior](https://github.com/ddoemonn/interior) | 1303 | 62 | TypeScript | 2026-12-21 | micro-interactions for react, built for the half-second after a click |
+| [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) | 32980 | 1773 | TypeScript | 2026-12-18 | A JavaScript library to position floating elements and create interactions for them. |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460446 | 46907 | TypeScript | 2026-12-21 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [gethomepage/homepage](https://github.com/gethomepage/homepage) | 34158 | 2197 | JavaScript | 2026-12-21 | A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. |
 | [hexdocom/lemonai](https://github.com/hexdocom/lemonai) | 1575 | 317 | JavaScript | 2026-02-03 | Lemon AI is the first Full-stack Open-source Self-Evolving General AI Agent, offering a fully local alternative to Agentic platforms like Manus & Genspark AI.🔔 Official updates   X(twitter) @LemonAI_cc |
-| [huggingface/chat-ui](https://github.com/huggingface/chat-ui) | 11082 | 1746 | TypeScript | 2026-12-18 | The open source codebase powering HuggingChat |
+| [huggingface/chat-ui](https://github.com/huggingface/chat-ui) | 11081 | 1745 | TypeScript | 2026-12-21 | The open source codebase powering HuggingChat |
 | [ibelick/zola](https://github.com/ibelick/zola) | 1549 | 292 | TypeScript | 2025-12-11 | Open chat interface for all your models. |
-| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4749 | 394 | TypeScript | 2026-12-18 | The open-source visual AI programming environment and TypeScript library |
+| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4748 | 393 | TypeScript | 2026-12-18 | The open-source visual AI programming environment and TypeScript library |
 | [IT-ess/tauri-plugin-mobile-sharetarget](https://github.com/IT-ess/tauri-plugin-mobile-sharetarget) | 15 | 2 | Rust | 2026-10-03 | A Tauri plugin to handle share intents to your app, even when the webview is not available (with a queue). |
-| [joemccann/dillinger](https://github.com/joemccann/dillinger) | 8295 | 1161 | TypeScript | 2026-12-16 | The last Markdown editor, ever. |
-| [john-smilga/react-projects](https://github.com/john-smilga/react-projects) | 5127 | 3913 | CSS | 2026-12-16 | 23 React projects for practicing hooks, forms, context and routing, each with starter and finished code. |
+| [joemccann/dillinger](https://github.com/joemccann/dillinger) | 8296 | 1159 | TypeScript | 2026-12-16 | The last Markdown editor, ever. |
+| [john-smilga/react-projects](https://github.com/john-smilga/react-projects) | 5129 | 3912 | CSS | 2026-12-16 | 23 React projects for practicing hooks, forms, context and routing, each with starter and finished code. |
 | [JordanKnott/taskcafe](https://github.com/JordanKnott/taskcafe) | 5217 | 474 | TypeScript | 2023-07-23 | An open source project management tool with Kanban boards |
 | [JuanCruzMedina/juancruzmedina](https://github.com/JuanCruzMedina/juancruzmedina) | 13 | 0 | TypeScript | 2026-09-16 | Portfolio Website built with Next.js and HeroUI! |
-| [kando-menu/kando](https://github.com/kando-menu/kando) | 6823 | 267 | TypeScript | 2026-12-14 | 🌸 Do things with utmost efficiency. |
+| [kando-menu/kando](https://github.com/kando-menu/kando) | 6839 | 268 | TypeScript | 2026-12-21 | 🌸 Do things with utmost efficiency. |
 | [kunkunsh/kunkun](https://github.com/kunkunsh/kunkun) | 1310 | 54 | TypeScript | 2026-11-17 | An open source, cross-platform, extensible app launcher. |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157401 | 10525 | Python | 2026-12-20 | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157414 | 10530 | Python | 2026-12-21 | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. |
 | [lencx/nofwl](https://github.com/lencx/nofwl) | 4116 | 383 | Rust | 2024-01-23 | NoFWL Desktop Application |
-| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | 13217 | 750 | Kotlin | 2026-12-16 | An alternative frontend for YouTube, for Android. |
-| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | 11245 | 1260 | TypeScript | 2026-12-01 | Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. |
-| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26634 | 1812 | TypeScript | 2026-12-20 | Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24310 | 4593 | JavaScript | 2026-12-20 | MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. |
-| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17531 | 1741 | Python | 2026-12-19 | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 |
-| [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 54304 | 10781 | JavaScript | 2026-12-20 | PDF Reader in JavaScript |
-| [mui/material-ui](https://github.com/mui/material-ui) | 99513 | 32445 | JavaScript | 2026-12-20 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. |
-| [NotionX/react-notion-x](https://github.com/NotionX/react-notion-x) | 5448 | 638 | TypeScript | 2026-10-18 | Fast and accurate React renderer for Notion. TS batteries included. ⚡️ |
-| [novnc/noVNC](https://github.com/novnc/noVNC) | 14302 | 2713 | JavaScript | 2026-12-16 | VNC client web application |
+| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | 13222 | 747 | Kotlin | 2026-12-16 | An alternative frontend for YouTube, for Android. |
+| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | 11250 | 1262 | TypeScript | 2026-12-01 | Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26666 | 1814 | TypeScript | 2026-12-21 | Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24311 | 4587 | JavaScript | 2026-12-21 | MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. |
+| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17541 | 1743 | Python | 2026-12-19 | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 |
+| [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 54313 | 10784 | JavaScript | 2026-12-21 | PDF Reader in JavaScript |
+| [mui/material-ui](https://github.com/mui/material-ui) | 99521 | 32444 | JavaScript | 2026-12-21 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. |
+| [NotionX/react-notion-x](https://github.com/NotionX/react-notion-x) | 5448 | 638 | TypeScript | 2026-12-21 | Fast and accurate React renderer for Notion. TS batteries included. ⚡️ |
+| [novnc/noVNC](https://github.com/novnc/noVNC) | 14306 | 2712 | JavaScript | 2026-12-16 | VNC client web application |
 | [pacocoursey/Opus](https://github.com/pacocoursey/Opus) | 314 | 19 | JavaScript | 2023-01-07 | minimal note-taking app |
-| [palantir/blueprint](https://github.com/palantir/blueprint) | 22303 | 2391 | TypeScript | 2026-12-18 | A React-based UI toolkit for the web |
-| [piqnt/svgexport](https://github.com/piqnt/svgexport) | 952 | 89 | JavaScript | 2026-12-05 | SVG to PNG/JPEG command-line tool and Node.js module |
-| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4465 | 298 | HTML | 2026-11-24 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
-| [plasmicapp/plasmic](https://github.com/plasmicapp/plasmic) | 7206 | 739 | TypeScript | 2026-12-15 | Visual builder for React. Build apps, websites, and content. Integrate with your codebase. |
+| [palantir/blueprint](https://github.com/palantir/blueprint) | 22305 | 2390 | TypeScript | 2026-12-21 | A React-based UI toolkit for the web |
+| [piqnt/svgexport](https://github.com/piqnt/svgexport) | 951 | 89 | JavaScript | 2026-12-05 | SVG to PNG/JPEG command-line tool and Node.js module |
+| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4472 | 298 | HTML | 2026-11-24 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
+| [plasmicapp/plasmic](https://github.com/plasmicapp/plasmic) | 7207 | 739 | TypeScript | 2026-12-15 | Visual builder for React. Build apps, websites, and content. Integrate with your codebase. |
 | [pmndrs/leva](https://github.com/pmndrs/leva) | 6289 | 238 | TypeScript | 2025-11-09 | 🌋 React-first components GUI |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291908 | 36939 | Python | 2026-12-14 | Curated list of project-based tutorials |
-| [PranshulGG/WeatherMaster](https://github.com/PranshulGG/WeatherMaster) | 3218 | 155 | Kotlin | 2026-12-17 | A Weather app for android with multiple sources 🌦🌞☔ |
-| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19847 | 1389 | TypeScript | 2026-12-17 | Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291954 | 36942 | Python | 2026-12-21 | Curated list of project-based tutorials |
+| [PranshulGG/WeatherMaster](https://github.com/PranshulGG/WeatherMaster) | 3220 | 156 | Kotlin | 2026-12-21 | A Weather app for android with multiple sources 🌦🌞☔ |
+| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19851 | 1390 | TypeScript | 2026-12-17 | Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos. |
 | [react-dnd/react-dnd](https://github.com/react-dnd/react-dnd) | 21621 | 1987 | TypeScript | 2025-07-06 | Drag and Drop for React |
-| [release-argus/Argus](https://github.com/release-argus/Argus) | 871 | 35 | Go | 2026-12-20 | Argus is a lightweight monitor to notify of new software releases via Gotify/Slack/other messages and/or WebHooks. |
-| [Sandakan/Nora](https://github.com/Sandakan/Nora) | 1270 | 66 | TypeScript | 2026-12-20 | An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar. |
-| [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21649 | 1381 | TypeScript | 2026-12-19 | A collection of common interactive command line user interfaces. |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131105 | 11133 | TypeScript | 2026-12-19 | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. |
+| [release-argus/Argus](https://github.com/release-argus/Argus) | 878 | 36 | Go | 2026-12-21 | Argus is a lightweight monitor to notify of new software releases via Gotify/Slack/other messages and/or WebHooks. |
+| [Sandakan/Nora](https://github.com/Sandakan/Nora) | 1269 | 66 | TypeScript | 2026-12-20 | An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar. |
+| [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21649 | 1381 | TypeScript | 2026-12-21 | A collection of common interactive command line user interfaces. |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131218 | 11130 | TypeScript | 2026-12-19 | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. |
 | [ShoroukAziz/notion_widgets](https://github.com/ShoroukAziz/notion_widgets) | 649 | 2952 | HTML | 2024-12-24 | A set of HTML widgets that could be embedded into  Notion.so  https://www.notion.so/ pages. For more see https://blog.shorouk.dev/notion-widgets-gallery/ |
-| [SnosMe/awakened-poe-trade](https://github.com/SnosMe/awakened-poe-trade) | 2651 | 850 | TypeScript | 2026-11-30 | :heavy_dollar_sign: :hammer: Path of Exile app for price checking |
-| [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) | 39890 | 1402 | Rust | 2026-12-20 | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. |
-| [swamimalode07/rare-ui](https://github.com/swamimalode07/rare-ui) | 2786 | 133 | TypeScript | 2026-12-20 | A collection of rare, ready-to-use UI components and animations you can actually drop into your next project. Free and open source. |
-| [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) | 29265 | 1563 | TypeScript | 2025-12-13 | The best way to start a full-stack, typesafe Next.js app |
-| [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) | 5431 | 516 | TypeScript | 2026-12-19 | TagSpaces is an offline, open source, document manager with tagging support |
+| [SnosMe/awakened-poe-trade](https://github.com/SnosMe/awakened-poe-trade) | 2652 | 855 | TypeScript | 2026-11-30 | :heavy_dollar_sign: :hammer: Path of Exile app for price checking |
+| [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) | 39910 | 1403 | Rust | 2026-12-21 | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. |
+| [swamimalode07/rare-ui](https://github.com/swamimalode07/rare-ui) | 2787 | 133 | TypeScript | 2026-12-20 | A collection of rare, ready-to-use UI components and animations you can actually drop into your next project. Free and open source. |
+| [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) | 29267 | 1561 | TypeScript | 2025-12-13 | The best way to start a full-stack, typesafe Next.js app |
+| [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) | 5434 | 516 | TypeScript | 2026-12-21 | TagSpaces is an offline, open source, document manager with tagging support |
 | [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui) | 28865 | 1229 | TypeScript | 2026-04-13 | Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 24631 | 1639 | TypeScript | 2026-12-20 | The Open Standard for Generative UI |
-| [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) | 8724 | 1268 | JavaScript | 2026-12-20 | A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc. |
-| [Token-Gremlin/natural-disasters](https://github.com/Token-Gremlin/natural-disasters) | 317 | 42 | JavaScript | 2026-09-01 | Fully procedural cinematic ocean and extreme weather simulation in the browser. Multi-cascade FFT waves, volumetric clouds, hurricanes and tsunamis - every pixel generated on the GPU at runtime, zero external assets. Three.js / WebGL2 / GLSL3. |
-| [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) | 5979 | 773 | TypeScript | 2026-12-20 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows. |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 24738 | 1626 | TypeScript | 2026-12-21 | The Open Standard for Generative UI |
+| [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) | 8724 | 1268 | JavaScript | 2026-12-21 | A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc. |
+| [Token-Gremlin/natural-disasters](https://github.com/Token-Gremlin/natural-disasters) | 320 | 43 | JavaScript | 2026-09-01 | Fully procedural cinematic ocean and extreme weather simulation in the browser. Multi-cascade FFT waves, volumetric clouds, hurricanes and tsunamis - every pixel generated on the GPU at runtime, zero external assets. Three.js / WebGL2 / GLSL3. |
+| [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) | 5978 | 774 | TypeScript | 2026-12-21 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows. |
 | [trendy-design/llmchat](https://github.com/trendy-design/llmchat) | 1073 | 198 | TypeScript | 2025-05-14 | Unified interface for AI chat, Agentic workflows and more ... |
 | [tryretool/react-retool](https://github.com/tryretool/react-retool) | 44 | 12 | JavaScript | 2024-06-28 |  |
-| [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 40408 | 1079 | TypeScript | 2026-11-24 | 🌈 React for interactive command-line apps |
+| [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 40412 | 1080 | TypeScript | 2026-11-24 | 🌈 React for interactive command-line apps |
 | [vanjs-org/van](https://github.com/vanjs-org/van) | 4470 | 110 | JavaScript | 2026-11-01 | 🍦 VanJS: World's smallest reactive UI framework. Incredibly Powerful, Insanely Small - Everyone can build a useful UI app in an hour. |
-| [vincerubinetti/svg-to-png](https://github.com/vincerubinetti/svg-to-png) | 402 | 39 | TypeScript | 2026-09-17 | Convert SVGs to PNGs right in your browser, reliably and correctly |
-| [vsmode/pixel8](https://github.com/vsmode/pixel8) | 2132 | 64 | JavaScript | 2024-06-06 | A collection of low-res primitives for creating art and games in React |
+| [vincerubinetti/svg-to-png](https://github.com/vincerubinetti/svg-to-png) | 402 | 39 | TypeScript | 2026-12-20 | Convert SVGs to PNGs right in your browser, reliably and correctly |
+| [vsmode/pixel8](https://github.com/vsmode/pixel8) | 2134 | 64 | JavaScript | 2024-06-06 | A collection of low-res primitives for creating art and games in React |
 | [w00000dy/WLED-GUI](https://github.com/w00000dy/WLED-GUI) | 284 | 15 | JavaScript | 2026-10-01 | Cross-platform desktop app for WLED |
 | [yourselfhosted/slash](https://github.com/yourselfhosted/slash) | 3194 | 146 | TypeScript | 2026-08-24 | An open source, self-hosted platform for sharing and managing your most frequently used links. Easily create customizable, human-readable shortcuts to streamline your link management. |
-| [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | 6876 | 662 | TypeScript | 2026-12-16 | A Desktop App for YouTube Music |
+| [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | 6880 | 663 | TypeScript | 2026-12-16 | A Desktop App for YouTube Music |
 | [zerebos/ghostty-config](https://github.com/zerebos/ghostty-config) | 4373 | 84 | TypeScript | 2026-12-19 | A beautiful config generator for Ghostty terminal. |
 
 </details>
@@ -652,25 +652,25 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [11cafe/local-manus](https://github.com/11cafe/local-manus) | 131 | 31 | TypeScript | 2025-06-16 | AI agent, local alternative for Manus, specializing in marketing. |
-| [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) | 17896 | 10508 | SCSS | 2026-11-18 | Github Pages template based upon HTML and Markdown for personal, portfolio-based websites. |
-| [AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor) | 273 | 23 | TypeScript | 2026-12-19 | Real-time display of the current session's context window usage and remaining amount for Antigravity |
-| [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | 20387 | 1540 | TypeScript | 2026-12-16 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
-| [Anmol-Baranwal/Cool-GIFs-For-GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | 2147 | 987 | Markdown | 2024-09-28 | 🤝 Awesome List of GIFs & avatars to use in GitHub. |
+| [11cafe/local-manus](https://github.com/11cafe/local-manus) | 131 | 30 | TypeScript | 2025-06-16 | AI agent, local alternative for Manus, specializing in marketing. |
+| [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) | 17901 | 10504 | SCSS | 2026-11-18 | Github Pages template based upon HTML and Markdown for personal, portfolio-based websites. |
+| [AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor](https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor) | 273 | 23 | TypeScript | 2026-12-21 | Real-time display of the current session's context window usage and remaining amount for Antigravity |
+| [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | 20443 | 1550 | TypeScript | 2026-12-21 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
+| [Anmol-Baranwal/Cool-GIFs-For-GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | 2148 | 987 | Markdown | 2024-09-28 | 🤝 Awesome List of GIFs & avatars to use in GitHub. |
 | [AnthonyMichaelTDM/DRG-Save-Editor](https://github.com/AnthonyMichaelTDM/DRG-Save-Editor) | 158 | 26 | Python | 2026-02-15 | Rock and stone! |
-| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56549 | 6958 | Jupyter Notebook | 2026-12-15 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
-| [APKLab/APKLab](https://github.com/APKLab/APKLab) | 4099 | 351 | TypeScript | 2026-07-16 | Android Reverse-Engineering Workbench for VS Code |
-| [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41692 | 9768 | C++ | 2026-12-17 | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
-| [atopile/atopile](https://github.com/atopile/atopile) | 4216 | 274 | Python | 2026-10-14 | Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ |
-| [azukaar/Cosmos-Server](https://github.com/azukaar/Cosmos-Server) | 6216 | 249 | Go | 2026-12-14 | ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot) |
-| [backnotprop/pstack](https://github.com/backnotprop/pstack) | 8503 | 592 | TypeScript | 2026-12-19 | Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56604 | 6964 | Jupyter Notebook | 2026-12-15 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
+| [APKLab/APKLab](https://github.com/APKLab/APKLab) | 4102 | 351 | TypeScript | 2026-07-16 | Android Reverse-Engineering Workbench for VS Code |
+| [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41718 | 9777 | C++ | 2026-12-17 | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
+| [atopile/atopile](https://github.com/atopile/atopile) | 4221 | 274 | Python | 2026-10-14 | Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ |
+| [azukaar/Cosmos-Server](https://github.com/azukaar/Cosmos-Server) | 6217 | 249 | Go | 2026-12-14 | ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot) |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | 8663 | 589 | TypeScript | 2026-12-21 | Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering |
 | [BambuTools/bambulabs_api](https://github.com/BambuTools/bambulabs_api) | 331 | 61 | Python | 2026-08-13 | Unofficial BambuLab 3D Printers Python API |
-| [Byron/dua-cli](https://github.com/Byron/dua-cli) | 6602 | 202 | Rust | 2026-12-14 | View disk space usage and delete unwanted data, fast. |
+| [Byron/dua-cli](https://github.com/Byron/dua-cli) | 6603 | 202 | Rust | 2026-12-14 | View disk space usage and delete unwanted data, fast. |
 | [Caeden117/ChroMapper](https://github.com/Caeden117/ChroMapper) | 360 | 105 | C# | 2026-11-24 | GitHub repository for ChroMapper, the Unity-based map editor for Beat Saber. |
-| [camel-ai/owl](https://github.com/camel-ai/owl) | 20204 | 2284 | Python | 2026-12-14 | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation |
-| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20040 | 365 | TypeScript | 2026-07-25 | 😸 Soothing pastel theme for the high-spirited! |
+| [camel-ai/owl](https://github.com/camel-ai/owl) | 20208 | 2284 | Python | 2026-12-21 | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation |
+| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20042 | 365 | TypeScript | 2026-07-25 | 😸 Soothing pastel theme for the high-spirited! |
 | [catppuccin/github](https://github.com/catppuccin/github) 🗄️ | 277 | 19 | CSS | 2023-07-22 | 🐈‍⬛ Soothing pastel theme for GitHub |
-| [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) | 523 | 24 |  | 2026-12-19 | 🏠 Soothing pastel theme for Home Assistant |
+| [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) | 524 | 24 |  | 2026-12-19 | 🏠 Soothing pastel theme for Home Assistant |
 | [catppuccin/mdBook](https://github.com/catppuccin/mdBook) | 233 | 15 | Handlebars | 2026-12-18 | 🎊 Soothing pastel theme for mdBook |
 | [catppuccin/reddit](https://github.com/catppuccin/reddit) 🗄️ | 32 | 1 | CSS | 2023-07-22 | ⬆️ Soothing pastel theme for Reddit |
 | [catppuccin/sharex](https://github.com/catppuccin/sharex) | 40 | 2 | Nix | 2026-04-05 | 📸 Soothing pastel theme & image effects for ShareX |
@@ -678,108 +678,108 @@ Click a category to jump to it, then expand its section to see the repos.
 | [catppuccin/telegram](https://github.com/catppuccin/telegram) | 312 | 19 | Just | 2025-06-07 | 💬 Soothing pastel theme for Telegram |
 | [catppuccin/theme.park](https://github.com/catppuccin/theme.park) | 18 | 0 | CSS | 2026-06-18 | 🎢 Soothing pastel theme for theme.park |
 | [catppuccin/windows-files](https://github.com/catppuccin/windows-files) | 205 | 7 | PowerShell | 2026-06-20 | 🍪 Soothing pastel theme for Windows Files |
-| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129792 | 12497 | JavaScript | 2026-12-17 | Coding articles to level up your development skills |
-| [cinnyapp/cinny-desktop](https://github.com/cinnyapp/cinny-desktop) | 895 | 133 | JavaScript | 2026-12-17 | Yet another matrix client for desktop |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 570147 | 53174 | Markdown | 2026-11-19 | Master programming by recreating your favorite technologies from scratch. |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16578 | 2112 | TypeScript | 2026-12-20 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
+| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129792 | 12499 | JavaScript | 2026-12-17 | Coding articles to level up your development skills |
+| [cinnyapp/cinny-desktop](https://github.com/cinnyapp/cinny-desktop) | 895 | 133 | JavaScript | 2026-12-21 | Yet another matrix client for desktop |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 570371 | 53181 | Markdown | 2026-12-21 | Master programming by recreating your favorite technologies from scratch. |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16656 | 2127 | TypeScript | 2026-12-21 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
 | [CosmicFrontierLabs/unlinked](https://github.com/CosmicFrontierLabs/unlinked) | 134 | 6 | Rust | 2026-11-24 | An increasingly feature complete simulink standin |
-| [daattali/beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) | 5836 | 17261 | HTML | 2026-10-15 | ✨ Build a beautiful and simple website in literally minutes. Demo at https://beautifuljekyll.com |
+| [daattali/beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) | 5836 | 17262 | HTML | 2026-10-15 | ✨ Build a beautiful and simple website in literally minutes. Demo at https://beautifuljekyll.com |
 | [dacctal/pkgit](https://github.com/dacctal/pkgit) 🗄️ | 224 | 2 | Nim | 2026-05-28 | This repository is a very old version of pkgit and is completely inactive. The new version is hosted on symlinx.net |
-| [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl) | 5002 | 394 | TypeScript | 2026-11-24 | AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode |
-| [dessalines/thumb-key](https://github.com/dessalines/thumb-key) | 1612 | 351 | Kotlin | 2026-12-19 | A privacy-conscious Android keyboard made for your thumbs |
+| [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl) | 5004 | 394 | TypeScript | 2026-11-24 | AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode |
+| [dessalines/thumb-key](https://github.com/dessalines/thumb-key) | 1615 | 351 | Kotlin | 2026-12-20 | A privacy-conscious Android keyboard made for your thumbs |
 | [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux) | 541 | 71 | Shell | 2026-09-16 | Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools. |
-| [Dicklesworthstone/beads_rust](https://github.com/Dicklesworthstone/beads_rust) | 1191 | 139 | Rust | 2026-12-17 | Fast Rust port of Steve Yegge's beads: local-first, non-invasive issue tracker storing tasks in SQLite with JSONL export for git collaboration |
-| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12852 | 486 | Go | 2026-12-19 | A rich terminal UI for GitHub that doesn't break your flow. |
-| [Doriandarko/make-it-heavy](https://github.com/Doriandarko/make-it-heavy) | 1115 | 180 | Python | 2025-07-16 | A Python framework that emulates Grok Heavy functionality using intelligent multi-agent orchestration. Deploy 4 (or more) specialized AI agents in parallel to deliver comprehensive, multi-perspective analysis on any query. |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22633 | 2880 | TypeScript | 2026-12-19 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
+| [Dicklesworthstone/beads_rust](https://github.com/Dicklesworthstone/beads_rust) | 1194 | 139 | Rust | 2026-12-21 | Fast Rust port of Steve Yegge's beads: local-first, non-invasive issue tracker storing tasks in SQLite with JSONL export for git collaboration |
+| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12853 | 488 | Go | 2026-12-19 | A rich terminal UI for GitHub that doesn't break your flow. |
+| [Doriandarko/make-it-heavy](https://github.com/Doriandarko/make-it-heavy) | 1114 | 180 | Python | 2025-07-16 | A Python framework that emulates Grok Heavy functionality using intelligent multi-agent orchestration. Deploy 4 (or more) specialized AI agents in parallel to deliver comprehensive, multi-perspective analysis on any query. |
+| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22648 | 2882 | TypeScript | 2026-12-20 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
 | [Enveloppe/obsidian-enveloppe](https://github.com/Enveloppe/obsidian-enveloppe) | 914 | 44 | TypeScript | 2026-11-25 | Enveloppe helps you to publish your notes on a GitHub repository from your Obsidian Vault, for free! |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 180426 | 22886 | MDX | 2026-12-20 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
-| [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 10057 | 650 | PowerShell | 2026-12-20 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
-| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 18110 | 1799 | Python | 2026-12-18 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
-| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | 55628 | 25073 | TypeScript | 2026-08-13 | Build AI Agents, Visually |
-| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27757 | 3131 | Python | 2026-12-20 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460426 | 46910 | TypeScript | 2026-12-20 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [frostybiscuit/transparent-zen](https://github.com/frostybiscuit/transparent-zen) | 215 | 39 | CSS | 2026-10-26 | A browser extension specifically for Zen Browser to make websites transparent and match the browsers aesthetics |
-| [gelstudios/gitfiti](https://github.com/gelstudios/gitfiti) | 8449 | 1143 | Python | 2024-10-28 | abusing github commit history for the lulz |
-| [git-bahn/git-graph](https://github.com/git-bahn/git-graph) | 1028 | 62 | Rust | 2026-12-07 | Command line tool to show clear git graphs arranged for your branching model |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180485 | 22889 | MDX | 2026-12-21 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
+| [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 10058 | 650 | PowerShell | 2026-12-20 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
+| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 18127 | 1798 | Python | 2026-12-18 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
+| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | 55625 | 25067 | TypeScript | 2026-08-13 | Build AI Agents, Visually |
+| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27760 | 3130 | Python | 2026-12-20 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460446 | 46907 | TypeScript | 2026-12-21 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [frostybiscuit/transparent-zen](https://github.com/frostybiscuit/transparent-zen) | 216 | 39 | CSS | 2026-10-26 | A browser extension specifically for Zen Browser to make websites transparent and match the browsers aesthetics |
+| [gelstudios/gitfiti](https://github.com/gelstudios/gitfiti) | 8448 | 1143 | Python | 2024-10-28 | abusing github commit history for the lulz |
+| [git-bahn/git-graph](https://github.com/git-bahn/git-graph) | 1027 | 62 | Rust | 2026-12-07 | Command line tool to show clear git graphs arranged for your branching model |
 | [github/codespaces-django](https://github.com/github/codespaces-django) | 133 | 162 | Python | 2025-06-20 |  |
 | [github/government.github.com](https://github.com/github/government.github.com) | 2046 | 1003 | Ruby | 2026-12-15 | Gather, curate, and feature stories of public servants and civic hackers using GitHub as part of their open government innovations |
-| [github/spec-kit](https://github.com/github/spec-kit) | 156367 | 14025 | Python | 2026-12-17 | 💫 Toolkit to help you get started with SDD or any other process! |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 44216 | 8580 | TypeScript | 2026-12-18 | 📨 The ultimate agentic social media scheduling tool 🤖 |
-| [google/go-github](https://github.com/google/go-github) | 11364 | 2587 | Go | 2026-12-20 | Go library for accessing the GitHub v3 API |
+| [github/spec-kit](https://github.com/github/spec-kit) | 156476 | 14032 | Python | 2026-12-21 | 💫 Toolkit to help you get started with SDD or any other process! |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 44290 | 8599 | TypeScript | 2026-12-21 | 📨 The ultimate agentic social media scheduling tool 🤖 |
+| [google/go-github](https://github.com/google/go-github) | 11364 | 2589 | Go | 2026-12-20 | Go library for accessing the GitHub v3 API |
 | [hans/obsidian-citation-plugin](https://github.com/hans/obsidian-citation-plugin) | 1353 | 131 | TypeScript | 2024-06-13 | Obsidian plugin which integrates your academic reference manager with the Obsidian editor. Search your references from within Obsidian and automatically create and reference literature notes for papers and books. |
-| [henson/Scraper](https://github.com/henson/Scraper) | 151 | 26 | Go | 2026-12-20 | Tracking the most popular Github repos, updated daily. |
+| [henson/Scraper](https://github.com/henson/Scraper) | 151 | 26 | Go | 2026-12-21 | Tracking the most popular Github repos, updated daily. |
 | [hyprwm/hyprland-plugins](https://github.com/hyprwm/hyprland-plugins) | 1493 | 217 | C++ | 2026-12-19 | Official plugins for Hyprland |
-| [imfing/hextra](https://github.com/imfing/hextra) | 2450 | 445 | HTML | 2026-12-19 | 🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites |
+| [imfing/hextra](https://github.com/imfing/hextra) | 2450 | 444 | HTML | 2026-12-19 | 🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites |
 | [inkle/inky](https://github.com/inkle/inky) | 2779 | 347 | JavaScript | 2026-05-05 | An editor for ink: inkle's narrative scripting language |
-| [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29399 | 3182 | TypeScript | 2026-12-19 | Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. |
-| [jackyzha0/hugo-obsidian](https://github.com/jackyzha0/hugo-obsidian) 🗄️ | 156 | 64 | Go | 2023-07-12 | simple GitHub action to parse Markdown Links into a .json file for Hugo |
-| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23897 | 2812 | Go | 2026-12-17 | The most customisable and low-latency cross platform/shell prompt renderer |
+| [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29430 | 3188 | TypeScript | 2026-12-21 | Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. |
+| [jackyzha0/hugo-obsidian](https://github.com/jackyzha0/hugo-obsidian) 🗄️ | 156 | 62 | Go | 2023-07-12 | simple GitHub action to parse Markdown Links into a .json file for Hugo |
+| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23896 | 2812 | Go | 2026-12-21 | The most customisable and low-latency cross platform/shell prompt renderer |
 | [jasonlong/cayman-theme](https://github.com/jasonlong/cayman-theme) | 1535 | 307 | CSS | 2023-10-04 | A responsive theme for GitHub Pages |
 | [jgravelle/AutoGroq](https://github.com/jgravelle/AutoGroq) | 1507 | 438 | Python | 2024-12-23 | AutoGroq is a groundbreaking tool that revolutionizes the way users interact with Autogen™ and other AI assistants. By dynamically generating tailored teams of AI agents based on your project requirements, AutoGroq eliminates the need for manual configuration and allows you to tackle any question, problem, or project with ease and efficiency. |
 | [joelzanden/mine](https://github.com/joelzanden/mine) | 3 | 0 | Rust | 2024-09-03 | CLI for color-coding project windows, enhancing workspace organization |
-| [joemccann/dillinger](https://github.com/joemccann/dillinger) | 8295 | 1161 | TypeScript | 2026-12-16 | The last Markdown editor, ever. |
-| [KalyanM45/AI-Project-Gallery](https://github.com/KalyanM45/AI-Project-Gallery) | 7237 | 1419 |  | 2026-12-06 | This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts. |
-| [kando-menu/kando](https://github.com/kando-menu/kando) | 6823 | 267 | TypeScript | 2026-12-14 | 🌸 Do things with utmost efficiency. |
+| [joemccann/dillinger](https://github.com/joemccann/dillinger) | 8296 | 1159 | TypeScript | 2026-12-16 | The last Markdown editor, ever. |
+| [KalyanM45/AI-Project-Gallery](https://github.com/KalyanM45/AI-Project-Gallery) | 7239 | 1420 |  | 2026-12-06 | This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts. |
+| [kando-menu/kando](https://github.com/kando-menu/kando) | 6839 | 268 | TypeScript | 2026-12-21 | 🌸 Do things with utmost efficiency. |
 | [kdcokenny/opencode-workspace](https://github.com/kdcokenny/opencode-workspace) 🗄️ | 584 | 44 | TypeScript | 2026-09-16 | Bundled multi-agent orchestration harness for OpenCode. One install, complete control. |
 | [kefir500/apk-editor-studio](https://github.com/kefir500/apk-editor-studio) | 1727 | 209 | C++ | 2025-01-19 | Powerful yet easy to use APK editor for PC and Mac. |
 | [KonradIT/goprowifihack](https://github.com/KonradIT/goprowifihack) 🗄️ | 2175 | 333 |  | 2023-05-03 | Unofficial GoPro WiFi API Documentation - HTTP GET requests for commands, status, livestreaming and media query. |
-| [ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem) | 1385 | 124 | HTML | 2026-12-20 | Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & skill picks, and a curated catalog of 240+ ecosystem tools with live GitHub data |
+| [ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem) | 1389 | 124 | HTML | 2026-12-21 | Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & skill picks, and a curated catalog of 240+ ecosystem tools with live GitHub data |
 | [kwsch/NHSE](https://github.com/kwsch/NHSE) | 1271 | 296 | C# | 2026-05-23 | Animal Crossing: New Horizons save editor |
-| [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 136158 | 23457 | Markdown | 2026-10-18 | Crack LeetCode, not only how, but also why. |
+| [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 136159 | 23453 | Markdown | 2026-10-18 | Crack LeetCode, not only how, but also why. |
 | [learnbyexample/TUI-apps](https://github.com/learnbyexample/TUI-apps) | 1027 | 67 | Python | 2026-02-02 | Terminal User Interface (TUI) apps |
-| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26634 | 1812 | TypeScript | 2026-12-20 | Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26666 | 1814 | TypeScript | 2026-12-21 | Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. |
 | [lyuai/agentok](https://github.com/lyuai/agentok) | 426 | 66 | TypeScript | 2026-07-08 | AG2 Visualized - Build Multi-Agentic Apps with Drag-and-Drop. |
 | [MaggieAppleton/digital-gardeners](https://github.com/MaggieAppleton/digital-gardeners) | 4901 | 209 | JavaScript | 2024-06-22 | Resources, links, projects, and ideas for gardeners tending their digital notes on the public interwebs |
-| [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | 13621 | 26981 | HTML | 2026-12-15 | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. |
+| [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | 13621 | 26974 | HTML | 2026-12-15 | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. |
 | [MrMarble/drg-editor](https://github.com/MrMarble/drg-editor) | 44 | 38 | TypeScript | 2023-07-19 | Deep Rock galactic save editor |
 | [mui-toolkit/mui-toolkit](https://github.com/mui-toolkit/mui-toolkit) | 18 | 0 | JavaScript | 2023-01-09 | A custom theme editor for Material UI |
 | [n0xa/m5stick-nemo](https://github.com/n0xa/m5stick-nemo) | 1347 | 209 | C | 2026-07-15 | M5 Stick C firmware for high-tech pranks and digital self defense |
 | [NakedTrashPanda/OneCommander-Catppuccin-Theme](https://github.com/NakedTrashPanda/OneCommander-Catppuccin-Theme) | 23 | 0 |  | 2026-10-27 | Catppuccin theme for the file manager "OneCommander" |
 | [namazso/SecureUxTheme](https://github.com/namazso/SecureUxTheme) | 3167 | 215 | C++ | 2025-06-30 | 🎨 A secure boot compatible in-memory UxTheme patcher |
-| [nasa-gibs/worldview](https://github.com/nasa-gibs/worldview) | 1985 | 362 | JavaScript | 2026-12-18 | Interactive interface for browsing global, full-resolution satellite imagery |
+| [nasa-gibs/worldview](https://github.com/nasa-gibs/worldview) | 1985 | 362 | JavaScript | 2026-12-21 | Interactive interface for browsing global, full-resolution satellite imagery |
 | [nelsonwerd/idea-to-ship-skills](https://github.com/nelsonwerd/idea-to-ship-skills) | 94 | 6 | Shell | 2026-08-04 | Composable Agent Skills (Claude + OpenAI Codex) for taking an idea from fuzzy → validated → sequenced build → shipped — a manual tier (ideate, deep-dive, prompt-pack) and an autonomous tier (autopilot, build-loop, audit-and-fix). |
 | [open-forest-observatory/automate-metashape](https://github.com/open-forest-observatory/automate-metashape) | 116 | 34 | Python | 2026-10-05 | Easy, reproducible Metashape photogrammetry workflows |
-| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27282 | 2144 | Python | 2026-11-27 | See, hear, and interact on your local devices. |
-| [orderedlist/minimal](https://github.com/orderedlist/minimal) | 2477 | 867 | CSS | 2023-10-10 | A Theme for GitHub Pages |
-| [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5423 | 481 | C++ | 2026-12-09 | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. |
-| [QuantumBadger/RedReader](https://github.com/QuantumBadger/RedReader) | 2765 | 537 | Java | 2026-10-10 | An unofficial open source Android app for Reddit. |
-| [Rikj000/Android-Auto-XLauncher-Unlocked](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) | 343 | 25 | Kotlin | 2026-04-04 | Custom Android Auto launcher, unleash your AA app, unlock more features! |
-| [robocode-dev/tank-royale](https://github.com/robocode-dev/tank-royale) | 282 | 59 | Kotlin | 2026-12-20 | Git repository for Robocode Tank Royale |
+| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27287 | 2144 | Python | 2026-11-27 | See, hear, and interact on your local devices. |
+| [orderedlist/minimal](https://github.com/orderedlist/minimal) | 2478 | 867 | CSS | 2023-10-10 | A Theme for GitHub Pages |
+| [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5427 | 482 | C++ | 2026-12-21 | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. |
+| [QuantumBadger/RedReader](https://github.com/QuantumBadger/RedReader) | 2766 | 537 | Java | 2026-10-10 | An unofficial open source Android app for Reddit. |
+| [Rikj000/Android-Auto-XLauncher-Unlocked](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) | 344 | 25 | Kotlin | 2026-04-04 | Custom Android Auto launcher, unleash your AA app, unlock more features! |
+| [robocode-dev/tank-royale](https://github.com/robocode-dev/tank-royale) | 282 | 59 | Kotlin | 2026-12-21 | Git repository for Robocode Tank Royale |
 | [RyoJerryYu/obsidian-memos-sync](https://github.com/RyoJerryYu/obsidian-memos-sync) | 80 | 17 | TypeScript | 2025-10-08 | Syncing Memos to Obsidian daily note. Fully compatible with official Daily Notes plugin, Calendar plugin and Periodic Notes plugin. |
-| [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) | 12648 | 692 |  | 2026-12-20 | This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.  🪄 ⭐ |
+| [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) | 12650 | 694 |  | 2026-12-21 | This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.  🪄 ⭐ |
 | [sejjy/mechabar](https://github.com/sejjy/mechabar) | 891 | 77 | CSS | 2026-11-29 | A mecha-themed Waybar configuration |
 | [severity1/claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver) | 1985 | 159 | Python | 2026-10-01 | Intelligent prompt improver hook for Claude Code. Type vibes, ship precision. |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123636 | 14025 | Python | 2026-12-20 | Hunt down social media accounts by username across social networks |
-| [simstudioai/sim](https://github.com/simstudioai/sim) | 30334 | 3962 | TypeScript | 2026-12-20 | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. |
-| [skills/github-pages](https://github.com/skills/github-pages) | 3346 | 9037 |  | 2026-02-05 | Create a site or blog from your GitHub repositories with GitHub Pages. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123785 | 13975 | Python | 2026-12-21 | Hunt down social media accounts by username across social networks |
+| [simstudioai/sim](https://github.com/simstudioai/sim) | 30339 | 3963 | TypeScript | 2026-12-21 | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. |
+| [skills/github-pages](https://github.com/skills/github-pages) | 3348 | 9038 |  | 2026-02-05 | Create a site or blog from your GitHub repositories with GitHub Pages. |
 | [slab/quill](https://github.com/slab/quill) | 47376 | 3666 | TypeScript | 2025-07-25 | Quill is a modern WYSIWYG editor built for compatibility and extensibility |
 | [sofianedjerbi/batimg](https://github.com/sofianedjerbi/batimg) | 55 | 0 | Rust | 2025-12-19 | Fast image/video printing in your terminal |
-| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22586 | 5900 | Jupyter Notebook | 2026-12-16 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. |
-| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 24058 | 8147 | Rust | 2026-12-20 | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46852 | 4482 | Python | 2026-12-20 | Streamlit — The agent-native framework for data apps and dashboards. |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21004 | 2300 | Python | 2026-12-14 | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] |
-| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15784 | 2320 | Python | 2026-12-18 | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" |
+| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22636 | 5906 | Jupyter Notebook | 2026-12-21 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 24158 | 8155 | Rust | 2026-12-21 | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46867 | 4485 | Python | 2026-12-21 | Streamlit — The agent-native framework for data apps and dashboards. |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21012 | 2300 | Python | 2026-12-14 | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] |
+| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15794 | 2322 | Python | 2026-12-18 | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" |
 | [Synaptic-MCP/Synaptic](https://github.com/Synaptic-MCP/Synaptic) | 30 | 5 | TypeScript | 2025-05-26 | Decentralized AI Memory Connection Protocol - Making AI Truly Yours. A revolutionary protocol that gives you complete control over your AI memories and interactions across all platforms. |
-| [Taiko2k/Tauon](https://github.com/Taiko2k/Tauon) | 3056 | 179 | Python | 2026-12-18 | Music player from another galaxy :milky_way: |
+| [Taiko2k/Tauon](https://github.com/Taiko2k/Tauon) | 3067 | 180 | Python | 2026-12-20 | Music player from another galaxy :milky_way: |
 | [Theblackcat98/ASCII-Everything](https://github.com/Theblackcat98/ASCII-Everything) | 2 | 0 | JavaScript | 2026-10-20 | A collection of python and javascripts tools and programs I made to play with the terminal. |
 | [theJayTea/WritingTools](https://github.com/theJayTea/WritingTools) | 2581 | 181 | Swift | 2026-08-19 | The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more. |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 83119 | 6127 | TypeScript | 2026-12-20 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. |
-| [Token-Gremlin/natural-disasters](https://github.com/Token-Gremlin/natural-disasters) | 317 | 42 | JavaScript | 2026-09-01 | Fully procedural cinematic ocean and extreme weather simulation in the browser. Multi-cascade FFT waves, volumetric clouds, hurricanes and tsunamis - every pixel generated on the GPU at runtime, zero external assets. Three.js / WebGL2 / GLSL3. |
-| [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) | 10959 | 389 | C++ | 2026-12-16 | A focused launcher for your desktop - native, fast, extensible |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 83163 | 6032 | TypeScript | 2026-12-21 | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. |
+| [Token-Gremlin/natural-disasters](https://github.com/Token-Gremlin/natural-disasters) | 320 | 43 | JavaScript | 2026-09-01 | Fully procedural cinematic ocean and extreme weather simulation in the browser. Multi-cascade FFT waves, volumetric clouds, hurricanes and tsunamis - every pixel generated on the GPU at runtime, zero external assets. Three.js / WebGL2 / GLSL3. |
+| [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) | 10976 | 393 | C++ | 2026-12-16 | A focused launcher for your desktop - native, fast, extensible |
 | [Viir/bots](https://github.com/Viir/bots) | 224 | 136 | Elm | 2026-12-19 | AI playing video games |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27431 | 3144 | Shell | 2026-12-13 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27453 | 3151 | Shell | 2026-12-21 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases |
 | [wiiznokes/gitnote](https://github.com/wiiznokes/gitnote) | 183 | 22 | Kotlin | 2026-12-08 | Android note app with real file. Can be sync with git providers such as Github |
 | [winthemers/wiki](https://github.com/winthemers/wiki) | 203 | 2 | HTML | 2022-08-22 | 📚 Guides you need to start your windows ricing journey. |
-| [wled/WLED](https://github.com/wled/WLED) | 19281 | 4585 | C++ | 2026-12-20 | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43979 | 4646 | Python | 2026-12-14 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
+| [wled/WLED](https://github.com/wled/WLED) | 19288 | 4590 | C++ | 2026-12-21 | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! |
+| [wshobson/agents](https://github.com/wshobson/agents) | 44007 | 4649 | Python | 2026-12-21 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
 | [x0rzavi/x0rzavi](https://github.com/x0rzavi/x0rzavi) | 12 | 7 | Python | 2026-11-04 | Automatically generated & updated GitHub profile |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145241 | 34541 |  | 2026-10-12 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models |
-| [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) | 35806 | 3402 | Python | 2024-05-18 | Official Code for DragGAN (SIGGRAPH 2023) |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145258 | 34546 |  | 2026-10-12 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models |
+| [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) | 35804 | 3402 | Python | 2024-05-18 | Official Code for DragGAN (SIGGRAPH 2023) |
 | [yumedev40/Yume-Visual-Novel-Editor](https://github.com/yumedev40/Yume-Visual-Novel-Editor) | 96 | 4 | GDScript | 2020-02-13 | Yume is an addon for the Godot game engine that provides an integrated editor for creating visual novel games. |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15533 | 1611 | Python | 2026-12-16 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15540 | 1611 | Python | 2026-12-16 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
 | [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) | 2334 | 98 | TypeScript | 2026-12-05 | VS Code in the terminal |
-| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3990 | 419 | Rust | 2026-12-20 | A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents. |
+| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3994 | 421 | Rust | 2026-12-21 | A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents. |
 | [ZzzLc0405/photo-abstract-editorial](https://github.com/ZzzLc0405/photo-abstract-editorial) | 6223 | 362 |  | 2026-08-19 |  |
 
 </details>
@@ -788,7 +788,7 @@ Click a category to jump to it, then expand its section to see the repos.
 
 <a id="other"></a>
 <details>
-<summary><strong>Other</strong> (106 repositories)</summary>
+<summary><strong>Other</strong> (105 repositories)</summary>
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
@@ -796,108 +796,107 @@ Click a category to jump to it, then expand its section to see the repos.
 | [aat440hz/RFIDCopy-M5Cardputer](https://github.com/aat440hz/RFIDCopy-M5Cardputer) | 39 | 3 | C++ | 2024-03-12 |  |
 | [altaurog/pdfforms](https://github.com/altaurog/pdfforms) | 63 | 23 | Python | 2022-02-04 | Populate fillable pdf forms from csv data file |
 | [AmNotAGoose/PPTX-Presentation-Generator](https://github.com/AmNotAGoose/PPTX-Presentation-Generator) | 152 | 31 | Python | 2025-01-31 |  |
-| [amosblomqvist/pi-config](https://github.com/amosblomqvist/pi-config) | 1300 | 125 | TypeScript | 2026-08-25 | My personal pi config. |
+| [amosblomqvist/pi-config](https://github.com/amosblomqvist/pi-config) | 1302 | 125 | TypeScript | 2026-08-25 | My personal pi config. |
 | [amosblomqvist/pi-dictate](https://github.com/amosblomqvist/pi-dictate) | 78 | 21 | TypeScript | 2026-08-31 | Dictation extension for pi. |
 | [antoinelame/GazeTracking](https://github.com/antoinelame/GazeTracking) | 2660 | 618 | Python | 2026-04-27 | 👀 Eye Tracking library easily implementable to your projects |
 | [arfan-on-clouds/hyprclouds](https://github.com/arfan-on-clouds/hyprclouds) | 391 | 13 | CSS | 2025-02-02 |  |
 | [arsium/EagleMonitorRAT](https://github.com/arsium/EagleMonitorRAT) 🗄️ | 515 | 155 | C# | 2026-02-25 | Remote Access Tool Written In C# |
-| [Artemis-RGB/Artemis](https://github.com/Artemis-RGB/Artemis) | 1225 | 93 | C# | 2026-12-18 | Provides advanced unified lighting across many different brands RGB peripherals |
-| [austinhuang0131/austinhuang0131](https://github.com/austinhuang0131/austinhuang0131) | 25 | 8 |  | 2026-12-20 |  |
-| [baskerville/bspwm](https://github.com/baskerville/bspwm) | 8356 | 441 | C | 2026-06-19 | A tiling window manager based on binary space partitioning |
+| [Artemis-RGB/Artemis](https://github.com/Artemis-RGB/Artemis) | 1225 | 93 | C# | 2026-12-21 | Provides advanced unified lighting across many different brands RGB peripherals |
+| [austinhuang0131/austinhuang0131](https://github.com/austinhuang0131/austinhuang0131) | 25 | 8 |  | 2026-12-21 |  |
+| [baskerville/bspwm](https://github.com/baskerville/bspwm) | 8354 | 441 | C | 2026-06-19 | A tiling window manager based on binary space partitioning |
 | [bewee/tuya-adapter](https://github.com/bewee/tuya-adapter) | 8 | 9 | JavaScript | 2023-07-18 |  |
-| [bhaskatripathi/pdfGPT](https://github.com/bhaskatripathi/pdfGPT) | 7159 | 824 | Python | 2026-03-06 | PDF GPT allows you to chat with the contents of your PDF file by using GPT capabilities. The most effective open source solution to turn your pdf files in a chatbot! |
+| [bhaskatripathi/pdfGPT](https://github.com/bhaskatripathi/pdfGPT) | 7159 | 823 | Python | 2026-03-06 | PDF GPT allows you to chat with the contents of your PDF file by using GPT capabilities. The most effective open source solution to turn your pdf files in a chatbot! |
 | [bhavman2/fba-calculator](https://github.com/bhavman2/fba-calculator) | 15 | 4 | JavaScript | 2019-03-26 | Amazon FBA Seller Fees Calculator |
 | [bhrigu123/classifier](https://github.com/bhrigu123/classifier) | 1094 | 128 | Python | 2022-03-07 | Organize files in your directory instantly, by classifying them into different folders |
 | [bigerbigernerd/PelosiIndex](https://github.com/bigerbigernerd/PelosiIndex) | 4 | 1 | JavaScript | 2026-10-05 |  |
 | [Bishalsarang/Pearson-PDF-Downloader](https://github.com/Bishalsarang/Pearson-PDF-Downloader) | 23 | 2 | Python | 2020-04-12 | An utility to download ebooks pdf from pearson concurrently. |
-| [blizzhackers/d4data](https://github.com/blizzhackers/d4data) 🗄️ | 100 | 40 |  | 2024-08-20 | Development halted; Use the linked repo instead. |
+| [blizzhackers/d4data](https://github.com/blizzhackers/d4data) 🗄️ | 100 | 41 |  | 2024-08-20 | Development halted; Use the linked repo instead. |
 | [bsmg/ModAssistant](https://github.com/bsmg/ModAssistant) | 2627 | 412 | C# | 2025-01-05 | Simple Beat Saber Mod Installer |
-| [bwiernik/zotero-shortdoi](https://github.com/bwiernik/zotero-shortdoi) | 1628 | 83 | JavaScript | 2024-08-10 | Zotero extension to retrieve and validate DOIs and shortDOIs |
-| [C1rdec/Poe-Lurker](https://github.com/C1rdec/Poe-Lurker) | 607 | 51 | C# | 2026-12-19 | Ease your trading experience in Path of Exile. |
-| [Charca/astro-blog-template](https://github.com/Charca/astro-blog-template) | 535 | 142 | Astro | 2025-03-15 | Personal Blog Template Powered by Astro |
+| [bwiernik/zotero-shortdoi](https://github.com/bwiernik/zotero-shortdoi) | 1626 | 83 | JavaScript | 2024-08-10 | Zotero extension to retrieve and validate DOIs and shortDOIs |
+| [C1rdec/Poe-Lurker](https://github.com/C1rdec/Poe-Lurker) | 607 | 51 | C# | 2026-12-21 | Ease your trading experience in Path of Exile. |
+| [Charca/astro-blog-template](https://github.com/Charca/astro-blog-template) | 536 | 142 | Astro | 2025-03-15 | Personal Blog Template Powered by Astro |
 | [Chethan616/Meerkat](https://github.com/Chethan616/Meerkat) | 7 | 2 | Dart | 2026-07-08 | Cross-platform file sharing app with a modern UI and smart features — built on top of the LocalSend codebase. |
-| [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 68365 | 3985 | PowerShell | 2026-12-18 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
+| [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 68458 | 3992 | PowerShell | 2026-12-21 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
 | [clxxiii/dots](https://github.com/clxxiii/dots) | 21 | 0 | Shell | 2026-07-07 |  |
-| [collin80/SavvyCAN](https://github.com/collin80/SavvyCAN) | 1986 | 516 | C++ | 2026-12-10 | QT based cross platform canbus tool |
-| [cordiverse/paper](https://github.com/cordiverse/paper) | 3043 | 138 |  | 2026-08-28 | A Programming Paradigm for Spatiotemporal Composability |
+| [collin80/SavvyCAN](https://github.com/collin80/SavvyCAN) | 1988 | 516 | C++ | 2026-12-10 | QT based cross platform canbus tool |
+| [cordiverse/paper](https://github.com/cordiverse/paper) | 3044 | 138 |  | 2026-08-28 | A Programming Paradigm for Spatiotemporal Composability |
 | [cursor/community-plugins](https://github.com/cursor/community-plugins) | 4032 | 670 | TypeScript | 2026-12-17 | Plugins from the Cursor community |
 | [desertbit/fillpdf](https://github.com/desertbit/fillpdf) | 84 | 29 | Go | 2023-07-31 | FillPDF - Fill PDF forms |
 | [domialex/Sidekick](https://github.com/domialex/Sidekick) 🗄️ | 367 | 48 | C# | 2024-10-07 | A Path of Exile helper |
 | [droberson/ssh-honeypot](https://github.com/droberson/ssh-honeypot) | 676 | 250 | C | 2024-10-29 | Fake sshd that logs ip addresses, usernames, and passwords. |
-| [dynobo/normcap](https://github.com/dynobo/normcap) | 2804 | 129 | Python | 2026-10-31 | OCR powered screen-capture tool to capture information instead of images |
+| [dynobo/normcap](https://github.com/dynobo/normcap) | 2805 | 130 | Python | 2026-10-31 | OCR powered screen-capture tool to capture information instead of images |
 | [eagle-app/eagle-plugin-examples](https://github.com/eagle-app/eagle-plugin-examples) | 42 | 4 | JavaScript | 2024-10-17 |  |
 | [Evolution0/bandcamp-dl](https://github.com/Evolution0/bandcamp-dl) | 1202 | 117 | Python | 2026-11-27 | Simple python script to download Bandcamp albums |
 | [Fivium/FOXopen](https://github.com/Fivium/FOXopen) | 60 | 30 | Java | 2016-07-15 | FOXopen is an open source (GPL v3) Java based web framework enabling rapid development of secure workflow-based web systems |
 | [fontello/ttf2woff](https://github.com/fontello/ttf2woff) | 355 | 27 | JavaScript | 2022-11-23 | Font convertor, TTF to WOFF, for node.js |
 | [FoxP/PNG-to-ICO](https://github.com/FoxP/PNG-to-ICO) | 314 | 32 | Batchfile | 2025-11-15 | KISS batch script to easily convert PNG, GIF, BMP, SVG or JPG images to multi-resolution ICO files using ImageMagick. |
-| [freemocap/freemocap](https://github.com/freemocap/freemocap) | 11115 | 1078 | TypeScript | 2026-12-20 | 💀✨ Free Motion Capture for Everyone |
+| [freemocap/freemocap](https://github.com/freemocap/freemocap) | 11122 | 1079 | TypeScript | 2026-12-21 | 💀✨ Free Motion Capture for Everyone |
 | [getpelican/pelican-plugins](https://github.com/getpelican/pelican-plugins) | 1399 | 813 | Python | 2025-07-04 | Collection of plugins for the Pelican static site generator |
-| [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 10002 | 2338 | GDScript | 2026-12-11 | Demonstration and Template Projects |
-| [google/guava](https://github.com/google/guava) | 51930 | 11260 | Java | 2026-12-18 | Google core libraries for Java |
+| [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 10006 | 2339 | GDScript | 2026-12-11 | Demonstration and Template Projects |
+| [google/guava](https://github.com/google/guava) | 51933 | 11261 | Java | 2026-12-21 | Google core libraries for Java |
 | [GreyNoise-Intelligence/GNQL](https://github.com/GreyNoise-Intelligence/GNQL) | 83 | 8 |  | 2019-05-07 | GreyNoise Query Language |
 | [gvzdv/claudish-to-english](https://github.com/gvzdv/claudish-to-english) | 2784 | 135 | Shell | 2026-10-09 |  |
 | [Honey-Bagel/Milanote-Clone](https://github.com/Honey-Bagel/Milanote-Clone) | 6 | 1 | TypeScript | 2026-03-02 | W.I.P. Clone of website milanote |
 | [hoothin/UserScripts](https://github.com/hoothin/UserScripts) | 4408 | 610 | JavaScript | 2026-12-15 | Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集 |
 | [hypothesis/pdf.js-hypothes.is](https://github.com/hypothesis/pdf.js-hypothes.is) | 411 | 84 | JavaScript | 2025-01-30 | PDF.js + Hypothesis viewer / annotator |
 | [iamdabe/Homepage-Dashboard](https://github.com/iamdabe/Homepage-Dashboard) | 22 | 1 | CSS | 2025-04-18 | My personal config for gethomepage.dev |
-| [inkle/ink](https://github.com/inkle/ink) | 5163 | 560 | C# | 2026-11-16 | inkle's open source scripting language for writing interactive narrative. |
+| [inkle/ink](https://github.com/inkle/ink) | 5165 | 560 | C# | 2026-11-16 | inkle's open source scripting language for writing interactive narrative. |
 | [jasonlong/geo_pattern](https://github.com/jasonlong/geo_pattern) | 1272 | 87 | Ruby | 2026-10-21 | Create beautiful generative geometric background images from a string. |
 | [jonaburg/picom](https://github.com/jonaburg/picom) (fork) | 973 | 101 | C | 2024-08-29 | A lightweight compositor for X11 (previously a compton fork) |
 | [justdanpo/VivaldiHooks](https://github.com/justdanpo/VivaldiHooks) | 264 | 19 | JavaScript | 2021-08-30 | VivaldiHooks is a set of hooks/scripts for Vivaldi browser modding. |
 | [kartikkabadi/soul.md](https://github.com/kartikkabadi/soul.md) | 17 | 1 |  | 2026-09-09 |  |
-| [kepano/flexoki](https://github.com/kepano/flexoki) | 3956 | 154 | CSS | 2026-03-07 | An inky color scheme for prose and code. |
-| [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | 4068 | 426 | Python | 2026-12-20 | Converts text to speech in realtime |
-| [Kvan7/Exiled-Exchange-2](https://github.com/Kvan7/Exiled-Exchange-2) (fork) | 1350 | 203 | TypeScript | 2026-12-18 | Path of Exile 2 trading app for price checking |
+| [kepano/flexoki](https://github.com/kepano/flexoki) | 3962 | 153 | CSS | 2026-03-07 | An inky color scheme for prose and code. |
+| [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | 4069 | 427 | Python | 2026-12-20 | Converts text to speech in realtime |
+| [Kvan7/Exiled-Exchange-2](https://github.com/Kvan7/Exiled-Exchange-2) (fork) | 1371 | 207 | TypeScript | 2026-12-21 | Path of Exile 2 trading app for price checking |
 | [Lauriethefish/ModsBeforeFriday](https://github.com/Lauriethefish/ModsBeforeFriday) | 207 | 36 | Rust | 2026-12-17 | Beat Saber Mods Before Friday |
 | [leonkt/zotero-memento](https://github.com/leonkt/zotero-memento) | 357 | 20 | JavaScript | 2022-06-08 | Zotero extension that combats link rot by archiving webpages and journal articles. |
-| [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) | 3994 | 451 | PHP | 2026-12-18 | LinkStack - the ultimate solution for creating a personalized & professional profile page. Showcase all your important links in one place, forget the limitation of one link on social media. Set up your personal site on your own server with just a few clicks. |
-| [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) | 34192 | 3004 | Python | 2024-02-25 | Let us control diffusion models! |
-| [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | 54134 | 8568 | Python | 2025-12-01 | Focus on prompting and generating |
+| [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) | 3995 | 451 | PHP | 2026-12-18 | LinkStack - the ultimate solution for creating a personalized & professional profile page. Showcase all your important links in one place, forget the limitation of one link on social media. Set up your personal site on your own server with just a few clicks. |
+| [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) | 34199 | 3007 | Python | 2024-02-25 | Let us control diffusion models! |
+| [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | 54140 | 8565 | Python | 2025-12-01 | Focus on prompting and generating |
 | [LonMcGregor/VivaldiMods](https://github.com/LonMcGregor/VivaldiMods) | 88 | 15 | JavaScript | 2025-04-16 | Stuff for Vivaldi Browser, Bringing together various gists into a repo |
 | [Maker-Management-Platform/docs](https://github.com/Maker-Management-Platform/docs) 🗄️ | 346 | 7 |  | 2025-12-31 |  |
 | [malhashemi/opencode-skills](https://github.com/malhashemi/opencode-skills) 🗄️ | 490 | 29 | TypeScript | 2025-12-23 |  |
-| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204014 | 19114 | Batchfile | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. |
-| [microsoft/Mage](https://github.com/microsoft/Mage) | 1820 | 188 | Python | 2026-11-02 |  |
-| [microsoft/pyright](https://github.com/microsoft/pyright) | 15787 | 1866 | Python | 2026-12-14 | Static Type Checker for Python |
-| [MISP/misp-warninglists](https://github.com/MISP/misp-warninglists) | 671 | 201 | Python | 2026-12-17 | Warning lists to inform users of MISP about potential false-positives or other information in indicators |
+| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204129 | 19124 | Batchfile | 2026-11-11 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. |
+| [microsoft/Mage](https://github.com/microsoft/Mage) | 1820 | 189 | Python | 2026-11-02 |  |
+| [microsoft/pyright](https://github.com/microsoft/pyright) | 15790 | 1866 | Python | 2026-12-14 | Static Type Checker for Python |
+| [MISP/misp-warninglists](https://github.com/MISP/misp-warninglists) | 672 | 201 | Python | 2026-12-17 | Warning lists to inform users of MISP about potential false-positives or other information in indicators |
 | [ModelTC/LightX2V-Qwen-Image-Lightning](https://github.com/ModelTC/LightX2V-Qwen-Image-Lightning) | 1368 | 50 | Python | 2026-08-31 | Qwen-Image-Lightning: Speed up Qwen-Image model with distillation |
 | [MoSbeaa/Excel_to_PDF_Form_Filler_Py](https://github.com/MoSbeaa/Excel_to_PDF_Form_Filler_Py) | 2 | 0 | Python | 2024-01-03 | Create personalized PDF forms from Excel data effortlessly. This Python tool automates the process, generating individual PDF files for each row in your spreadsheet. |
-| [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 56058 | 6548 |  | 2026-12-19 | Updated list of public BitTorrent trackers |
-| [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | 6701 | 711 | C++ | 2026-12-19 | Fast and local neural text-to-speech engine |
-| [opf/openproject](https://github.com/opf/openproject) | 18479 | 3980 | Ruby | 2026-12-20 | OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub |
+| [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 56074 | 6549 |  | 2026-12-20 | Updated list of public BitTorrent trackers |
+| [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | 6705 | 715 | C++ | 2026-12-21 | Fast and local neural text-to-speech engine |
+| [opf/openproject](https://github.com/opf/openproject) | 18516 | 3987 | Ruby | 2026-12-21 | OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub |
 | [PierrunoYT/Kokoro-TTS-Local](https://github.com/PierrunoYT/Kokoro-TTS-Local) | 381 | 63 | Python | 2026-10-07 | A local implementation of the Kokoro Text-to-Speech model, featuring dynamic module loading, automatic dependency management, and a web interface. |
 | [Pintree-io/pintree](https://github.com/Pintree-io/pintree) | 2591 | 1676 | TypeScript | 2025-01-06 | Pintree: Easily turn your browser bookmarks into a directory website and start monetizing in minutes. |
-| [Procurement-PoE/Procurement](https://github.com/Procurement-PoE/Procurement) | 330 | 126 | C# | 2022-12-22 | Path Of Exile Character & Stash Management Tool |
+| [Procurement-PoE/Procurement](https://github.com/Procurement-PoE/Procurement) | 329 | 126 | C# | 2022-12-22 | Path Of Exile Character & Stash Management Tool |
 | [progfay/shields-with-icon](https://github.com/progfay/shields-with-icon) | 461 | 242 | Go | 2026-12-11 | Enjoy https://shields.io |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505645 | 57526 | Python | 2026-12-19 | A collective list of free APIs |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505816 | 57590 | Python | 2026-12-21 | A collective list of free APIs |
 | [rcalme/svg-to-stl](https://github.com/rcalme/svg-to-stl) | 114 | 26 | CSS | 2026-04-18 | Turn 2-Dimensional SVG Paths into 3-Dimensional STL Meshes |
-| [Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases) | 21795 | 642 |  | 2026-12-12 | This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. |
+| [Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases) | 21797 | 643 |  | 2026-12-12 | This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. |
 | [renjfk/opencode-voice](https://github.com/renjfk/opencode-voice) | 111 | 38 | JavaScript | 2026-10-29 | Speech-to-text and text-to-speech plugin for OpenCode |
-| [seerge/g-helper](https://github.com/seerge/g-helper) | 16550 | 732 | C# | 2026-12-08 | Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more. |
+| [seerge/g-helper](https://github.com/seerge/g-helper) | 16569 | 734 | C# | 2026-12-08 | Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more. |
 | [singul-oss/Singularitys-Collection](https://github.com/singul-oss/Singularitys-Collection) | 40 | 6 |  | 2026-08-13 |  |
 | [sizzlemctwizzle/UserScripts](https://github.com/sizzlemctwizzle/UserScripts) | 8 | 9 | JavaScript | 2024-03-29 | A place to keep my user scripts. |
 | [strix/canvas-hack](https://github.com/strix/canvas-hack) | 34 | 14 | JavaScript | 2018-03-17 | Discovering different vulnerabilities in Canvas |
 | [taC-h/eagle_cool](https://github.com/taC-h/eagle_cool) | 1 | 0 | Python | 2021-12-03 |  |
 | [Tadelsucht/BulkPDF](https://github.com/Tadelsucht/BulkPDF) | 139 | 43 | C# | 2024-10-09 | BulkPDF is a free and easy to use open source software, which allows to automatically fill an existing PDF form with differen values. Only a spreadsheet (Microsoft Excel 2007/2010/2013, LibreOffice or OpenOffice Calc) with the desired values is required. |
-| [TFyre/bambu-farm](https://github.com/TFyre/bambu-farm) | 374 | 45 | Java | 2026-12-18 | Bambulab Web interface for multiple printers |
-| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226874 | 51390 | Python | 2026-12-08 | All Algorithms implemented in Python |
+| [TFyre/bambu-farm](https://github.com/TFyre/bambu-farm) | 374 | 45 | Java | 2026-12-20 | Bambulab Web interface for multiple printers |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226897 | 51397 | Python | 2026-12-08 | All Algorithms implemented in Python |
 | [Theblackcat98/image-to-stl](https://github.com/Theblackcat98/image-to-stl) 🗄️ | 1 | 1 | Python | 2024-10-25 | Convert any image to stl in seconds within the commandline using arguments. |
 | [Theblackcat98/Online-Tools](https://github.com/Theblackcat98/Online-Tools) | 1 | 0 | HTML | 2026-11-30 | Small collection of browser-based utilities hosted on GitHub Pages. |
 | [Theblackcat98/PAGS](https://github.com/Theblackcat98/PAGS) | 1 | 0 | Python | 2026-11-30 | Portable Agent Guide System — written rules and records plus a checker that keeps AI coding agents aligned to a project's conventions. |
-| [Theblackcat98/TheBlackCat](https://github.com/Theblackcat98/TheBlackCat) | 1 | 0 | HTML | 2026-12-20 | Personal, Git-native knowledge library — a Markdown archive with a Hugo static site as the view. |
-| [Theblackcat98/Website-Analyzer](https://github.com/Theblackcat98/Website-Analyzer) 🗄️ | 1 | 0 | Python | 2025-05-21 | Merged into Awesome-AI-Python-Scripts on 2026-10-20 — the code now lives in the Website-Analyzer/ folder there. This standalone repo is archived. |
+| [Theblackcat98/TheBlackCat](https://github.com/Theblackcat98/TheBlackCat) | 1 | 0 | HTML | 2026-12-21 | Personal, Git-native knowledge library — a Markdown archive with a Hugo static site as the view. |
 | [Theblackcat98/WordPress-Scrape](https://github.com/Theblackcat98/WordPress-Scrape) 🗄️ | 1 | 0 |  | 2025-06-24 |  |
-| [threat9/routersploit](https://github.com/threat9/routersploit) | 13397 | 2407 | Python | 2026-05-05 | Exploitation Framework for Embedded Devices |
+| [threat9/routersploit](https://github.com/threat9/routersploit) | 13398 | 2405 | Python | 2026-05-05 | Exploitation Framework for Embedded Devices |
 | [toasttastesgood/hackademy](https://github.com/toasttastesgood/hackademy) | 1 | 0 | TypeScript | 2025-04-20 |  |
-| [tuya-cloudcutter/tuya-cloudcutter](https://github.com/tuya-cloudcutter/tuya-cloudcutter) | 2022 | 112 | Python | 2026-12-03 | A tool that disconnects Tuya IoT devices from the cloud, allowing them to run completely locally. |
+| [tuya-cloudcutter/tuya-cloudcutter](https://github.com/tuya-cloudcutter/tuya-cloudcutter) | 2025 | 112 | Python | 2026-12-03 | A tool that disconnects Tuya IoT devices from the cloud, allowing them to run completely locally. |
 | [twhlynch/Web-ADB-Menu](https://github.com/twhlynch/Web-ADB-Menu) | 17 | 1 | JavaScript | 2024-05-29 | A web based ADB command menu |
 | [WebCrateApp/webcrate](https://github.com/WebCrateApp/webcrate) | 747 | 55 | Vue | 2024-09-02 | 📦🔗 Organize your web with WebCrate, a modern and beautiful bookmarking tool |
 | [windingwind/zotero-pdf-preview](https://github.com/windingwind/zotero-pdf-preview) 🗄️ | 1244 | 19 | TypeScript | 2024-01-25 | Preview Zotero attachments in the library view. |
-| [yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) | 22363 | 2833 | Python | 2026-01-31 |  |
-| [zacharee/LockscreenWidgets](https://github.com/zacharee/LockscreenWidgets) | 607 | 41 | Kotlin | 2026-12-08 |  |
-| [zacharee/Tweaker](https://github.com/zacharee/Tweaker) | 1807 | 290 | Kotlin | 2026-12-17 |  |
+| [yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) | 22365 | 2833 | Python | 2026-01-31 |  |
+| [zacharee/LockscreenWidgets](https://github.com/zacharee/LockscreenWidgets) | 608 | 41 | Kotlin | 2026-12-08 |  |
+| [zacharee/Tweaker](https://github.com/zacharee/Tweaker) | 1809 | 290 | Kotlin | 2026-12-17 |  |
 | [zhaobozhen/Anywhere-](https://github.com/zhaobozhen/Anywhere-) 🗄️ | 573 | 52 | Kotlin | 2024-09-27 |  |
-| [zombieFox/nightTab](https://github.com/zombieFox/nightTab) | 2074 | 289 | JavaScript | 2024-10-19 | A neutral new tab page accented with a chosen colour. Customise the layout, style, background and bookmarks with nightTab. |
+| [zombieFox/nightTab](https://github.com/zombieFox/nightTab) | 2075 | 289 | JavaScript | 2024-10-19 | A neutral new tab page accented with a chosen colour. Customise the layout, style, background and bookmarks with nightTab. |
 
 </details>
 
@@ -909,79 +908,79 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) | 3317 | 376 | Go | 2026-12-15 | AI in your terminal for free |
+| [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) | 3317 | 378 | Go | 2026-12-21 | AI in your terminal for free |
 | [aat440hz/SSHClient-M5Cardputer](https://github.com/aat440hz/SSHClient-M5Cardputer) | 64 | 3 | C++ | 2023-12-30 |  |
 | [Abaan404/dotfiles](https://github.com/Abaan404/dotfiles) | 149 | 8 | QML | 2026-08-16 |  |
-| [Abdelrhman-AK/WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) | 1934 | 71 | C# | 2026-10-31 | Advanced Windows Appearance Editor |
+| [Abdelrhman-AK/WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) | 1935 | 71 | C# | 2026-10-31 | Advanced Windows Appearance Editor |
 | [actuallyakshat/epoch](https://github.com/actuallyakshat/epoch) | 38 | 0 | TypeScript | 2026-01-04 | a modern tui application that helps you stay on top of your tasks without ever leaving your terminal |
-| [adaszko/complgen](https://github.com/adaszko/complgen) | 338 | 11 | Rust | 2026-08-20 | Language-independent, declarative bash/fish/zsh/pwsh completions without writing shell scripts! |
-| [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) 🗄️ | 20705 | 1580 | Shell | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
+| [adaszko/complgen](https://github.com/adaszko/complgen) | 339 | 11 | Rust | 2026-08-20 | Language-independent, declarative bash/fish/zsh/pwsh completions without writing shell scripts! |
+| [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) 🗄️ | 20703 | 1584 | Shell | 2026-10-12 | 🖥 📊 🕹 🛠 A curated list of command line apps |
 | [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) | 241 | 33 | HTML | 2025-09-27 | A Desktop Chat App that leverages MCP(Model Context Protocol) to interface with other LLMs. |
-| [aivanelabs/ai-rpa](https://github.com/aivanelabs/ai-rpa) | 14 | 2 | Python | 2026-12-16 | Record & Replay for AI agents: record a browser or desktop task once, let Claude Code, Codex or Cursor replay it. RPA skills + MCP. |
-| [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | 41153 | 1060 | Rust | 2026-12-03 | A smarter cd command. Supports all major shells. |
-| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66550 | 3743 | Rust | 2026-12-10 | A cross-platform, OpenGL terminal emulator. |
-| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 38121 | 2576 |  | 2025-08-28 | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. |
+| [aivanelabs/ai-rpa](https://github.com/aivanelabs/ai-rpa) | 14 | 2 | Python | 2026-12-21 | Record & Replay for AI agents: record a browser or desktop task once, let Claude Code, Codex or Cursor replay it. RPA skills + MCP. |
+| [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | 41174 | 1062 | Rust | 2026-12-03 | A smarter cd command. Supports all major shells. |
+| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66570 | 3746 | Rust | 2026-12-20 | A cross-platform, OpenGL terminal emulator. |
+| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 38121 | 2575 |  | 2025-08-28 | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. |
 | [amitkmaraj/gemini-cli-custom-slash-commands](https://github.com/amitkmaraj/gemini-cli-custom-slash-commands) | 166 | 15 |  | 2025-07-31 | Some great custom slash commands to supercharge your workflow |
-| [anomalyco/opentui](https://github.com/anomalyco/opentui) | 14180 | 854 | TypeScript | 2026-12-18 | OpenTUI is a library to build terminal user interfaces (TUI) |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159862 | 24808 | TypeScript | 2026-12-19 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
+| [anomalyco/opentui](https://github.com/anomalyco/opentui) | 14191 | 856 | TypeScript | 2026-12-18 | OpenTUI is a library to build terminal user interfaces (TUI) |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 160024 | 24821 | TypeScript | 2026-12-21 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
 | [arch-fan/neovim-raspberry](https://github.com/arch-fan/neovim-raspberry) | 14 | 5 | Shell | 2024-08-01 | Steps for building/installing neovim newer versions on Raspberry Pi (64-bit). Can also be used on any ARM device which accepts DEB. |
-| [aria2/aria2](https://github.com/aria2/aria2) | 43860 | 3968 | C++ | 2026-06-25 | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. |
+| [aria2/aria2](https://github.com/aria2/aria2) | 43872 | 3967 | C++ | 2026-06-25 | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. |
 | [Axenide/Ax-Shell](https://github.com/Axenide/Ax-Shell) 🗄️ | 1557 | 126 | Python | 2026-01-29 | A hackable shell for Hyprland, powered by Fabric. |
 | [Aylur/dotfiles](https://github.com/Aylur/dotfiles) | 3103 | 136 | Lua | 2026-12-17 | My personal config files |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 17623 | 1428 | TypeScript | 2026-12-20 | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. |
-| [basecamp/hey-cli](https://github.com/basecamp/hey-cli) | 436 | 58 | Go | 2026-12-20 | HEY CLI and Agent Skills |
-| [Byron/dua-cli](https://github.com/Byron/dua-cli) | 6602 | 202 | Rust | 2026-12-14 | View disk space usage and delete unwanted data, fast. |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41549 | 4967 | TypeScript | 2026-12-20 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
-| [charmbracelet/gum](https://github.com/charmbracelet/gum) | 24802 | 743 | Go | 2026-11-30 | A tool for glamorous shell scripts 🎀 |
-| [cinnyapp/cinny-desktop](https://github.com/cinnyapp/cinny-desktop) | 895 | 133 | JavaScript | 2026-12-17 | Yet another matrix client for desktop |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 17674 | 1327 | TypeScript | 2026-12-21 | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. |
+| [basecamp/hey-cli](https://github.com/basecamp/hey-cli) | 436 | 58 | Go | 2026-12-21 | HEY CLI and Agent Skills |
+| [Byron/dua-cli](https://github.com/Byron/dua-cli) | 6603 | 202 | Rust | 2026-12-14 | View disk space usage and delete unwanted data, fast. |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41687 | 4991 | TypeScript | 2026-12-21 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [charmbracelet/gum](https://github.com/charmbracelet/gum) | 24808 | 669 | Go | 2026-11-30 | A tool for glamorous shell scripts 🎀 |
+| [cinnyapp/cinny-desktop](https://github.com/cinnyapp/cinny-desktop) | 895 | 133 | JavaScript | 2026-12-21 | Yet another matrix client for desktop |
 | [clduab11/gemini-flow](https://github.com/clduab11/gemini-flow) 🗄️ | 385 | 65 | TypeScript | 2026-01-29 | rUv's Claude-Flow, translated to the new Gemini CLI; transforming it into an autonomous AI development team. |
-| [Cocolalilal/LastChat](https://github.com/Cocolalilal/LastChat) | 425 | 62 | Kotlin | 2026-12-19 | A Fork of Rikkahub with an overhauled UI and feature additions |
+| [Cocolalilal/LastChat](https://github.com/Cocolalilal/LastChat) | 427 | 62 | Kotlin | 2026-12-19 | A Fork of Rikkahub with an overhauled UI and feature additions |
 | [Crylia/crylia-theme](https://github.com/Crylia/crylia-theme) | 573 | 25 | Lua | 2025-03-22 | A theme for AwesomeWM |
 | [darrikonn/td-cli](https://github.com/darrikonn/td-cli) | 216 | 10 | Python | 2026-04-14 | A todo command line todo manager ✔️ |
-| [ddoemonn/interior](https://github.com/ddoemonn/interior) | 1303 | 62 | TypeScript | 2026-12-19 | micro-interactions for react, built for the half-second after a click |
+| [ddoemonn/interior](https://github.com/ddoemonn/interior) | 1303 | 62 | TypeScript | 2026-12-21 | micro-interactions for react, built for the half-second after a click |
 | [DingoOz/llm-visuals](https://github.com/DingoOz/llm-visuals) | 252 | 33 | Rust | 2026-12-17 | Live truecolor terminal dashboard for a locally running LLM: tok/s, TTFT, GPUs, context, MTP acceptance, layer and real expert routing (llama.cpp) |
 | [djcopley/ShellOracle](https://github.com/djcopley/ShellOracle) | 352 | 26 | Python | 2026-09-13 | A terminal utility for intelligent shell command generation |
-| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12852 | 486 | Go | 2026-12-19 | A rich terminal UI for GitHub that doesn't break your flow. |
-| [doomemacs/core](https://github.com/doomemacs/core) | 22872 | 3134 | Emacs Lisp | 2026-12-12 | An Emacs framework for the stubborn martian hacker |
-| [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou) | 2821 | 149 | Kotlin | 2026-12-20 | A material you designed app for your ADB needs |
-| [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) | 10489 | 860 | JavaScript | 2026-11-05 | An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. |
-| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | 16927 | 1458 | QML | 2026-12-06 | Usability-first dotfiles |
-| [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 10057 | 650 | PowerShell | 2026-12-20 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
-| [faressoft/terminalizer](https://github.com/faressoft/terminalizer) | 16171 | 520 | JavaScript | 2024-08-29 | 🦄 Record your terminal and generate animated gif images or share a web player |
-| [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | 82 | JavaScript | 2026-12-19 | Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI. |
+| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12853 | 488 | Go | 2026-12-19 | A rich terminal UI for GitHub that doesn't break your flow. |
+| [doomemacs/core](https://github.com/doomemacs/core) | 22874 | 3134 | Emacs Lisp | 2026-12-12 | An Emacs framework for the stubborn martian hacker |
+| [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou) | 2829 | 150 | Kotlin | 2026-12-21 | A material you designed app for your ADB needs |
+| [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) | 10489 | 860 | JavaScript | 2026-12-21 | An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. |
+| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | 16935 | 1460 | QML | 2026-12-06 | Usability-first dotfiles |
+| [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 10058 | 650 | PowerShell | 2026-12-20 | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 |
+| [faressoft/terminalizer](https://github.com/faressoft/terminalizer) | 16175 | 520 | JavaScript | 2024-08-29 | 🦄 Record your terminal and generate animated gif images or share a web player |
+| [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | 83 | JavaScript | 2026-12-19 | Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI. |
 | [fernandofatech/tool-m5cardputer-sshclient](https://github.com/fernandofatech/tool-m5cardputer-sshclient) | 70 | 13 | C++ | 2026-09-29 | M5Cardputer SSH client experiment for embedded, IoT and developer tooling portfolio work. |
 | [forcewake/hermes-conductor](https://github.com/forcewake/hermes-conductor) | 87 | 7 |  | 2026-08-25 | One Hermes conductor. Many coding CLIs. Zero trust in self-reports. Production multi-harness orchestration patterns: worktree lanes, verification gates, recovery playbooks — from 18 kanban boards and every incident that tried to ruin them. |
 | [FrenzyExists/dotfiles](https://github.com/FrenzyExists/dotfiles) | 140 | 4 | CSS | 2021-11-26 | My chaotic dotfiles, it ain't much, but its honest work |
 | [fufexan/dotfiles](https://github.com/fufexan/dotfiles) | 1169 | 52 | Nix | 2026-12-20 | NixOS system config & Home-Manager user config |
-| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32749 | 3490 | Python | 2026-09-15 | Automate the process of making money online. |
-| [furkankly/zoetrope](https://github.com/furkankly/zoetrope) | 1252 | 91 | Rust | 2026-11-03 | Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. |
-| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3904 | 311 | Python | 2026-09-01 | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
-| [git-bahn/git-graph](https://github.com/git-bahn/git-graph) | 1028 | 62 | Rust | 2026-12-07 | Command line tool to show clear git graphs arranged for your branching model |
-| [glotlabs/gdrive](https://github.com/glotlabs/gdrive) | 2132 | 153 | Rust | 2024-08-03 | Google Drive CLI Client |
-| [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 3828 | 328 |  | 2026-12-18 | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal. |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110138 | 15192 | TypeScript | 2026-12-20 | An open-source AI agent that brings the power of Gemini directly into your terminal. |
-| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25502 | 3580 | Shell | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
+| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32754 | 3490 | Python | 2026-09-15 | Automate the process of making money online. |
+| [furkankly/zoetrope](https://github.com/furkankly/zoetrope) | 1254 | 91 | Rust | 2026-11-03 | Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. |
+| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3905 | 310 | Python | 2026-09-01 | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
+| [git-bahn/git-graph](https://github.com/git-bahn/git-graph) | 1027 | 62 | Rust | 2026-12-07 | Command line tool to show clear git graphs arranged for your branching model |
+| [glotlabs/gdrive](https://github.com/glotlabs/gdrive) | 2131 | 153 | Rust | 2024-08-03 | Google Drive CLI Client |
+| [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 3847 | 330 |  | 2026-12-18 | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal. |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110163 | 15201 | TypeScript | 2026-12-21 | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25503 | 3580 | Shell | 2026-10-21 | Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍 |
 | [grouzen/framework-tool-tui](https://github.com/grouzen/framework-tool-tui) | 365 | 17 | Rust | 2026-12-13 | A TUI for controlling and monitoring Framework Computers hardware built in Rust |
-| [H3rmt/hyprshell](https://github.com/H3rmt/hyprshell) | 597 | 47 | Rust | 2026-12-15 | A modern GTK4-based window switcher and application launcher for Hyprland |
-| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 99751 | 14616 | Python | 2026-12-20 | real time face swap and one-click video deepfake with only a single image |
+| [H3rmt/hyprshell](https://github.com/H3rmt/hyprshell) | 598 | 47 | Rust | 2026-12-21 | A modern GTK4-based window switcher and application launcher for Hyprland |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 100084 | 14681 | Python | 2026-12-20 | real time face swap and one-click video deepfake with only a single image |
 | [harish-garg/gemini-cli-prompt-library](https://github.com/harish-garg/gemini-cli-prompt-library) | 402 | 105 |  | 2025-10-10 | A curated library of high-quality, professionally crafted prompts for common development tasks. Save time and improve your AI interactions with battle-tested prompt templates. You can install it as an Gemini CLI Extension. |
 | [harmoneer/taman](https://github.com/harmoneer/taman) | 40 | 3 | Rust | 2025-11-30 | 🌱 Taman is a terminal-based Pomodoro productivity app where your focus sessions literally grow plants! Built in Rust with Ratatui, it combines the Pomodoro technique with gamification — complete focus sessions to evolve your plant from a 🌰 seed to a 🪴 fully grown plant. |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 56006 | 4514 | Rust | 2026-12-05 | the runtime your coding agents live on |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 56112 | 4519 | Rust | 2026-12-05 | the runtime your coding agents live on |
 | [hosenur/portal](https://github.com/hosenur/portal) | 816 | 69 | TypeScript | 2026-05-12 | Mobile first batteries included web ui for sst/opencode. Git integration, in browser terminal, isolated workspaces. |
 | [hyper-dot/Arch-Hyprland](https://github.com/hyper-dot/Arch-Hyprland) | 304 | 20 | Shell | 2023-10-17 | Arch linux hyprland setup |
-| [InioX/dotfiles](https://github.com/InioX/dotfiles) | 105 | 3 |  | 2026-12-20 | My personal dotfiles for NixOS, Arch, Windows, and Android. |
-| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23897 | 2812 | Go | 2026-12-17 | The most customisable and low-latency cross platform/shell prompt renderer |
+| [InioX/dotfiles](https://github.com/InioX/dotfiles) | 105 | 3 |  | 2026-12-21 | My personal dotfiles for NixOS, Arch, Windows, and Android. |
+| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23896 | 2812 | Go | 2026-12-21 | The most customisable and low-latency cross platform/shell prompt renderer |
 | [jduncan-rva/skill-porter](https://github.com/jduncan-rva/skill-porter) | 191 | 16 | JavaScript | 2025-12-02 | Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa |
-| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 162961 | 14844 |  | 2024-06-25 | Master the command line, in one page |
+| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 162957 | 14843 |  | 2024-06-25 | Master the command line, in one page |
 | [joelzanden/mine](https://github.com/joelzanden/mine) | 3 | 0 | Rust | 2024-09-03 | CLI for color-coding project windows, enhancing workspace organization |
-| [joeynyc/hermes-hud](https://github.com/joeynyc/hermes-hud) | 958 | 69 | Python | 2026-11-19 | TUI consciousness monitor for Hermes |
-| [junyu-w/corgi](https://github.com/junyu-w/corgi) | 392 | 12 | Go | 2018-12-14 | Corgi is a command-line workflow manager that helps with your repetitive command usages by organizing them into reusable snippet |
+| [joeynyc/hermes-hud](https://github.com/joeynyc/hermes-hud) | 960 | 69 | Python | 2026-11-19 | TUI consciousness monitor for Hermes |
+| [junyu-w/corgi](https://github.com/junyu-w/corgi) | 391 | 12 | Go | 2018-12-14 | Corgi is a command-line workflow manager that helps with your repetitive command usages by organizing them into reusable snippet |
 | [kamekairos/KK-OneCommanderScripts](https://github.com/kamekairos/KK-OneCommanderScripts) | 32 | 2 | PowerShell | 2026-12-07 | A collection of scripts for the alternative file manager OneCommander. Includes PowerShell Module for advanced scripts. |
-| [kamiyaa/joshuto](https://github.com/kamiyaa/joshuto) | 3750 | 165 | Rust | 2026-10-26 | ranger-like terminal file manager written in Rust |
-| [karma9874/AndroRAT](https://github.com/karma9874/AndroRAT) | 5374 | 1709 | Java | 2024-07-17 | A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side |
-| [kayozxo/GNOME-macOS-Tahoe](https://github.com/kayozxo/GNOME-macOS-Tahoe) | 1138 | 47 | CSS | 2026-08-22 | MacOS Tahoe inspired theme for GNOME |
+| [kamiyaa/joshuto](https://github.com/kamiyaa/joshuto) | 3751 | 165 | Rust | 2026-10-26 | ranger-like terminal file manager written in Rust |
+| [karma9874/AndroRAT](https://github.com/karma9874/AndroRAT) | 5379 | 1708 | Java | 2024-07-17 | A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side |
+| [kayozxo/GNOME-macOS-Tahoe](https://github.com/kayozxo/GNOME-macOS-Tahoe) | 1139 | 47 | CSS | 2026-08-22 | MacOS Tahoe inspired theme for GNOME |
 | [kdcokenny/opencode-worktree](https://github.com/kdcokenny/opencode-worktree) 🗄️ | 718 | 39 | TypeScript | 2026-09-16 | Zero-friction git worktrees for OpenCode. Auto-spawns terminals, syncs files, cleans up on exit. |
-| [kdheepak/taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui) | 2166 | 120 | Rust | 2026-12-20 | `taskwarrior-tui`: A terminal user interface for taskwarrior |
+| [kdheepak/taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui) | 2167 | 120 | Rust | 2026-12-20 | `taskwarrior-tui`: A terminal user interface for taskwarrior |
 | [kiblee/tod0](https://github.com/kiblee/tod0) | 142 | 24 | Python | 2026-07-10 | A Terminal Client for Microsoft To-Do |
 | [kpritam/cliq](https://github.com/kpritam/cliq) | 29 | 5 | MDX | 2025-11-11 | A functional, Effect-TS-based AI coding assistant CLI with multi-provider support. |
 | [learnbyexample/TUI-apps](https://github.com/learnbyexample/TUI-apps) | 1027 | 67 | Python | 2026-02-02 | Terminal User Interface (TUI) apps |
@@ -992,61 +991,61 @@ Click a category to jump to it, then expand its section to see the repos.
 | [martin-braun/CocChad](https://github.com/martin-braun/CocChad) 🗄️ | 18 | 6 | Lua | 2024-07-16 | My NvChad customs for coc.nvim, nvim-dap, VSCode, FireNvim etc. |
 | [Matt-FTW/dotfiles](https://github.com/Matt-FTW/dotfiles) | 787 | 45 | CSS | 2026-10-17 | 💄 Yet another Aesthetic Hyprland Config |
 | [Menghuan1918/gemini-cli-gopls](https://github.com/Menghuan1918/gemini-cli-gopls) | 13 | 3 | TypeScript | 2025-10-11 | This extension integrates the official MCP of the Go language server (gopls) with Gemini CLI. |
-| [Microck/opencode-studio](https://github.com/Microck/opencode-studio) | 793 | 60 | TypeScript | 2026-12-08 | web GUI for securely managing local OpenCode configuration |
-| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 10141 | 1020 | Python | 2026-12-17 | MagenticLite is an experimental agent that works across the browser and local file system |
-| [mikefarah/yq](https://github.com/mikefarah/yq) | 16481 | 1152 | Go | 2026-12-19 | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor |
-| [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1358 | 57 | Nix | 2026-12-20 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
-| [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) | 2520 | 230 | TypeScript | 2026-02-25 | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ |
+| [Microck/opencode-studio](https://github.com/Microck/opencode-studio) | 794 | 60 | TypeScript | 2026-12-08 | web GUI for securely managing local OpenCode configuration |
+| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 10143 | 1020 | Python | 2026-12-17 | MagenticLite is an experimental agent that works across the browser and local file system |
+| [mikefarah/yq](https://github.com/mikefarah/yq) | 16488 | 998 | Go | 2026-12-19 | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor |
+| [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1358 | 57 | Nix | 2026-12-21 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
+| [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) | 2519 | 230 | TypeScript | 2026-02-25 | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ |
 | [msmps/opentui-skill](https://github.com/msmps/opentui-skill) | 231 | 9 | Shell | 2026-08-27 | OpenTUI skill for use with OpenCode |
 | [muePatrick/zsh-ai-commands](https://github.com/muePatrick/zsh-ai-commands) | 41 | 7 | Shell | 2024-06-19 | Zsh plugin to convert natural language prompts to terminal commands with GPT-4 |
-| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10712 | 2293 | Python | 2026-12-20 | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214768 | 61899 | TypeScript | 2026-12-20 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10750 | 2300 | Python | 2026-12-20 | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214873 | 61914 | TypeScript | 2026-12-21 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
 | [Neurarian/matshell](https://github.com/Neurarian/matshell) | 85 | 5 | TypeScript | 2026-12-11 | Material Design themed GTK4 desktop & laptop shell / bar for Hyprland and River. Built with Astal / AGS. |
-| [neuromorph/openbar](https://github.com/neuromorph/openbar) | 631 | 37 | JavaScript | 2025-10-05 | A GNOME Shell extension for theming Gnome Top Bar / Top Panel, Menus, Dash/Dock, Gnome Shell and Gtk/Flatpak Apps. |
-| [newo-ether/Agora](https://github.com/newo-ether/Agora) | 804 | 150 | Kotlin | 2026-12-20 | Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control. |
-| [novnc/noVNC](https://github.com/novnc/noVNC) | 14302 | 2713 | JavaScript | 2026-12-16 | VNC client web application |
-| [nvbn/thefuck](https://github.com/nvbn/thefuck) | 98297 | 3974 | Python | 2024-07-19 | Magnificent app which corrects your previous console command. |
+| [neuromorph/openbar](https://github.com/neuromorph/openbar) | 632 | 38 | JavaScript | 2025-10-05 | A GNOME Shell extension for theming Gnome Top Bar / Top Panel, Menus, Dash/Dock, Gnome Shell and Gtk/Flatpak Apps. |
+| [newo-ether/Agora](https://github.com/newo-ether/Agora) | 807 | 151 | Kotlin | 2026-12-21 | Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control. |
+| [novnc/noVNC](https://github.com/novnc/noVNC) | 14306 | 2712 | JavaScript | 2026-12-16 | VNC client web application |
+| [nvbn/thefuck](https://github.com/nvbn/thefuck) | 98305 | 3974 | Python | 2024-07-19 | Magnificent app which corrects your previous console command. |
 | [nwg-piotr/nwg-shell](https://github.com/nwg-piotr/nwg-shell) | 1091 | 18 | CSS | 2026-09-29 | Installer & meta-package for the nwg-shell project: a GTK3-based shell for sway and Hyprland Wayland compositors |
-| [ogham/exa](https://github.com/ogham/exa) | 24443 | 649 | Rust | 2024-09-24 | A modern replacement for ‘ls’. |
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191419 | 26494 | Shell | 2026-12-20 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
-| [opencode-ai/opencode](https://github.com/opencode-ai/opencode) 🗄️ | 13961 | 1836 | Go | 2025-09-18 | A powerful AI coding agent. Built for the terminal. |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95940 | 12911 | TypeScript | 2026-12-20 | 🙌 OpenHands: AI-Driven Development |
+| [ogham/exa](https://github.com/ogham/exa) | 24445 | 650 | Rust | 2024-09-24 | A modern replacement for ‘ls’. |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191452 | 26488 | Shell | 2026-12-21 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
+| [opencode-ai/opencode](https://github.com/opencode-ai/opencode) 🗄️ | 13965 | 1825 | Go | 2025-09-18 | A powerful AI coding agent. Built for the terminal. |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96033 | 12923 | TypeScript | 2026-12-21 | 🙌 OpenHands: AI-Driven Development |
 | [openvisionapi/ova-client](https://github.com/openvisionapi/ova-client) 🗄️ | 48 | 3 | Python | 2023-11-22 | OpenVisionAPI Python Client |
-| [osolmaz/pi-workflows](https://github.com/osolmaz/pi-workflows) | 376 | 22 | TypeScript | 2026-10-08 | Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent |
+| [osolmaz/pi-workflows](https://github.com/osolmaz/pi-workflows) | 377 | 22 | TypeScript | 2026-10-08 | Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent |
 | [Owloops/lnko](https://github.com/Owloops/lnko) | 79 | 0 | Lua | 2026-11-13 | Simple stow-like dotfile linker |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 122435 | 11119 | Python | 2026-12-12 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
-| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) | 799 | 473 |  | 2026-12-20 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
-| [Piebald-AI/gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop) | 525 | 78 | TypeScript | 2026-12-07 | Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely. |
-| [piqnt/svgexport](https://github.com/piqnt/svgexport) | 952 | 89 | JavaScript | 2026-12-05 | SVG to PNG/JPEG command-line tool and Node.js module |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 122719 | 11145 | Python | 2026-12-21 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
+| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) | 810 | 484 |  | 2026-12-21 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
+| [Piebald-AI/gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop) | 525 | 79 | TypeScript | 2026-12-07 | Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely. |
+| [piqnt/svgexport](https://github.com/piqnt/svgexport) | 951 | 89 | JavaScript | 2026-12-05 | SVG to PNG/JPEG command-line tool and Node.js module |
 | [prasanthrangan/hyprdots](https://github.com/prasanthrangan/hyprdots) | 8455 | 841 | Shell | 2025-03-23 | // Aesthetic, dynamic and minimal dots for Arch hyprland |
-| [punkpeye/awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | 6670 | 843 |  | 2026-06-07 | A collection of MCP clients. |
-| [purocean/yn](https://github.com/purocean/yn) | 6794 | 918 | TypeScript | 2026-12-16 | A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient. |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31497 | 3672 | TypeScript | 2026-12-20 | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. |
-| [ranger/ranger](https://github.com/ranger/ranger) | 17483 | 946 | Python | 2026-11-26 | A VIM-inspired filemanager for the console |
-| [raphamorim/rio](https://github.com/raphamorim/rio) | 7833 | 408 | Rust | 2026-12-20 | A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers. |
-| [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui) | 2134 | 392 | Rust | 2026-12-16 | A curated list of TUI apps and libraries built with Ratatui |
-| [ratatui/ratatui](https://github.com/ratatui/ratatui) | 23635 | 852 | Rust | 2026-12-18 | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs |
+| [punkpeye/awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) | 6671 | 847 |  | 2026-06-07 | A collection of MCP clients. |
+| [purocean/yn](https://github.com/purocean/yn) | 6794 | 918 | TypeScript | 2026-12-21 | A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient. |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31510 | 3645 | TypeScript | 2026-12-21 | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. |
+| [ranger/ranger](https://github.com/ranger/ranger) | 17486 | 946 | Python | 2026-11-26 | A VIM-inspired filemanager for the console |
+| [raphamorim/rio](https://github.com/raphamorim/rio) | 7838 | 407 | Rust | 2026-12-20 | A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers. |
+| [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui) | 2134 | 393 | Rust | 2026-12-21 | A curated list of TUI apps and libraries built with Ratatui |
+| [ratatui/ratatui](https://github.com/ratatui/ratatui) | 23648 | 850 | Rust | 2026-12-21 | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs |
 | [ratatui/ratatui-spinner](https://github.com/ratatui/ratatui-spinner) (fork) | 165 | 9 | Rust | 2026-10-10 | Customizable, stateless spinner widgets for Ratatui applications |
 | [ribelo/taskwarrior.nvim](https://github.com/ribelo/taskwarrior.nvim) | 129 | 16 | Lua | 2024-08-04 |  |
 | [rose-pine/windows-terminal](https://github.com/rose-pine/windows-terminal) | 121 | 9 |  | 2026-06-22 | Soho vibes for Windows Terminal |
 | [Ruixi-rebirth/melted-flakes](https://github.com/Ruixi-rebirth/melted-flakes) 🗄️ | 466 | 34 | Nix | 2024-01-15 | My presonal NixOS config.New config can get in https://github.com/Ruixi-rebirth/flakes |
-| [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21649 | 1381 | TypeScript | 2026-12-19 | A collection of common interactive command line user interfaces. |
+| [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21649 | 1381 | TypeScript | 2026-12-21 | A collection of common interactive command line user interfaces. |
 | [shashanktomar/ratatui-cheese](https://github.com/shashanktomar/ratatui-cheese) | 79 | 1 | Rust | 2026-04-28 | Bubbletea-inspired components for Ratatui |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123636 | 14025 | Python | 2026-12-20 | Hunt down social media accounts by username across social networks |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 123785 | 13975 | Python | 2026-12-21 | Hunt down social media accounts by username across social networks |
 | [shrwnsan/clix-dev-flow](https://github.com/shrwnsan/clix-dev-flow) | 10 | 0 |  | 2025-10-14 | A simple Gemini CLI extension that brings AI development workflow patterns to your terminal. It helps you plan, design, and implement features through systematic commands with AI assistance. |
 | [sofianedjerbi/batimg](https://github.com/sofianedjerbi/batimg) | 55 | 0 | Rust | 2025-12-19 | Fast image/video printing in your terminal |
 | [SohelIslamImran/ghosttime](https://github.com/SohelIslamImran/ghosttime) | 92 | 6 | TypeScript | 2026-04-25 | Ghostty animation for any terminal with customizable colors |
-| [somepaulo/MoreWaita](https://github.com/somepaulo/MoreWaita) | 1131 | 51 | Meson | 2026-12-02 | An expanded Adwaita-styled companion icon theme with extra icons for popular apps and MIME types to complement Gnome Shell's original icons. |
-| [sorin-ionescu/prezto](https://github.com/sorin-ionescu/prezto) | 14592 | 4400 | Shell | 2026-11-19 | The configuration framework for Zsh |
-| [spicetify/cli](https://github.com/spicetify/cli) | 25970 | 1038 | JavaScript | 2026-12-11 | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. |
-| [stabldev/torrra](https://github.com/stabldev/torrra) | 1245 | 76 | Python | 2026-12-14 | A Python tool that lets you search and download torrents without leaving your CLI. |
+| [somepaulo/MoreWaita](https://github.com/somepaulo/MoreWaita) | 1134 | 51 | Meson | 2026-12-02 | An expanded Adwaita-styled companion icon theme with extra icons for popular apps and MIME types to complement Gnome Shell's original icons. |
+| [sorin-ionescu/prezto](https://github.com/sorin-ionescu/prezto) | 14592 | 4395 | Shell | 2026-11-19 | The configuration framework for Zsh |
+| [spicetify/cli](https://github.com/spicetify/cli) | 25977 | 1039 | JavaScript | 2026-12-11 | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. |
+| [stabldev/torrra](https://github.com/stabldev/torrra) | 1245 | 76 | Python | 2026-12-21 | A Python tool that lets you search and download torrents without leaving your CLI. |
 | [Stan-breaks/flow_state](https://github.com/Stan-breaks/flow_state) | 66 | 7 | Rust | 2026-08-01 | A terminal-based habit tracker |
-| [sxyazi/yazi](https://github.com/sxyazi/yazi) | 44209 | 1095 | Rust | 2026-12-20 | 💥 Blazing fast terminal file manager written in Rust, based on async I/O. |
-| [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) | 29265 | 1563 | TypeScript | 2025-12-13 | The best way to start a full-stack, typesafe Next.js app |
+| [sxyazi/yazi](https://github.com/sxyazi/yazi) | 44238 | 1095 | Rust | 2026-12-20 | 💥 Blazing fast terminal file manager written in Rust, based on async I/O. |
+| [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) | 29267 | 1561 | TypeScript | 2025-12-13 | The best way to start a full-stack, typesafe Next.js app |
 | [tbabej/taskwiki](https://github.com/tbabej/taskwiki) | 917 | 103 | Python | 2025-06-14 | Proper project management with Taskwarrior in vim. |
-| [termux/termux-app](https://github.com/termux/termux-app) | 67508 | 8792 | Java | 2026-12-19 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
-| [Textualize/frogmouth](https://github.com/Textualize/frogmouth) | 3331 | 85 | Python | 2024-08-01 | A Markdown browser for your terminal |
-| [tfeldmann/organize](https://github.com/tfeldmann/organize) | 3249 | 205 | Python | 2026-12-14 | The file management automation tool. |
+| [termux/termux-app](https://github.com/termux/termux-app) | 67596 | 8803 | Java | 2026-12-19 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
+| [Textualize/frogmouth](https://github.com/Textualize/frogmouth) | 3332 | 85 | Python | 2024-08-01 | A Markdown browser for your terminal |
+| [tfeldmann/organize](https://github.com/tfeldmann/organize) | 3252 | 205 | Python | 2026-12-14 | The file management automation tool. |
 | [Theblackcat98/ASCII-Everything](https://github.com/Theblackcat98/ASCII-Everything) | 2 | 0 | JavaScript | 2026-10-20 | A collection of python and javascripts tools and programs I made to play with the terminal. |
 | [Theblackcat98/atlassian-rovo-source-code-z80-dump](https://github.com/Theblackcat98/atlassian-rovo-source-code-z80-dump) 🗄️ (fork) | 2 | 0 | Python | 2025-07-01 | Complete reverse engineering of Atlassian ACLI Rovo Dev binary - extracted source code, system prompts, and technical analysis |
 | [Theblackcat98/llamacpp-runner](https://github.com/Theblackcat98/llamacpp-runner) | 1 | 0 | TypeScript | 2026-11-29 | llama-deck: keyboard-first TUI and CLI to discover, configure, launch, and monitor a single managed llama.cpp llama-server instance, with presets and live telemetry. |
@@ -1055,25 +1054,25 @@ Click a category to jump to it, then expand its section to see the repos.
 | [Theblackcat98/Text-Adventure-TUI](https://github.com/Theblackcat98/Text-Adventure-TUI) | 2 | 1 | Python | 2026-10-17 | LLM-powered terminal text-adventure engine with branching narratives and persistent saves. |
 | [Theblackcat98/tui-kanban](https://github.com/Theblackcat98/tui-kanban) | 1 | 0 | Rust | 2026-10-30 | A beautiful terminal Kanban board built with Rust and Ratatui |
 | [Theblackcat98/veritas](https://github.com/Theblackcat98/veritas) | 1 | 0 | Rust | 2026-11-30 | Terminal chat app in Rust |
-| [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) | 8175 | 1738 | Shell | 2026-09-03 | A set of vim, zsh, git, and tmux configuration files. |
-| [tom-doerr/zsh_codex](https://github.com/tom-doerr/zsh_codex) | 1731 | 93 | Python | 2025-03-22 | This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line. |
-| [unkn0wn-root/resterm](https://github.com/unkn0wn-root/resterm) | 2023 | 62 | Go | 2026-12-19 | Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE. Plain .http files you can diff and version, with scripted tests, workflows, mocks, recorder, and a CLI runner. |
+| [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) | 8175 | 1737 | Shell | 2026-09-03 | A set of vim, zsh, git, and tmux configuration files. |
+| [tom-doerr/zsh_codex](https://github.com/tom-doerr/zsh_codex) | 1731 | 94 | Python | 2025-03-22 | This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line. |
+| [unkn0wn-root/resterm](https://github.com/unkn0wn-root/resterm) | 2023 | 63 | Go | 2026-12-21 | Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE. Plain .http files you can diff and version, with scripted tests, workflows, mocks, recorder, and a CLI runner. |
 | [unsupportedpastels/mercury](https://github.com/unsupportedpastels/mercury) | 62 | 16 | Kotlin | 2026-12-12 | Mercury — a Hermes companion. Free, open-source mobile clients for Hermes Agent (Android + iOS). Unofficial; official endpoints only. |
-| [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) | 2308 | 303 | Swift | 2026-12-20 | Native iPhone app for your Hermes agent |
-| [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 40408 | 1079 | TypeScript | 2026-11-24 | 🌈 React for interactive command-line apps |
+| [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) | 2315 | 302 | Swift | 2026-12-21 | Native iPhone app for your Hermes agent |
+| [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 40412 | 1080 | TypeScript | 2026-11-24 | 🌈 React for interactive command-line apps |
 | [vv9k/vim-github-dark](https://github.com/vv9k/vim-github-dark) | 188 | 18 | Vim Script | 2023-06-12 | A dark GitHub theme for Vim and NeoVim |
-| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22853 | 1207 | Go | 2026-12-18 | An open-source, AI-integrated, cross-platform terminal for seamless workflows |
-| [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) | 10986 | 381 |  | 2026-10-11 | A curated list of dotfiles resources. |
+| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22860 | 1209 | Go | 2026-12-18 | An open-source, AI-integrated, cross-platform terminal for seamless workflows |
+| [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) | 10985 | 379 |  | 2026-10-11 | A curated list of dotfiles resources. |
 | [wesammustafa/opencode-primer](https://github.com/wesammustafa/opencode-primer) | 425 | 31 | JavaScript | 2026-07-05 | Master OpenCode, the open-source AI coding agent — setup, agents, skills, plugins, MCP, Zen & headless CI. |
-| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 28334 | 5312 | Rust | 2026-09-29 | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 28354 | 5310 | Rust | 2026-09-29 | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
 | [xaspx/hermes-control-interface](https://github.com/xaspx/hermes-control-interface) | 904 | 128 | JavaScript | 2026-06-28 | A self-hosted web dashboard for the Hermes AI agent stack. Provides a browser-based terminal, file explorer, session overview, cron management, system metrics, and an agent status panel — all behind a single password gate. |
 | [yagnikpt/dotfiles](https://github.com/yagnikpt/dotfiles) | 29 | 0 | Shell | 2026-12-05 | my config files for linux and tools. |
 | [YassWorks/Ally](https://github.com/YassWorks/Ally) | 240 | 18 | Python | 2026-11-18 | A private, provider-agnostic AI agent for your terminal. |
-| [yorukot/superfile](https://github.com/yorukot/superfile) | 24268 | 781 | Go | 2026-12-07 | Pretty fancy and modern terminal file manager |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217026 | 19260 | Python | 2026-12-18 | A feature-rich command-line audio/video downloader |
-| [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141820 | 10679 | Python | 2026-11-28 | Command-line program to download videos from YouTube.com and other video sites |
-| [zdharma-continuum/fast-syntax-highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting) | 1789 | 101 | Shell | 2026-08-31 | Feature-rich syntax highlighting for ZSH |
-| [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) | 5451 | 292 | Rust | 2026-12-20 | A real browser inside your terminal |
+| [yorukot/superfile](https://github.com/yorukot/superfile) | 24270 | 777 | Go | 2026-12-07 | Pretty fancy and modern terminal file manager |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217300 | 19288 | Python | 2026-12-18 | A feature-rich command-line audio/video downloader |
+| [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141831 | 10684 | Python | 2026-11-28 | Command-line program to download videos from YouTube.com and other video sites |
+| [zdharma-continuum/fast-syntax-highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting) | 1790 | 101 | Shell | 2026-08-31 | Feature-rich syntax highlighting for ZSH |
+| [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) | 5463 | 293 | Rust | 2026-12-21 | A real browser inside your terminal |
 | [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) | 2334 | 98 | TypeScript | 2026-12-05 | VS Code in the terminal |
 | [zeqianli/ratatui-stacked-bar](https://github.com/zeqianli/ratatui-stacked-bar) | 9 | 1 | Rust | 2026-04-07 |  |
 | [zerebos/ghostty-config](https://github.com/zerebos/ghostty-config) | 4373 | 84 | TypeScript | 2026-12-19 | A beautiful config generator for Ghostty terminal. |
@@ -1089,36 +1088,36 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | 2616 | 339 | Python | 2025-03-21 | Amiibo .bin and .nfc database |
+| [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | 2617 | 339 | Python | 2025-03-21 | Amiibo .bin and .nfc database |
 | [anilsharmay/full-stack-local-deep-research-agent](https://github.com/anilsharmay/full-stack-local-deep-research-agent) | 34 | 4 | Python | 2025-11-08 | Deploying full-stack on-prem deep research agent that can be run entirely on a local machine for $0! |
-| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 7093 | 555 | Swift | 2026-10-26 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
+| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 7118 | 558 | Swift | 2026-10-26 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
 | [atineiatte/deep-research-at-home](https://github.com/atineiatte/deep-research-at-home) | 227 | 26 |  | 2025-05-07 |  |
 | [daradib/openwebui-plugins](https://github.com/daradib/openwebui-plugins) | 21 | 4 | Python | 2025-10-13 | Native search and retrieval tools for Open WebUI |
-| [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects) | 7884 | 935 | Python | 2026-06-02 | SAM 3D Objects |
-| [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16376 | 718 | C# | 2026-12-19 | :mag: Quick file search & app launcher for Windows with community-made plugins |
-| [Haervwe/open-webui-tools](https://github.com/Haervwe/open-webui-tools) | 850 | 90 | Python | 2026-11-11 | Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this project supports academic research, agentic autonomy, multimodal creativity, workflows, and more |
+| [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects) | 7892 | 933 | Python | 2026-06-02 | SAM 3D Objects |
+| [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16396 | 721 | C# | 2026-12-19 | :mag: Quick file search & app launcher for Windows with community-made plugins |
+| [Haervwe/open-webui-tools](https://github.com/Haervwe/open-webui-tools) | 851 | 90 | Python | 2026-11-11 | Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this project supports academic research, agentic autonomy, multimodal creativity, workflows, and more |
 | [helloworldxdwastaken/WebCrawler](https://github.com/helloworldxdwastaken/WebCrawler) | 8 | 1 | Python | 2025-07-23 | A simple website crawler to extract data and export as .md file suitable to feed (RAG) and AI |
 | [instantX-research/InstantID](https://github.com/instantX-research/InstantID) | 11985 | 881 | Python | 2024-07-18 | InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 |
-| [JEOresearch/EyeTracker](https://github.com/JEOresearch/EyeTracker) | 1173 | 181 | Python | 2026-11-10 | A lightweight and robust Python eye tracker |
+| [JEOresearch/EyeTracker](https://github.com/JEOresearch/EyeTracker) | 1174 | 181 | Python | 2026-11-10 | A lightweight and robust Python eye tracker |
 | [jimaldon/openwebui-omnibox](https://github.com/jimaldon/openwebui-omnibox) | 1 | 0 | TypeScript | 2026-12-20 | Firefox and Chrome addon to use the address bar to launch chats & searches on a locally hosted OpenWebUI |
 | [lingjiuu/hermes-dynamic-workflows](https://github.com/lingjiuu/hermes-dynamic-workflows) | 127 | 9 | Python | 2026-07-31 | Dynamic Workflows for hermes |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60270 | 2827 | Rust | 2026-12-20 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60275 | 2830 | Rust | 2026-12-21 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
 | [mukulpatnaik/researchgpt](https://github.com/mukulpatnaik/researchgpt) 🗄️ | 3518 | 311 | Python | 2023-11-21 | A LLM based research assistant that allows you to have a conversation with a research paper |
 | [NanoNets/ocr-python](https://github.com/NanoNets/ocr-python) | 129 | 17 | Jupyter Notebook | 2022-12-02 | OCR library to extract text & tables from PDF files and images. Convert any image or PDF to CSV / TXT / JSON / Searchable PDF. |
 | [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch) | 2265 | 142 | Rust | 2026-11-12 | Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files. |
-| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65768 | 5160 | TypeScript | 2026-12-19 | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274796 | 62799 | Python | 2026-12-20 | The agent that grows with you |
-| [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | 35584 | 2507 | Python | 2026-12-20 | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 36107 | 2937 | Rust | 2026-12-19 | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ |
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65772 | 5167 | TypeScript | 2026-12-19 | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275189 | 62933 | Python | 2026-12-21 | The agent that grows with you |
+| [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | 35595 | 2508 | Python | 2026-12-20 | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 36128 | 2941 | Rust | 2026-12-21 | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ |
 | [robbyczgw-cla/hermes-web-search-plus](https://github.com/robbyczgw-cla/hermes-web-search-plus) | 454 | 40 | Python | 2026-12-16 | Give your Hermes agent the web as real sources, never a made-up answer — multi-provider search and extraction with an optional local, key-free DonSeTch option. |
-| [Saramagrean/CWCheat-Database-Plus-](https://github.com/Saramagrean/CWCheat-Database-Plus-) | 872 | 111 |  | 2026-12-16 | Cheat Database for PPSSPP/PSP |
-| [shyamsaktawat/OpenAlpha_Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve) | 1062 | 159 | Python | 2025-05-31 | OpenAlpha_Evolve is an open-source Python framework inspired by the groundbreaking research on autonomous coding agents like DeepMind's AlphaEvolve. |
+| [Saramagrean/CWCheat-Database-Plus-](https://github.com/Saramagrean/CWCheat-Database-Plus-) | 875 | 111 |  | 2026-12-16 | Cheat Database for PPSSPP/PSP |
+| [shyamsaktawat/OpenAlpha_Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve) | 1063 | 159 | Python | 2025-05-31 | OpenAlpha_Evolve is an open-source Python framework inspired by the groundbreaking research on autonomous coding agents like DeepMind's AlphaEvolve. |
 | [spacejam/sled](https://github.com/spacejam/sled) | 9209 | 439 | Rust | 2026-04-04 | the champagne of beta embedded databases |
-| [stabldev/torrra](https://github.com/stabldev/torrra) | 1245 | 76 | Python | 2026-12-14 | A Python tool that lets you search and download torrents without leaving your CLI. |
+| [stabldev/torrra](https://github.com/stabldev/torrra) | 1245 | 76 | Python | 2026-12-21 | A Python tool that lets you search and download torrents without leaving your CLI. |
 | [stepfun-ai/gelab-zero](https://github.com/stepfun-ai/gelab-zero) | 2307 | 202 | Python | 2026-05-11 | STEP-GUI: The top GUI agent solution in the galaxy.  Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities. |
 | [Theblackcat98/opencode-workflow](https://github.com/Theblackcat98/opencode-workflow) | 1 | 1 | TypeScript | 2026-11-10 | A thin engineering-operating layer on top of opencode: delegate feature-level objectives to an agent team (lead orchestrator + planner/coder/reviewer/researcher subagents) that inspects, plans, implements, tests, reviews, documents, and commits — with worktree-based parallel isolation. |
 | [waynesutton/promptstack](https://github.com/waynesutton/promptstack) 🗄️ | 78 | 18 | TypeScript | 2026-10-22 | A searchable collection of AI prompts and code gen cursor rules, for bolt.new, loveable, windsurf, trae, to enhance your workflow for developers. |
-| [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | 1287 | 161 |  | 2026-11-03 | YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes. |
+| [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | 1291 | 161 |  | 2026-11-03 | YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes. |
 
 </details>
 
@@ -1133,45 +1132,45 @@ Click a category to jump to it, then expand its section to see the repos.
 | [abi/secret-llama](https://github.com/abi/secret-llama) | 2673 | 169 | TypeScript | 2024-06-05 | Fully private LLM chatbot that runs entirely with a browser with no server needed. Supports Mistral and LLama 3. |
 | [abrenneke/rivet-plugin-ollama](https://github.com/abrenneke/rivet-plugin-ollama) | 43 | 7 | TypeScript | 2025-06-05 | Rivet plugin for integration with Ollama, the tool for running LLMs locally easily |
 | [accelerated-text/accelerated-text](https://github.com/accelerated-text/accelerated-text) | 805 | 47 | JavaScript | 2023-03-10 | Accelerated Text is a no-code natural language generation platform. It will help you construct document plans which define how your data is converted to textual descriptions varying in wording and structure. |
-| [alesha-pro/tools](https://github.com/alesha-pro/tools) | 1248 | 163 | HTML | 2026-11-26 | Tools, ComfyUI workflows and benchmark configs from a 4x RTX 3090 local-inference rig |
+| [alesha-pro/tools](https://github.com/alesha-pro/tools) | 1254 | 163 | HTML | 2026-11-26 | Tools, ComfyUI workflows and benchmark configs from a 4x RTX 3090 local-inference rig |
 | [amithkoujalgi/ollama-pdf-bot](https://github.com/amithkoujalgi/ollama-pdf-bot) | 215 | 57 | Python | 2025-02-17 | A bot that accepts PDF docs and lets you ask questions on it. |
-| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 7093 | 555 | Swift | 2026-10-26 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
-| [architectds/collabosm](https://github.com/architectds/collabosm) | 107 | 7 | Python | 2026-12-20 | A local app that rents a GPU in your own Colab account and serves Qwen3.8 on it: 27B on an A100-40G, or Flash-Next (125B-A6B MoE) on an A100-80G. The cost is shown before it starts; chat with images; Codex or any OpenAI client uses a fixed local /v1. Auto-stop, CU ledger, live prefill/decode. Windows, macOS, Linux. |
+| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 7118 | 558 | Swift | 2026-10-26 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
+| [architectds/collabosm](https://github.com/architectds/collabosm) | 106 | 7 | Python | 2026-12-20 | A local app that rents a GPU in your own Colab account and serves Qwen3.8 on it: 27B on an A100-40G, or Flash-Next (125B-A6B MoE) on an A100-80G. The cost is shown before it starts; chat with images; Codex or any OpenAI client uses a fixed local /v1. Auto-stop, CU ledger, live prefill/decode. Windows, macOS, Linux. |
 | [BalanceBalls/nekot](https://github.com/BalanceBalls/nekot) | 201 | 13 | Go | 2026-07-16 | A portable terminal AI interface |
 | [brumik/obsidian-ollama-chat](https://github.com/brumik/obsidian-ollama-chat) | 182 | 9 | TypeScript | 2024-10-12 | A plugin for chatting with you obsidian notes trough local Ollama LLM instead of Chat GTP. |
 | [canapaio/update_ollama_and_host](https://github.com/canapaio/update_ollama_and_host) | 1 | 0 | Shell | 2026-04-14 | Ollama script to update ollama and set Environment="OLLAMA_HOST=0.0.0.0" in service |
-| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3904 | 438 | TypeScript | 2026-08-03 | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. With desktop, IOS, Android Apps. |
-| [cogwheel0/conduit](https://github.com/cogwheel0/conduit) | 2655 | 308 | Dart | 2026-12-20 | Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux. |
+| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3907 | 438 | TypeScript | 2026-08-03 | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. With desktop, IOS, Android Apps. |
+| [cogwheel0/conduit](https://github.com/cogwheel0/conduit) | 2659 | 307 | Dart | 2026-12-21 | Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux. |
 | [danny094/Jarvis](https://github.com/danny094/Jarvis) | 87 | 7 | Python | 2026-06-29 | This bridge integrates Ollama into any chat interface and lets you build your own multi-agent pipeline, including a built-in memory database. |
 | [darrenburns/elia](https://github.com/darrenburns/elia) | 2483 | 156 | Python | 2024-10-10 | A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more. |
 | [DingoOz/llm-visuals](https://github.com/DingoOz/llm-visuals) | 252 | 33 | Rust | 2026-12-17 | Live truecolor terminal dashboard for a locally running LLM: tok/s, TTFT, GPUs, context, MTP acceptance, layer and real expert routing (llama.cpp) |
-| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 18110 | 1799 | Python | 2026-12-18 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
+| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 18127 | 1798 | Python | 2026-12-18 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
 | [hkdb/otui](https://github.com/hkdb/otui) | 36 | 2 | Go | 2026-10-21 | An opinionated, "speed" and "usability" focused agentic TUI with a built-in MCP registry/plugin system. |
 | [iammrduncan/inference-benchmarks](https://github.com/iammrduncan/inference-benchmarks) | 39 | 5 | TypeScript | 2026-10-18 | This is a LLM Gateway that mimics typesafe ai structured output. Like an imposter Jev. |
 | [ImDarkTom/LlamaPen](https://github.com/ImDarkTom/LlamaPen) | 450 | 38 | Vue | 2026-09-09 | A no-install needed GUI for Ollama and other local LLM providers. |
 | [JHubi1/ollama-app](https://github.com/JHubi1/ollama-app) | 1830 | 222 | Dart | 2026-10-03 | A modern and easy-to-use client for Ollama |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38852 | 4506 | TypeScript | 2026-12-20 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38889 | 4512 | TypeScript | 2026-12-21 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. |
 | [Laszlobeer/AI-podcast](https://github.com/Laszlobeer/AI-podcast) | 17 | 1 | Python | 2026-02-17 | this is an easy way to make ai podcast useing ai loccaly like ollama and the tts of piper |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 23258 | 1955 | Rust | 2026-12-20 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| [Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) | 2818 | 307 | TypeScript | 2026-10-29 | Maid is a free and open source application for interfacing with llama.cpp models locally, and with Anthropic, DeepSeek, Ollama, Mistral and OpenAI models remotely. |
-| [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | 2614 | 521 | TypeScript | 2026-12-20 | An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone. |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 23820 | 2000 | Rust | 2026-12-21 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| [Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) | 2817 | 306 | TypeScript | 2026-10-29 | Maid is a free and open source application for interfacing with llama.cpp models locally, and with Anthropic, DeepSeek, Ollama, Mistral and OpenAI models remotely. |
+| [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | 2615 | 522 | TypeScript | 2026-12-21 | An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone. |
 | [nick-tonjum/open-webui-artifacts-overhaul](https://github.com/nick-tonjum/open-webui-artifacts-overhaul) (fork) | 300 | 11 | JavaScript | 2025-04-03 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77337 | 8248 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
-| [ollama/ollama](https://github.com/ollama/ollama) | 190850 | 19744 | Go | 2026-12-19 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161587 | 23434 | Svelte | 2026-12-19 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77331 | 8246 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
+| [ollama/ollama](https://github.com/ollama/ollama) | 190966 | 19780 | Go | 2026-12-21 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161668 | 23452 | Svelte | 2026-12-21 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
 | [ParisNeo/lollms-webui](https://github.com/ParisNeo/lollms-webui) | 4792 | 584 | Python | 2026-12-08 | Lord of Large Language and Multi modal Systems Web User Interface |
 | [Peuqui/AIfred-Intelligence](https://github.com/Peuqui/AIfred-Intelligence) | 40 | 3 | Python | 2026-12-20 | 🤵 AIfred-Intelligence — self-hosted multi-agent assistant: debate modes (Symposion/Tribunal), voice (STT + streaming TTS, voice cloning), camera surveillance, RAG with long-term memory, web research, plugin tool calling. Via Web UI, Telegram, Discord, email or Echo Dot voice terminal. Backends: llama.cpp/llama-swap, Ollama, vLLM, cloud APIs. |
-| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24808 | 2857 | Python | 2026-12-11 | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. |
-| [reorproject/reor](https://github.com/reorproject/reor) 🗄️ | 8520 | 522 | JavaScript | 2025-05-13 | Private & local AI personal knowledge management app for high entropy people. |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188647 | 45768 | Python | 2026-12-20 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
+| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24836 | 2864 | Python | 2026-12-11 | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. |
+| [reorproject/reor](https://github.com/reorproject/reor) 🗄️ | 8521 | 522 | JavaScript | 2025-05-13 | Private & local AI personal knowledge management app for high entropy people. |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188665 | 45770 | Python | 2026-12-21 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
 | [tarun7r/deep-research-agent](https://github.com/tarun7r/deep-research-agent) | 193 | 34 | Python | 2026-04-04 | Multi-agent autonomous research system using LangGraph and LangChain. Generates citation-backed reports with credibility scoring and web search |
 | [Theblackcat98/llamacpp-runner](https://github.com/Theblackcat98/llamacpp-runner) | 1 | 0 | TypeScript | 2026-11-29 | llama-deck: keyboard-first TUI and CLI to discover, configure, launch, and monitor a single managed llama.cpp llama-server instance, with presets and live telemetry. |
 | [Theblackcat98/veritas](https://github.com/Theblackcat98/veritas) | 1 | 0 | Rust | 2026-11-30 | Terminal chat app in Rust |
 | [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | 5044 | 359 | Python | 2026-09-23 | Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. |
 | [travisvn/chatterbox-tts-api](https://github.com/travisvn/chatterbox-tts-api) | 705 | 158 | Python | 2025-12-23 | Local, OpenAI-compatible text-to-speech (TTS) API using Chatterbox, enabling users to generate voice cloned speech anywhere the OpenAI API is used (e.g. Open WebUI, AnythingLLM, etc.) |
 | [tuanlda78202/gpt-oss-amd](https://github.com/tuanlda78202/gpt-oss-amd) | 175 | 15 | C++ | 2025-10-25 | implement GPT-OSS 20B & 120B C++ inference from scratch on AMD GPUs |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84771 | 7942 | Python | 2026-12-20 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99195 | 26511 | Python | 2026-12-20 | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84886 | 7952 | Python | 2026-12-21 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99283 | 26577 | Python | 2026-12-21 | A high-throughput and memory-efficient inference and serving engine for LLMs |
 
 </details>
 
@@ -1183,34 +1182,34 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [adi1090x/polybar-themes](https://github.com/adi1090x/polybar-themes) | 6267 | 420 | Shell | 2026-08-18 | A huge collection of polybar themes with different styles, colors and variants. |
-| [adi1090x/rofi](https://github.com/adi1090x/rofi) | 8868 | 402 | Shell | 2026-05-31 | A huge collection of Rofi based custom Applets, Launchers & Powermenus. |
-| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 20192 | 3930 | Python | 2026-12-20 | Agent Zero AI framework |
+| [adi1090x/polybar-themes](https://github.com/adi1090x/polybar-themes) | 6267 | 419 | Shell | 2026-08-18 | A huge collection of polybar themes with different styles, colors and variants. |
+| [adi1090x/rofi](https://github.com/adi1090x/rofi) | 8869 | 402 | Shell | 2026-05-31 | A huge collection of Rofi based custom Applets, Launchers & Powermenus. |
+| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 20208 | 3929 | Python | 2026-12-21 | Agent Zero AI framework |
 | [agronick/Flattery](https://github.com/agronick/Flattery) | 103 | 8 | Kotlin | 2025-02-02 | WearOS launcher designed to look like the Apple Watch launcher |
 | [ai-mastering/phaselimiter-gui](https://github.com/ai-mastering/phaselimiter-gui) | 125 | 26 | Rust | 2026-10-28 |  |
-| [Almamu/linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) | 4798 | 259 | C++ | 2026-10-30 | Wallpaper Engine backgrounds for Linux! |
+| [Almamu/linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) | 4802 | 261 | C++ | 2026-10-30 | Wallpaper Engine backgrounds for Linux! |
 | [AndnixSH/APKToolGUI](https://github.com/AndnixSH/APKToolGUI) (fork) | 1426 | 169 | C# | 2026-12-12 | GUI for apktool, signapk, zipalign and baksmali utilities. |
-| [android/nowinandroid](https://github.com/android/nowinandroid) | 22220 | 4753 | Kotlin | 2026-12-20 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
-| [anomalyco/opentui](https://github.com/anomalyco/opentui) | 14180 | 854 | TypeScript | 2026-12-18 | OpenTUI is a library to build terminal user interfaces (TUI) |
-| [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100674 | 54594 | TypeScript | 2026-12-20 | An enterprise-class UI design language and React UI library |
-| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 22790 | 3742 | Python | 2026-12-17 | A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API |
-| [apitable/apitable](https://github.com/apitable/apitable) | 15694 | 1420 | TypeScript | 2026-09-06 | 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. |
-| [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41692 | 9768 | C++ | 2026-12-17 | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
-| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165430 | 30371 | Python | 2026-03-02 | Stable Diffusion web UI |
+| [android/nowinandroid](https://github.com/android/nowinandroid) | 22222 | 4754 | Kotlin | 2026-12-21 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
+| [anomalyco/opentui](https://github.com/anomalyco/opentui) | 14191 | 856 | TypeScript | 2026-12-18 | OpenTUI is a library to build terminal user interfaces (TUI) |
+| [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100688 | 54592 | TypeScript | 2026-12-21 | An enterprise-class UI design language and React UI library |
+| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 22808 | 3670 | Python | 2026-12-21 | A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API |
+| [apitable/apitable](https://github.com/apitable/apitable) | 15693 | 1420 | TypeScript | 2026-09-06 | 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. |
+| [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41718 | 9777 | C++ | 2026-12-17 | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
+| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165434 | 30364 | Python | 2026-03-02 | Stable Diffusion web UI |
 | [azianmike/fluid-chat](https://github.com/azianmike/fluid-chat) | 9 | 1 | TypeScript | 2026-10-03 | A free, open source chat alternative to Slack. |
 | [Babelruins/BlackCAT](https://github.com/Babelruins/BlackCAT) | 5 | 0 | Python | 2021-07-13 | Computer-assisted translation tool made in Python & Qt |
 | [backslash-app/backslash](https://github.com/backslash-app/backslash) | 275 | 17 | Rust | 2026-12-07 | A fast, extensible launcher for Linux with 300+ extensions. |
 | [bbidulock/icewm](https://github.com/bbidulock/icewm) | 719 | 109 | C++ | 2026-12-10 | A window manager designed for speed, usability, and consistency |
-| [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | 23447 | 1016 | C# | 2026-09-07 | Remove large amounts of unwanted applications quickly. |
+| [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | 23501 | 1019 | C# | 2026-09-07 | Remove large amounts of unwanted applications quickly. |
 | [bertof/nix-rice](https://github.com/bertof/nix-rice) | 115 | 5 | Nix | 2026-01-19 | A library to functionally define your configuration and theme (rice) with Nix |
-| [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | 67626 | 12301 |  | 2026-11-26 | Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more |
+| [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | 67626 | 12303 |  | 2026-11-26 | Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more |
 | [btw-so/btw](https://github.com/btw-so/btw) | 1260 | 101 | JavaScript | 2026-08-15 | Open source Medium alternative- set up your personal blog in minutes. |
-| [camenduru/stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab) | 15872 | 2592 | Jupyter Notebook | 2025-12-16 | stable diffusion webui colab |
-| [cascadefox/cascade](https://github.com/cascadefox/cascade) | 1608 | 140 | CSS | 2026-05-23 | A responsive One-Line CSS Theme for Firefox |
+| [camenduru/stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab) | 15872 | 2591 | Jupyter Notebook | 2025-12-16 | stable diffusion webui colab |
+| [cascadefox/cascade](https://github.com/cascadefox/cascade) | 1607 | 140 | CSS | 2026-05-23 | A responsive One-Line CSS Theme for Firefox |
 | [casualsnek/cassowary](https://github.com/casualsnek/cassowary) | 3587 | 103 | Python | 2024-03-28 | Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in windows vm without needing to install applications on vm. With easy to use configuration GUI |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83173 | 5721 | HTML | 2026-12-19 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83393 | 5635 | HTML | 2026-12-21 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
 | [chaoticzeros/Icons8-downloader](https://github.com/chaoticzeros/Icons8-downloader) | 25 | 4 | Python | 2020-07-18 | Script to download PNG and ICO from Icons8 website |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 152189 | 18347 | Python | 2026-12-20 | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 152345 | 18385 | Python | 2026-12-21 | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. |
 | [cozymantis/clothes-swap-salvton-comfyui-workflow](https://github.com/cozymantis/clothes-swap-salvton-comfyui-workflow) | 121 | 12 |  | 2024-04-04 | A ComfyUI workflow to dress your virtual influencer with real clothes. Made with 💚 by the CozyMantis squad. |
 | [cozymantis/pose-generator-comfyui-node](https://github.com/cozymantis/pose-generator-comfyui-node) | 101 | 3 | Python | 2025-04-07 | Generate OpenPose face/body reference poses in ComfyUI with ease. Made with 💚 by the CozyMantis squad. |
 | [crackerica/Awesome-Linux-Software](https://github.com/crackerica/Awesome-Linux-Software) | 94 | 9 | Python | 2018-05-14 |  |
@@ -1218,90 +1217,90 @@ Click a category to jump to it, then expand its section to see the repos.
 | [d3ward/floatly](https://github.com/d3ward/floatly) | 111 | 12 | HTML | 2026-11-04 | An extension that adds a floating button for browser quick actions |
 | [datguypiko/Firefox-Mod-Blur](https://github.com/datguypiko/Firefox-Mod-Blur) | 1766 | 75 | CSS | 2026-12-19 | Firefox CSS Theme - Dark theme / More compact / Modular / Blur |
 | [ddPn08/automatic1111-colab](https://github.com/ddPn08/automatic1111-colab) | 370 | 77 | Jupyter Notebook | 2024-11-07 | Using StableDiffusion webui on Colab |
-| [egoist/waku](https://github.com/egoist/waku) | 1638 | 192 | Rust | 2026-12-04 | ⚡ A native app for all your coding agents. |
-| [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) | 2465 | 384 | TypeScript | 2026-12-20 | The best place to build with your AI sub |
-| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | 3706 | 264 | Kotlin | 2026-12-18 | An application to write OS images to USB drives and more, on Android, no root required. |
-| [Fabric-Development/fabric](https://github.com/Fabric-Development/fabric) | 1417 | 47 | Python | 2026-12-15 | The next-generation framework for building desktop widgets using Python |
+| [egoist/waku](https://github.com/egoist/waku) | 1640 | 192 | Rust | 2026-12-04 | ⚡ A native app for all your coding agents. |
+| [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) | 2466 | 383 | TypeScript | 2026-12-21 | The best place to build with your AI sub |
+| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | 3707 | 264 | Kotlin | 2026-12-18 | An application to write OS images to USB drives and more, on Android, no root required. |
+| [Fabric-Development/fabric](https://github.com/Fabric-Development/fabric) | 1416 | 47 | Python | 2026-12-15 | The next-generation framework for building desktop widgets using Python |
 | [ferreol-fr/ZUI14PCModeSwitch](https://github.com/ferreol-fr/ZUI14PCModeSwitch) | 8 | 3 | Java | 2023-01-22 | Application for Switching ZUI 14 to Desktop Mode on device screen (as the feature was hiden by Lenovo since ZUI14) |
-| [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) | 32984 | 1772 | TypeScript | 2026-12-18 | A JavaScript library to position floating elements and create interactions for them. |
-| [Fmstrat/winapps](https://github.com/Fmstrat/winapps) | 10264 | 451 | Shell | 2024-08-18 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. |
+| [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) | 32980 | 1773 | TypeScript | 2026-12-18 | A JavaScript library to position floating elements and create interactions for them. |
+| [Fmstrat/winapps](https://github.com/Fmstrat/winapps) | 10262 | 451 | Shell | 2024-08-18 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. |
 | [gabber-dev/gabber](https://github.com/gabber-dev/gabber) | 1111 | 104 | Python | 2025-12-20 | Build AI applications that can see, hear, and speak using your screens, microphones, and cameras as inputs. |
-| [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | 42274 | 2470 | JavaScript | 2024-07-28 | The best design tools and plugins for everything 👉 |
+| [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | 42283 | 2474 | JavaScript | 2024-07-28 | The best design tools and plugins for everything 👉 |
 | [Godiesc/firefox-gx](https://github.com/Godiesc/firefox-gx) | 1104 | 51 | CSS | 2026-11-24 | Opera GX Skin for Firefox |
-| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18287 | 2870 | Jupyter Notebook | 2026-12-18 | Examples and guides for using the Gemini API |
-| [google/material-design-icons](https://github.com/google/material-design-icons) | 54542 | 9740 |  | 2026-10-23 | Material Design icons by Google (Material Symbols) |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18296 | 2875 | Jupyter Notebook | 2026-12-18 | Examples and guides for using the Gemini API |
+| [google/material-design-icons](https://github.com/google/material-design-icons) | 54543 | 9738 |  | 2026-10-23 | Material Design icons by Google (Material Symbols) |
 | [grommet/design-kit](https://github.com/grommet/design-kit) | 292 | 13 |  | 2019-05-26 | Grommet Design Kit |
 | [hamen/material-3-skill](https://github.com/hamen/material-3-skill) | 1677 | 85 | Shell | 2026-07-15 | Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit |
-| [InioX/matugen](https://github.com/InioX/matugen) | 2169 | 69 | Rust | 2026-11-19 | A cross-platform material you and base16 color generation tool |
-| [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) | 9711 | 378 | Visual Basic .NET | 2026-10-24 | Reduce the space taken up by games and programs on disk by using native Windows APIs |
+| [InioX/matugen](https://github.com/InioX/matugen) | 2173 | 69 | Rust | 2026-11-19 | A cross-platform material you and base16 color generation tool |
+| [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) | 9723 | 378 | Visual Basic .NET | 2026-10-24 | Reduce the space taken up by games and programs on disk by using native Windows APIs |
 | [JaKooLit/Hyprland-v4](https://github.com/JaKooLit/Hyprland-v4) 🗄️ | 108 | 14 | CSS | 2024-06-02 | A re-structured Script and some features - This is a multiple waybar layout with Dark Light function based from my Hyprland-v3 |
-| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 4674 | 205 | Markdown | 2026-12-18 | An agent skill that helps make your interfaces feel better. |
-| [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51842 | 10311 | Ruby | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
+| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 4689 | 209 | Markdown | 2026-12-18 | An agent skill that helps make your interfaces feel better. |
+| [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51846 | 10315 | Ruby | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
 | [JesusChapman/changelua](https://github.com/JesusChapman/changelua) | 7 | 1 | Lua | 2021-10-08 | A simple program to change lua versions in termux |
-| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 162961 | 14844 |  | 2024-06-25 | Master the command line, in one page |
+| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 162957 | 14843 |  | 2024-06-25 | Master the command line, in one page |
 | [karakasis/Path-of-Leveling](https://github.com/karakasis/Path-of-Leveling) | 74 | 9 | Java | 2022-09-16 | A tool written in Java, with an interactive UI, for Path of Exile. Plan your leveling, track your XP and navigate through the acts. |
-| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54796 | 6157 | Rust | 2024-08-29 | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
+| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54801 | 6158 | Rust | 2024-08-29 | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
 | [leyrshroud/ZuiTranslator](https://github.com/leyrshroud/ZuiTranslator) | 15 | 1 |  | 2026-06-26 | Magisk module for ZUI 15/16 firmware localization, providing an enhanced user experience in Chinese firmware. |
-| [linebender/druid](https://github.com/linebender/druid) | 9694 | 563 | Rust | 2026-04-23 | A data-first Rust-native UI design toolkit. |
+| [linebender/druid](https://github.com/linebender/druid) | 9696 | 563 | Rust | 2026-04-23 | A data-first Rust-native UI design toolkit. |
 | [luislve17/catree](https://github.com/luislve17/catree) | 6 | 0 | Shell | 2026-10-05 | CLI tool to recursively cat files |
 | [m-murasovs/amazon-bestsellers-scraper](https://github.com/m-murasovs/amazon-bestsellers-scraper) | 24 | 14 | JavaScript | 2023-02-04 | Amazon Bestsellers page scraper built using the Apify platform. Original built by me, then taken over by the team |
 | [marella/material-icons](https://github.com/marella/material-icons) | 379 | 43 | CSS | 2025-02-12 | Latest icon fonts and CSS for self-hosting material design icons. |
 | [marivaaldo/ESP32Marauder](https://github.com/marivaaldo/ESP32Marauder) 🗄️ (fork) | 78 | 11 | C++ | 2024-11-20 | A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32 |
-| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | 24221 | 3414 | SCSS | 2026-12-04 | Bootstrap 5 & Material Design UI KIT |
+| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | 24220 | 3413 | SCSS | 2026-12-04 | Bootstrap 5 & Material Design UI KIT |
 | [MehediH/i8](https://github.com/MehediH/i8) | 5 | 2 | JavaScript | 2024-02-13 | Chrome extension that downloads .svg icons from icons8 |
 | [meticha/material-3-expressive-catalog](https://github.com/meticha/material-3-expressive-catalog) | 235 | 32 | Kotlin | 2026-10-13 | Expressive Material 3 UI components catalog built with Jetpack Compose for Android developers. |
-| [MindWorkAI/AI-Studio](https://github.com/MindWorkAI/AI-Studio) | 599 | 64 | C# | 2026-12-20 | MindWork AI Studio is a free, independent cross-platform desktop app for local and cloud LLMs across providers, built to democratize AI access. |
+| [MindWorkAI/AI-Studio](https://github.com/MindWorkAI/AI-Studio) | 599 | 64 | C# | 2026-12-21 | MindWork AI Studio is a free, independent cross-platform desktop app for local and cloud LLMs across providers, built to democratize AI access. |
 | [MizardX/icons8-downloader](https://github.com/MizardX/icons8-downloader) | 1 | 1 |  | 2022-02-11 |  |
 | [Mortafix/i8-downloader](https://github.com/Mortafix/i8-downloader) | 3 | 0 | JavaScript | 2026-07-30 | Python module and Streamlit app to download icon from icons8.com |
 | [mronkko/ZoteroQuickLook](https://github.com/mronkko/ZoteroQuickLook) | 788 | 81 | JavaScript | 2023-06-16 | Implements QuickLook in Zotero |
 | [msmps/opentui-skill](https://github.com/msmps/opentui-skill) | 231 | 9 | Shell | 2026-08-27 | OpenTUI skill for use with OpenCode |
-| [mui/material-ui](https://github.com/mui/material-ui) | 99513 | 32445 | JavaScript | 2026-12-20 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. |
-| [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) | 10018 | 549 | Java | 2026-11-03 | A full-featured package manager and viewer for Android |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112892 | 12644 | TypeScript | 2026-12-20 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
-| [nitroshare/nitroshare-desktop](https://github.com/nitroshare/nitroshare-desktop) | 1660 | 232 | C++ | 2025-07-12 | Network file transfer application for Windows, OS X, & Linux |
+| [mui/material-ui](https://github.com/mui/material-ui) | 99521 | 32444 | JavaScript | 2026-12-21 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. |
+| [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) | 10027 | 549 | Java | 2026-11-03 | A full-featured package manager and viewer for Android |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113022 | 12658 | TypeScript | 2026-12-21 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
+| [nitroshare/nitroshare-desktop](https://github.com/nitroshare/nitroshare-desktop) | 1660 | 233 | C++ | 2025-07-12 | Network file transfer application for Windows, OS X, & Linux |
 | [niyumard/Doom-Emacs-Cheat-Sheet](https://github.com/niyumard/Doom-Emacs-Cheat-Sheet) | 752 | 71 |  | 2026-11-17 | This is a cheat sheet for doom emacs, mostly from the guides I see online. |
 | [nyxiereal/XToolbox](https://github.com/nyxiereal/XToolbox) 🗄️ | 976 | 61 | Dart | 2026-05-04 | XToolBox - A collection of 150+ Windows 10/11 optimization and tweaking apps! |
 | [olegos2/termux-box](https://github.com/olegos2/termux-box) 🗄️ | 645 | 46 | Shell | 2024-01-16 |  |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48799 | 6745 | Shell | 2026-12-20 | Beautiful, Modern & Opinionated Linux |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48860 | 6761 | Shell | 2026-12-21 | Beautiful, Modern & Opinionated Linux |
 | [owndev/Open-WebUI-Functions](https://github.com/owndev/Open-WebUI-Functions) | 399 | 51 | Python | 2026-10-11 | Open-WebUI-Functions is a collection of custom pipelines, filters, and integrations designed to enhance Open WebUI. These functions enable seamless interactions with Azure AI, N8N, Google Gemini and other AI models, providing dynamic request handling, preprocessing, and automation. |
 | [oyesaifi/icons8free](https://github.com/oyesaifi/icons8free) | 1 | 0 | CSS | 2022-11-16 | Icons8 Premium icon downloader free! |
-| [palantir/blueprint](https://github.com/palantir/blueprint) | 22303 | 2391 | TypeScript | 2026-12-18 | A React-based UI toolkit for the web |
-| [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8284 | 515 | Shell | 2026-12-13 | Pixel perfect icon theme for Linux |
-| [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | 5619 | 2503 | Lua | 2026-12-20 | Offline build planner for Path of Exile. |
+| [palantir/blueprint](https://github.com/palantir/blueprint) | 22305 | 2390 | TypeScript | 2026-12-21 | A React-based UI toolkit for the web |
+| [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8286 | 514 | Shell | 2026-12-13 | Pixel perfect icon theme for Linux |
+| [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | 5624 | 2505 | Lua | 2026-12-20 | Offline build planner for Path of Exile. |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2-v2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2-v2) 🗄️ | 53 | 23 | Lua | 2025-10-17 | Temporary clone of PoB 2 so we can work on it until the main branch is fixed |
-| [penpot/penpot](https://github.com/penpot/penpot) | 63647 | 4584 | Clojure | 2026-12-19 | Penpot: The open-source design platform for Product teams that need scalable collaboration. |
-| [plasmicapp/plasmic](https://github.com/plasmicapp/plasmic) | 7206 | 739 | TypeScript | 2026-12-15 | Visual builder for React. Build apps, websites, and content. Integrate with your codebase. |
+| [penpot/penpot](https://github.com/penpot/penpot) | 63673 | 4591 | Clojure | 2026-12-21 | Penpot: The open-source design platform for Product teams that need scalable collaboration. |
+| [plasmicapp/plasmic](https://github.com/plasmicapp/plasmic) | 7207 | 739 | TypeScript | 2026-12-15 | Visual builder for React. Build apps, websites, and content. Integrate with your codebase. |
 | [pmndrs/leva](https://github.com/pmndrs/leva) | 6289 | 238 | TypeScript | 2025-11-09 | 🌋 React-first components GUI |
-| [popcorntime/popcorntime](https://github.com/popcorntime/popcorntime) | 10711 | 740 | TypeScript | 2026-09-04 | Popcorn Time™ puts everything in one place. Your favorite platforms, your shows, your movies-ready when you are. |
+| [popcorntime/popcorntime](https://github.com/popcorntime/popcorntime) | 10712 | 740 | TypeScript | 2026-09-04 | Popcorn Time™ puts everything in one place. Your favorite platforms, your shows, your movies-ready when you are. |
 | [PozzettiAndrea/ComfyUI-SAM3DBody](https://github.com/PozzettiAndrea/ComfyUI-SAM3DBody) | 348 | 39 | Python | 2026-08-24 | ComfyUI wrapper for sam-3d-body |
 | [PranshulGG/RecordMaster](https://github.com/PranshulGG/RecordMaster) 🗄️ | 111 | 11 | Kotlin | 2026-01-11 | Material expressive Record app for android 🎤⏺️ |
 | [ProjectJaneAI/Jane-AI](https://github.com/ProjectJaneAI/Jane-AI) | 1 | 0 |  | 2025-05-27 | A personal journey to build a voice-interactive AI companion named Jane—using Python, Linux, and Raspberry Pi. Designed to evolve, learn, and live alongside the user. |
-| [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5423 | 481 | C++ | 2026-12-09 | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. |
-| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 26406 | 1403 | C# | 2026-12-20 | Bring macOS “Quick Look” feature to Windows |
-| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17349 | 1811 | Python | 2026-03-04 | Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc. |
-| [Rheosoph/flow-like](https://github.com/Rheosoph/flow-like) | 994 | 81 | Rust | 2026-12-17 | Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization. |
+| [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5427 | 482 | C++ | 2026-12-21 | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. |
+| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 26422 | 1406 | C# | 2026-12-21 | Bring macOS “Quick Look” feature to Windows |
+| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17350 | 1813 | Python | 2026-03-04 | Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc. |
+| [Rheosoph/flow-like](https://github.com/Rheosoph/flow-like) | 995 | 81 | Rust | 2026-12-20 | Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization. |
 | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | 6930 | 333 |  | 2026-11-06 | A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos. |
-| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5199 | 770 | Python | 2026-02-16 | Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems. |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131105 | 11133 | TypeScript | 2026-12-19 | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. |
+| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5199 | 769 | Python | 2026-02-16 | Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems. |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131218 | 11130 | TypeScript | 2026-12-19 | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. |
 | [ShoroukAziz/notion_widgets](https://github.com/ShoroukAziz/notion_widgets) | 649 | 2952 | HTML | 2024-12-24 | A set of HTML widgets that could be embedded into  Notion.so  https://www.notion.so/ pages. For more see https://blog.shorouk.dev/notion-widgets-gallery/ |
 | [slab/quill](https://github.com/slab/quill) | 47376 | 3666 | TypeScript | 2025-07-25 | Quill is a modern WYSIWYG editor built for compatibility and extensibility |
 | [SohelIslamImran/ghosttime](https://github.com/SohelIslamImran/ghosttime) | 92 | 6 | TypeScript | 2026-04-25 | Ghostty animation for any terminal with customizable colors |
-| [storytold/artcraft](https://github.com/storytold/artcraft) | 44027 | 6683 | Rust | 2026-12-17 | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers |
-| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 9160 | 3733 | Rust | 2026-12-20 | CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46852 | 4482 | Python | 2026-12-20 | Streamlit — The agent-native framework for data apps and dashboards. |
-| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | 7726 | 796 | TypeScript | 2026-06-29 | AI Product Design Agent - Open Source |
-| [swamimalode07/rare-ui](https://github.com/swamimalode07/rare-ui) | 2786 | 133 | TypeScript | 2026-12-20 | A collection of rare, ready-to-use UI components and animations you can actually drop into your next project. Free and open source. |
-| [tabler/tabler-icons](https://github.com/tabler/tabler-icons) | 23085 | 1303 | JavaScript | 2026-12-19 | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | 44087 | 6689 | Rust | 2026-12-17 | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers |
+| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 9194 | 3748 | Rust | 2026-12-21 | CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46867 | 4485 | Python | 2026-12-21 | Streamlit — The agent-native framework for data apps and dashboards. |
+| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | 7730 | 797 | TypeScript | 2026-06-29 | AI Product Design Agent - Open Source |
+| [swamimalode07/rare-ui](https://github.com/swamimalode07/rare-ui) | 2787 | 133 | TypeScript | 2026-12-20 | A collection of rare, ready-to-use UI components and animations you can actually drop into your next project. Free and open source. |
+| [tabler/tabler-icons](https://github.com/tabler/tabler-icons) | 23091 | 1303 | JavaScript | 2026-12-21 | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. |
 | [Theblackcat98/Text-Adventure-TUI](https://github.com/Theblackcat98/Text-Adventure-TUI) | 2 | 1 | Python | 2026-10-17 | LLM-powered terminal text-adventure engine with branching narratives and persistent saves. |
-| [tixl3d/tixl](https://github.com/tixl3d/tixl) | 5280 | 296 | C# | 2026-12-18 | TiXL is an open source software to create realtime motion graphics. |
+| [tixl3d/tixl](https://github.com/tixl3d/tixl) | 5284 | 291 | C# | 2026-12-18 | TiXL is an open source software to create realtime motion graphics. |
 | [tomyeo88/youtube-analyzer-openwebui](https://github.com/tomyeo88/youtube-analyzer-openwebui) | 1 | 0 | Python | 2025-05-29 |  |
 | [vanjs-org/van](https://github.com/vanjs-org/van) | 4470 | 110 | JavaScript | 2026-11-01 | 🍦 VanJS: World's smallest reactive UI framework. Incredibly Powerful, Insanely Small - Everyone can build a useful UI app in an hour. |
 | [vinceliuice/MacTahoe-gtk-theme](https://github.com/vinceliuice/MacTahoe-gtk-theme) | 1823 | 122 | SCSS | 2026-09-28 | MacOS Tahoe theme for gtk desktops |
 | [vladikoff/chromeos-apk](https://github.com/vladikoff/chromeos-apk) | 7837 | 935 | JavaScript | 2023-07-13 | ☢️  Run Android Apps in Chrome OS OR Chrome in OS X, Linux and Windows. |
 | [w00000dy/WLED-GUI](https://github.com/w00000dy/WLED-GUI) | 284 | 15 | JavaScript | 2026-10-01 | Cross-platform desktop app for WLED |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 32030 | 2756 | JavaScript | 2026-10-18 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 32291 | 2773 | JavaScript | 2026-10-18 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [Xthebuilder/JRVS](https://github.com/Xthebuilder/JRVS) | 241 | 26 | Python | 2026-08-18 | JRVS Local AI Assitant RAG knowledge base Powered by whatever local AI you choose. |
-| [yorukot/superfile](https://github.com/yorukot/superfile) | 24268 | 781 | Go | 2026-12-07 | Pretty fancy and modern terminal file manager |
+| [yorukot/superfile](https://github.com/yorukot/superfile) | 24270 | 777 | Go | 2026-12-07 | Pretty fancy and modern terminal file manager |
 
 </details>
 
@@ -1314,113 +1313,113 @@ Click a category to jump to it, then expand its section to see the repos.
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [Abaan404/dotfiles](https://github.com/Abaan404/dotfiles) | 149 | 8 | QML | 2026-08-16 |  |
-| [Abdelrhman-AK/WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) | 1934 | 71 | C# | 2026-10-31 | Advanced Windows Appearance Editor |
+| [Abdelrhman-AK/WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) | 1935 | 71 | C# | 2026-10-31 | Advanced Windows Appearance Editor |
 | [abhidahal/onsetGlaze.flow](https://github.com/abhidahal/onsetGlaze.flow) | 97 | 4 |  | 2026-07-27 | onesetGlaze.flow Theme for Flowlauncher |
-| [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) | 17896 | 10508 | SCSS | 2026-11-18 | Github Pages template based upon HTML and Markdown for personal, portfolio-based websites. |
-| [adi1090x/polybar-themes](https://github.com/adi1090x/polybar-themes) | 6267 | 420 | Shell | 2026-08-18 | A huge collection of polybar themes with different styles, colors and variants. |
-| [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod) | 14096 | 3418 | HTML | 2026-12-20 | A fast, clean, responsive Hugo theme. |
-| [Almamu/linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) | 4798 | 259 | C++ | 2026-10-30 | Wallpaper Engine backgrounds for Linux! |
+| [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) | 17901 | 10504 | SCSS | 2026-11-18 | Github Pages template based upon HTML and Markdown for personal, portfolio-based websites. |
+| [adi1090x/polybar-themes](https://github.com/adi1090x/polybar-themes) | 6267 | 419 | Shell | 2026-08-18 | A huge collection of polybar themes with different styles, colors and variants. |
+| [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod) | 14095 | 3418 | HTML | 2026-12-20 | A fast, clean, responsive Hugo theme. |
+| [Almamu/linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) | 4802 | 261 | C++ | 2026-10-30 | Wallpaper Engine backgrounds for Linux! |
 | [Andrewcpu/EnableTaskbar](https://github.com/Andrewcpu/EnableTaskbar) | 9 | 2 | Java | 2023-03-06 | Lsposed module to enable the Android 13 taskbar on mobile devices without modifying launcher grid size. |
-| [Anmol-Baranwal/Cool-GIFs-For-GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | 2147 | 987 | Markdown | 2024-09-28 | 🤝 Awesome List of GIFs & avatars to use in GitHub. |
-| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11385 | 1245 | JavaScript | 2026-12-17 | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai |
+| [Anmol-Baranwal/Cool-GIFs-For-GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | 2148 | 987 | Markdown | 2024-09-28 | 🤝 Awesome List of GIFs & avatars to use in GitHub. |
+| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11396 | 1254 | JavaScript | 2026-12-17 | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai |
 | [Axenide/Ax-Shell](https://github.com/Axenide/Ax-Shell) 🗄️ | 1557 | 126 | Python | 2026-01-29 | A hackable shell for Hyprland, powered by Fabric. |
 | [Aylur/dotfiles](https://github.com/Aylur/dotfiles) | 3103 | 136 | Lua | 2026-12-17 | My personal config files |
 | [bertof/nix-rice](https://github.com/bertof/nix-rice) | 115 | 5 | Nix | 2026-01-19 | A library to functionally define your configuration and theme (rice) with Nix |
-| [cascadefox/cascade](https://github.com/cascadefox/cascade) | 1608 | 140 | CSS | 2026-05-23 | A responsive One-Line CSS Theme for Firefox |
-| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20040 | 365 | TypeScript | 2026-07-25 | 😸 Soothing pastel theme for the high-spirited! |
+| [cascadefox/cascade](https://github.com/cascadefox/cascade) | 1607 | 140 | CSS | 2026-05-23 | A responsive One-Line CSS Theme for Firefox |
+| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20042 | 365 | TypeScript | 2026-07-25 | 😸 Soothing pastel theme for the high-spirited! |
 | [catppuccin/github](https://github.com/catppuccin/github) 🗄️ | 277 | 19 | CSS | 2023-07-22 | 🐈‍⬛ Soothing pastel theme for GitHub |
-| [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) | 523 | 24 |  | 2026-12-19 | 🏠 Soothing pastel theme for Home Assistant |
+| [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) | 524 | 24 |  | 2026-12-19 | 🏠 Soothing pastel theme for Home Assistant |
 | [catppuccin/mdBook](https://github.com/catppuccin/mdBook) | 233 | 15 | Handlebars | 2026-12-18 | 🎊 Soothing pastel theme for mdBook |
 | [catppuccin/reddit](https://github.com/catppuccin/reddit) 🗄️ | 32 | 1 | CSS | 2023-07-22 | ⬆️ Soothing pastel theme for Reddit |
 | [catppuccin/sharex](https://github.com/catppuccin/sharex) | 40 | 2 | Nix | 2026-04-05 | 📸 Soothing pastel theme & image effects for ShareX |
 | [catppuccin/spicetify](https://github.com/catppuccin/spicetify) | 606 | 33 | CSS | 2025-10-22 | 🎧 Soothing pastel theme for Spotify |
-| [catppuccin/tailwindcss](https://github.com/catppuccin/tailwindcss) | 539 | 17 | SCSS | 2026-12-12 | 💨 Soothing pastel theme for Tailwind CSS |
+| [catppuccin/tailwindcss](https://github.com/catppuccin/tailwindcss) | 539 | 17 | SCSS | 2026-12-20 | 💨 Soothing pastel theme for Tailwind CSS |
 | [catppuccin/telegram](https://github.com/catppuccin/telegram) | 312 | 19 | Just | 2025-06-07 | 💬 Soothing pastel theme for Telegram |
 | [catppuccin/theme.park](https://github.com/catppuccin/theme.park) | 18 | 0 | CSS | 2026-06-18 | 🎢 Soothing pastel theme for theme.park |
 | [catppuccin/windows-files](https://github.com/catppuccin/windows-files) | 205 | 7 | PowerShell | 2026-06-20 | 🍪 Soothing pastel theme for Windows Files |
 | [Comfy-Themes/Spicetify](https://github.com/Comfy-Themes/Spicetify) | 810 | 57 | JavaScript | 2026-10-25 | Stay comfy while listening to music |
-| [CosmoCreeper/Sine](https://github.com/CosmoCreeper/Sine) | 1675 | 38 | JavaScript | 2026-12-11 | The ultimate theme manager for Firefox-based browsers. |
+| [CosmoCreeper/Sine](https://github.com/CosmoCreeper/Sine) | 1678 | 38 | JavaScript | 2026-12-11 | The ultimate theme manager for Firefox-based browsers. |
 | [Crylia/crylia-theme](https://github.com/Crylia/crylia-theme) | 573 | 25 | Lua | 2025-03-22 | A theme for AwesomeWM |
-| [d3/d3](https://github.com/d3/d3) | 114168 | 22643 | Shell | 2026-12-12 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
-| [daattali/beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) | 5836 | 17261 | HTML | 2026-10-15 | ✨ Build a beautiful and simple website in literally minutes. Demo at https://beautifuljekyll.com |
+| [d3/d3](https://github.com/d3/d3) | 114174 | 22642 | Shell | 2026-12-12 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
+| [daattali/beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) | 5836 | 17262 | HTML | 2026-10-15 | ✨ Build a beautiful and simple website in literally minutes. Demo at https://beautifuljekyll.com |
 | [datguypiko/Firefox-Mod-Blur](https://github.com/datguypiko/Firefox-Mod-Blur) | 1766 | 75 | CSS | 2026-12-19 | Firefox CSS Theme - Dark theme / More compact / Modular / Blur |
 | [derekbar90/opencode-conductor](https://github.com/derekbar90/opencode-conductor) | 135 | 11 | TypeScript | 2026-03-02 |  |
-| [elkowar/eww](https://github.com/elkowar/eww) | 12802 | 548 | Rust | 2026-07-17 | ElKowars wacky widgets |
-| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | 16927 | 1458 | QML | 2026-12-06 | Usability-first dotfiles |
-| [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | 19064 | 721 | Rust | 2026-12-17 | The Fully Customizable Desktop Environment for Windows 10/11. |
-| [Fabric-Development/fabric](https://github.com/Fabric-Development/fabric) | 1417 | 47 | Python | 2026-12-15 | The next-generation framework for building desktop widgets using Python |
-| [Fmstrat/winapps](https://github.com/Fmstrat/winapps) | 10264 | 451 | Shell | 2024-08-18 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. |
-| [frostybiscuit/transparent-zen](https://github.com/frostybiscuit/transparent-zen) | 215 | 39 | CSS | 2026-10-26 | A browser extension specifically for Zen Browser to make websites transparent and match the browsers aesthetics |
+| [elkowar/eww](https://github.com/elkowar/eww) | 12804 | 549 | Rust | 2026-07-17 | ElKowars wacky widgets |
+| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | 16935 | 1460 | QML | 2026-12-06 | Usability-first dotfiles |
+| [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | 19084 | 721 | Rust | 2026-12-17 | The Fully Customizable Desktop Environment for Windows 10/11. |
+| [Fabric-Development/fabric](https://github.com/Fabric-Development/fabric) | 1416 | 47 | Python | 2026-12-15 | The next-generation framework for building desktop widgets using Python |
+| [Fmstrat/winapps](https://github.com/Fmstrat/winapps) | 10262 | 451 | Shell | 2024-08-18 | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. |
+| [frostybiscuit/transparent-zen](https://github.com/frostybiscuit/transparent-zen) | 216 | 39 | CSS | 2026-10-26 | A browser extension specifically for Zen Browser to make websites transparent and match the browsers aesthetics |
 | [fufexan/dotfiles](https://github.com/fufexan/dotfiles) | 1169 | 52 | Nix | 2026-12-20 | NixOS system config & Home-Manager user config |
 | [Godiesc/firefox-gx](https://github.com/Godiesc/firefox-gx) | 1104 | 51 | CSS | 2026-11-24 | Opera GX Skin for Firefox |
-| [H3rmt/hyprshell](https://github.com/H3rmt/hyprshell) | 597 | 47 | Rust | 2026-12-15 | A modern GTK4-based window switcher and application launcher for Hyprland |
-| [handlebars-lang/handlebars.js](https://github.com/handlebars-lang/handlebars.js) | 18698 | 2094 | JavaScript | 2026-10-06 | Minimal templating on steroids. |
-| [HugoBlox/kit](https://github.com/HugoBlox/kit) | 9826 | 2936 | HTML | 2026-08-04 | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs & more. No AI slop. Free to deploy anywhere 👇 |
+| [H3rmt/hyprshell](https://github.com/H3rmt/hyprshell) | 598 | 47 | Rust | 2026-12-21 | A modern GTK4-based window switcher and application launcher for Hyprland |
+| [handlebars-lang/handlebars.js](https://github.com/handlebars-lang/handlebars.js) | 18700 | 2096 | JavaScript | 2026-10-06 | Minimal templating on steroids. |
+| [HugoBlox/kit](https://github.com/HugoBlox/kit) | 9828 | 2937 | HTML | 2026-08-04 | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs & more. No AI slop. Free to deploy anywhere 👇 |
 | [hyper-dot/Arch-Hyprland](https://github.com/hyper-dot/Arch-Hyprland) | 304 | 20 | Shell | 2023-10-17 | Arch linux hyprland setup |
-| [hyprland-community/awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) | 5432 | 216 |  | 2026-10-30 | Awesome list for Hyprland [maintainer=@yavko] |
-| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41026 | 2238 | C++ | 2026-12-20 | Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks. |
+| [hyprland-community/awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) | 5434 | 216 |  | 2026-10-30 | Awesome list for Hyprland [maintainer=@yavko] |
+| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41030 | 2237 | C++ | 2026-12-21 | Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks. |
 | [hyprwm/hyprland-plugins](https://github.com/hyprwm/hyprland-plugins) | 1493 | 217 | C++ | 2026-12-19 | Official plugins for Hyprland |
-| [hyprwm/hyprpicker](https://github.com/hyprwm/hyprpicker) | 1154 | 65 | C++ | 2026-12-16 | A wlroots-compatible Wayland color picker that does not suck. |
-| [imfing/hextra](https://github.com/imfing/hextra) | 2450 | 445 | HTML | 2026-12-19 | 🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites |
-| [InioX/dotfiles](https://github.com/InioX/dotfiles) | 105 | 3 |  | 2026-12-20 | My personal dotfiles for NixOS, Arch, Windows, and Android. |
-| [InioX/matugen-themes](https://github.com/InioX/matugen-themes) | 547 | 79 | CSS | 2026-11-01 |  |
+| [hyprwm/hyprpicker](https://github.com/hyprwm/hyprpicker) | 1155 | 65 | C++ | 2026-12-16 | A wlroots-compatible Wayland color picker that does not suck. |
+| [imfing/hextra](https://github.com/imfing/hextra) | 2450 | 444 | HTML | 2026-12-19 | 🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites |
+| [InioX/dotfiles](https://github.com/InioX/dotfiles) | 105 | 3 |  | 2026-12-21 | My personal dotfiles for NixOS, Arch, Windows, and Android. |
+| [InioX/matugen-themes](https://github.com/InioX/matugen-themes) | 547 | 80 | CSS | 2026-11-01 |  |
 | [JaKooLit/Hyprland-v4](https://github.com/JaKooLit/Hyprland-v4) 🗄️ | 108 | 14 | CSS | 2024-06-02 | A re-structured Script and some features - This is a multiple waybar layout with Dark Light function based from my Hyprland-v3 |
-| [jankeesvw/omarchy-meeting-recorder](https://github.com/jankeesvw/omarchy-meeting-recorder) | 497 | 65 | Rust | 2026-12-03 | Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. |
+| [jankeesvw/omarchy-meeting-recorder](https://github.com/jankeesvw/omarchy-meeting-recorder) | 498 | 65 | Rust | 2026-12-03 | Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. |
 | [jasonlong/cayman-theme](https://github.com/jasonlong/cayman-theme) | 1535 | 307 | CSS | 2023-10-04 | A responsive theme for GitHub Pages |
-| [jeffshee/hidamari](https://github.com/jeffshee/hidamari) | 2171 | 87 | Python | 2026-07-09 | Video wallpaper for Linux. Written in Python. 🐍 |
+| [jeffshee/hidamari](https://github.com/jeffshee/hidamari) | 2174 | 87 | Python | 2026-07-09 | Video wallpaper for Linux. Written in Python. 🐍 |
 | [jimaldon/openwebui-omnibox](https://github.com/jimaldon/openwebui-omnibox) | 1 | 0 | TypeScript | 2026-12-20 | Firefox and Chrome addon to use the address bar to launch chats & searches on a locally hosted OpenWebUI |
 | [joseluis9595/lovelace-navbar-card](https://github.com/joseluis9595/lovelace-navbar-card) | 900 | 29 | TypeScript | 2026-10-27 | Custom lovelace card that displays a bottom nav in mobile devices, and a side nav in desktop devices for easy navigation. |
-| [JRufer/VoxCtrl](https://github.com/JRufer/VoxCtrl) | 31 | 6 | Rust | 2026-12-20 | Use key or voice commands to direct your voice to any app or service you require, local or remote. |
-| [kayozxo/GNOME-macOS-Tahoe](https://github.com/kayozxo/GNOME-macOS-Tahoe) | 1138 | 47 | CSS | 2026-08-22 | MacOS Tahoe inspired theme for GNOME |
+| [JRufer/VoxCtrl](https://github.com/JRufer/VoxCtrl) | 32 | 6 | Rust | 2026-12-21 | Use key or voice commands to direct your voice to any app or service you require, local or remote. |
+| [kayozxo/GNOME-macOS-Tahoe](https://github.com/kayozxo/GNOME-macOS-Tahoe) | 1139 | 47 | CSS | 2026-08-22 | MacOS Tahoe inspired theme for GNOME |
 | [khanhas/Polybar](https://github.com/khanhas/Polybar) | 522 | 27 | C++ | 2023-01-03 | A bar |
-| [KZDKM/Hyprspace](https://github.com/KZDKM/Hyprspace) | 1332 | 94 | C++ | 2026-10-30 | Workspace overview plugin for Hyprland |
-| [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15489 | 389 | Rust | 2026-12-20 | A tiling window manager for Windows 🍉 |
+| [KZDKM/Hyprspace](https://github.com/KZDKM/Hyprspace) | 1333 | 94 | C++ | 2026-10-30 | Workspace overview plugin for Hyprland |
+| [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15497 | 389 | Rust | 2026-12-20 | A tiling window manager for Windows 🍉 |
 | [linkfrg/dotfiles](https://github.com/linkfrg/dotfiles) | 1009 | 39 | CSS | 2026-08-18 | My Hyprland dotfiles |
 | [logicalman3812/hyprdots](https://github.com/logicalman3812/hyprdots) | 35 | 0 | Lua | 2024-10-08 | my personal dotfiles for hyprland |
 | [lukeorth/poison](https://github.com/lukeorth/poison) | 322 | 140 | JavaScript | 2024-09-05 | Professional Hugo theme for dev bloggers.  Based on Mdo's classic Hyde theme. |
-| [Mahmud0808/Iconify](https://github.com/Mahmud0808/Iconify) | 3330 | 161 | Kotlin | 2026-12-20 | Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification panel for a personalized look that suits your style. |
+| [Mahmud0808/Iconify](https://github.com/Mahmud0808/Iconify) | 3332 | 161 | Kotlin | 2026-12-21 | Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification panel for a personalized look that suits your style. |
 | [marhkb/pods](https://github.com/marhkb/pods) | 1124 | 42 | Rust | 2026-12-19 | Manage your containers |
 | [martin-braun/CocChad](https://github.com/martin-braun/CocChad) 🗄️ | 18 | 6 | Lua | 2024-07-16 | My NvChad customs for coc.nvim, nvim-dap, VSCode, FireNvim etc. |
 | [Matt-FTW/dotfiles](https://github.com/Matt-FTW/dotfiles) | 787 | 45 | CSS | 2026-10-17 | 💄 Yet another Aesthetic Hyprland Config |
-| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | 24221 | 3414 | SCSS | 2026-12-04 | Bootstrap 5 & Material Design UI KIT |
-| [MicaForEveryone/MicaForEveryone](https://github.com/MicaForEveryone/MicaForEveryone) | 5305 | 162 | C# | 2026-12-17 | Mica For Everyone is a tool to enable backdrop effects on the title bars of Win32 apps on Windows 11. |
-| [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1358 | 57 | Nix | 2026-12-20 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
-| [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | 13621 | 26981 | HTML | 2026-12-15 | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. |
+| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | 24220 | 3413 | SCSS | 2026-12-04 | Bootstrap 5 & Material Design UI KIT |
+| [MicaForEveryone/MicaForEveryone](https://github.com/MicaForEveryone/MicaForEveryone) | 5307 | 162 | C# | 2026-12-17 | Mica For Everyone is a tool to enable backdrop effects on the title bars of Win32 apps on Windows 11. |
+| [Misterio77/Foundry](https://github.com/Misterio77/Foundry) | 1358 | 57 | Nix | 2026-12-21 | Personal monorepo. NixOS+home-manager configs, website, and other projects. |
+| [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | 13621 | 26974 | HTML | 2026-12-15 | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. |
 | [mui-toolkit/mui-toolkit](https://github.com/mui-toolkit/mui-toolkit) | 18 | 0 | JavaScript | 2023-01-09 | A custom theme editor for Material UI |
 | [NakedTrashPanda/OneCommander-Catppuccin-Theme](https://github.com/NakedTrashPanda/OneCommander-Catppuccin-Theme) | 23 | 0 |  | 2026-10-27 | Catppuccin theme for the file manager "OneCommander" |
 | [namazso/SecureUxTheme](https://github.com/namazso/SecureUxTheme) | 3167 | 215 | C++ | 2025-06-30 | 🎨 A secure boot compatible in-memory UxTheme patcher |
-| [NarYuki/Dextop](https://github.com/NarYuki/Dextop) | 1378 | 89 | Kotlin | 2026-12-14 | Unlock the hidden Samsung DeX and desktop capabilities of Android, and run a desktop environment directly on your device. |
+| [NarYuki/Dextop](https://github.com/NarYuki/Dextop) | 1380 | 88 | Kotlin | 2026-12-21 | Unlock the hidden Samsung DeX and desktop capabilities of Android, and run a desktop environment directly on your device. |
 | [nathanhoulamy/wallrice](https://github.com/nathanhoulamy/wallrice) | 195 | 7 | TypeScript | 2026-12-02 | WallRice is a modern web app to transform your images with beautiful color palettes. Upload, select colors, and create stunning colorized wallpapers in seconds. |
 | [Neurarian/matshell](https://github.com/Neurarian/matshell) | 85 | 5 | TypeScript | 2026-12-11 | Material Design themed GTK4 desktop & laptop shell / bar for Hyprland and River. Built with Astal / AGS. |
-| [neuromorph/openbar](https://github.com/neuromorph/openbar) | 631 | 37 | JavaScript | 2025-10-05 | A GNOME Shell extension for theming Gnome Top Bar / Top Panel, Menus, Dash/Dock, Gnome Shell and Gtk/Flatpak Apps. |
+| [neuromorph/openbar](https://github.com/neuromorph/openbar) | 632 | 38 | JavaScript | 2025-10-05 | A GNOME Shell extension for theming Gnome Top Bar / Top Panel, Menus, Dash/Dock, Gnome Shell and Gtk/Flatpak Apps. |
 | [nwg-piotr/nwg-shell](https://github.com/nwg-piotr/nwg-shell) | 1091 | 18 | CSS | 2026-09-29 | Installer & meta-package for the nwg-shell project: a GTK3-based shell for sway and Hyprland Wayland compositors |
 | [one-aalam/astro-ink](https://github.com/one-aalam/astro-ink) | 595 | 87 | Astro | 2025-11-03 | Crisp, minimal, personal blog theme for Astro |
-| [orderedlist/minimal](https://github.com/orderedlist/minimal) | 2477 | 867 | CSS | 2023-10-10 | A Theme for GitHub Pages |
+| [orderedlist/minimal](https://github.com/orderedlist/minimal) | 2478 | 867 | CSS | 2023-10-10 | A Theme for GitHub Pages |
 | [Owloops/lnko](https://github.com/Owloops/lnko) | 79 | 0 | Lua | 2026-11-13 | Simple stow-like dotfile linker |
-| [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8284 | 515 | Shell | 2026-12-13 | Pixel perfect icon theme for Linux |
+| [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8286 | 514 | Shell | 2026-12-13 | Pixel perfect icon theme for Linux |
 | [prasanthrangan/hyprdots](https://github.com/prasanthrangan/hyprdots) | 8455 | 841 | Shell | 2025-03-23 | // Aesthetic, dynamic and minimal dots for Arch hyprland |
 | [rose-pine/windows-terminal](https://github.com/rose-pine/windows-terminal) | 121 | 9 |  | 2026-06-22 | Soho vibes for Windows Terminal |
 | [Ruixi-rebirth/melted-flakes](https://github.com/Ruixi-rebirth/melted-flakes) 🗄️ | 466 | 34 | Nix | 2024-01-15 | My presonal NixOS config.New config can get in https://github.com/Ruixi-rebirth/flakes |
 | [sdias/win-10-virtual-desktop-enhancer](https://github.com/sdias/win-10-virtual-desktop-enhancer) 🗄️ | 1792 | 260 | AutoHotkey | 2023-10-19 | An application that enhances the Windows 10 multiple desktops feature by adding additional keyboard shortcuts and support for multiple wallpapers. |
 | [sejjy/mechabar](https://github.com/sejjy/mechabar) | 891 | 77 | CSS | 2026-11-29 | A mecha-themed Waybar configuration |
-| [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) | 3180 | 85 | C# | 2026-11-20 | Phone Link / KDE Connect alternative |
-| [sorin-ionescu/prezto](https://github.com/sorin-ionescu/prezto) | 14592 | 4400 | Shell | 2026-11-19 | The configuration framework for Zsh |
+| [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) | 3181 | 86 | C# | 2026-11-20 | Phone Link / KDE Connect alternative |
+| [sorin-ionescu/prezto](https://github.com/sorin-ionescu/prezto) | 14592 | 4395 | Shell | 2026-11-19 | The configuration framework for Zsh |
 | [Ssoupp/Gnome-Topbar-Rose-Pine-dots](https://github.com/Ssoupp/Gnome-Topbar-Rose-Pine-dots) | 24 | 2 | CSS | 2025-09-22 |  |
-| [stepanzubkov/where-is-my-sddm-theme](https://github.com/stepanzubkov/where-is-my-sddm-theme) | 466 | 33 | QML | 2025-07-01 | :eyes: The most minimalistic and highly customizable SDDM theme. |
-| [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | 6188 | 1671 | Rust | 2026-12-19 | The Craft App Launcher |
+| [stepanzubkov/where-is-my-sddm-theme](https://github.com/stepanzubkov/where-is-my-sddm-theme) | 467 | 33 | QML | 2025-07-01 | :eyes: The most minimalistic and highly customizable SDDM theme. |
+| [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | 6209 | 1674 | Rust | 2026-12-21 | The Craft App Launcher |
 | [Theblackcat98/termux-ui](https://github.com/Theblackcat98/termux-ui) | 2 | 0 | Go | 2026-11-19 | Single-binary TUI for Termux: settings, extra keys, themes, fonts, shell setup, and a front-end to core-termux |
 | [themepark-dev/theme.park](https://github.com/themepark-dev/theme.park) | 3120 | 822 | CSS | 2026-11-17 | A collection of themes/skins for 50 selfhosted apps! |
 | [theowenyoung/gatsby-theme-primer-wiki](https://github.com/theowenyoung/gatsby-theme-primer-wiki) | 120 | 22 | JavaScript | 2022-04-21 | A Gatsby Theme for Wiki/Docs/Knowledge Base, which using Primer style as the UI theme, can work well with Foam or Obsibian or just markdown files. |
-| [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) | 8175 | 1738 | Shell | 2026-09-03 | A set of vim, zsh, git, and tmux configuration files. |
+| [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) | 8175 | 1737 | Shell | 2026-09-03 | A set of vim, zsh, git, and tmux configuration files. |
 | [tjackenpacken/taskbar-groups](https://github.com/tjackenpacken/taskbar-groups) | 2799 | 247 | C# | 2024-07-04 | Lightweight utility for organizing the taskbar through groups |
-| [tobi/disktree](https://github.com/tobi/disktree) | 4577 | 305 | Rust | 2026-12-12 | A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI. |
-| [Vendicated/Vencord](https://github.com/Vendicated/Vencord) | 14856 | 2874 | TypeScript | 2026-12-19 | The cutest Discord modification |
-| [vicinaehq/extensions](https://github.com/vicinaehq/extensions) | 165 | 214 | TypeScript | 2026-12-09 | Vicinae extensions published to the vicinae store |
+| [tobi/disktree](https://github.com/tobi/disktree) | 4587 | 306 | Rust | 2026-12-12 | A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI. |
+| [Vendicated/Vencord](https://github.com/Vendicated/Vencord) | 14864 | 2874 | TypeScript | 2026-12-21 | The cutest Discord modification |
+| [vicinaehq/extensions](https://github.com/vicinaehq/extensions) | 165 | 215 | TypeScript | 2026-12-09 | Vicinae extensions published to the vicinae store |
 | [vinceliuice/MacTahoe-gtk-theme](https://github.com/vinceliuice/MacTahoe-gtk-theme) | 1823 | 122 | SCSS | 2026-09-28 | MacOS Tahoe theme for gtk desktops |
-| [vira-soft/vira-assets](https://github.com/vira-soft/vira-assets) | 11302 | 919 |  | 2026-09-25 | Vira Theme is the official successor of the popular Material Theme. This premium version is actively maintained, includes hand-curated icons and more features |
+| [vira-soft/vira-assets](https://github.com/vira-soft/vira-assets) | 11302 | 918 |  | 2026-09-25 | Vira Theme is the official successor of the popular Material Theme. This premium version is actively maintained, includes hand-curated icons and more features |
 | [vizenc/material-darker-jdownloader](https://github.com/vizenc/material-darker-jdownloader) | 347 | 9 |  | 2026-02-06 | JDownloader dark theme inspired by Material Theme Darker. This theme uses 250+ new icons and has a neutral dark appearance. |
 | [vv9k/vim-github-dark](https://github.com/vv9k/vim-github-dark) | 188 | 18 | Vim Script | 2023-06-12 | A dark GitHub theme for Vim and NeoVim |
-| [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) | 10986 | 381 |  | 2026-10-11 | A curated list of dotfiles resources. |
+| [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) | 10985 | 379 |  | 2026-10-11 | A curated list of dotfiles resources. |
 | [winthemers/wiki](https://github.com/winthemers/wiki) | 203 | 2 | HTML | 2022-08-22 | 📚 Guides you need to start your windows ricing journey. |
 | [witalihirsch/qBitTorrent-fluent-theme](https://github.com/witalihirsch/qBitTorrent-fluent-theme) | 1269 | 26 | Python | 2024-11-05 | Fluent theme for qBitTorrent |
 | [xou816/spot](https://github.com/xou816/spot) | 2361 | 131 | Rust | 2025-10-13 | UNMAINTAINED! Please check out active forks |
@@ -1440,33 +1439,33 @@ Click a category to jump to it, then expand its section to see the repos.
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [alexwohlbruck/cat-facts](https://github.com/alexwohlbruck/cat-facts) | 569 | 101 | JavaScript | 2026-02-01 | Daily cat facts! 🐱 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74950 | 12218 | Python | 2026-12-20 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74995 | 12213 | Python | 2026-12-20 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. |
 | [Astropilot/ValheimTooler](https://github.com/Astropilot/ValheimTooler) 🗄️ | 83 | 21 | C# | 2026-11-03 | A fancy cheats tool for the Valheim game |
-| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22696 | 807 | PowerShell | 2026-12-19 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
+| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22726 | 811 | PowerShell | 2026-12-19 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
 | [chatbotde/buddydesktop](https://github.com/chatbotde/buddydesktop) | 1 | 0 | JavaScript | 2025-11-01 |  |
-| [cpcloud/minesweep-rs](https://github.com/cpcloud/minesweep-rs) 🗄️ | 234 | 11 | Rust | 2025-06-08 | Sweep some mines for fun, and probably not for profit. |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 20000 | 5921 | TypeScript | 2026-12-19 | Open source agentic operating system |
-| [f1xpl/openauto](https://github.com/f1xpl/openauto) | 2956 | 547 | C++ | 2024-12-12 | AndroidAuto headunit emulator |
-| [hackerkid/bots](https://github.com/hackerkid/bots) | 1594 | 186 |  | 2024-02-23 | :zap: Tools for building bots |
-| [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27663 | 4312 | Java | 2026-12-14 | A tool for reverse engineering Android apk files |
-| [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) | 9711 | 378 | Visual Basic .NET | 2026-10-24 | Reduce the space taken up by games and programs on disk by using native Windows APIs |
+| [cpcloud/minesweep-rs](https://github.com/cpcloud/minesweep-rs) 🗄️ | 233 | 11 | Rust | 2025-06-08 | Sweep some mines for fun, and probably not for profit. |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 20003 | 5920 | TypeScript | 2026-12-19 | Open source agentic operating system |
+| [f1xpl/openauto](https://github.com/f1xpl/openauto) | 2955 | 547 | C++ | 2024-12-12 | AndroidAuto headunit emulator |
+| [hackerkid/bots](https://github.com/hackerkid/bots) | 1593 | 185 |  | 2024-02-23 | :zap: Tools for building bots |
+| [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) | 27678 | 4316 | Java | 2026-12-21 | A tool for reverse engineering Android apk files |
+| [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) | 9723 | 378 | Visual Basic .NET | 2026-10-24 | Reduce the space taken up by games and programs on disk by using native Windows APIs |
 | [jon4hz/d4eventbot](https://github.com/jon4hz/d4eventbot) | 2 | 1 | Go | 2025-12-08 | Diablo 4 event bot |
 | [joseluis9595/lovelace-navbar-card](https://github.com/joseluis9595/lovelace-navbar-card) | 900 | 29 | TypeScript | 2026-10-27 | Custom lovelace card that displays a bottom nav in mobile devices, and a side nav in desktop devices for easy navigation. |
 | [kzrtn/unnamed-3k-v2](https://github.com/kzrtn/unnamed-3k-v2) | 73 | 6 | Python | 2022-11-05 | A simple 3 key QMK hotswap keypad for osu! |
-| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | 39550 | 4761 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. |
+| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | 39547 | 4761 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. |
 | [lukegarbutt/RunescapeBots](https://github.com/lukegarbutt/RunescapeBots) | 91 | 23 | Python | 2021-03-14 | A collection of Runescape bots with the goal of botting to max |
 | [mrdjohnson/llm-x](https://github.com/mrdjohnson/llm-x) | 300 | 38 | TypeScript | 2026-09-29 | LLMX; Easiest 3rd party Local LLM UI for the web! |
 | [MrMarble/drg-editor](https://github.com/MrMarble/drg-editor) | 44 | 38 | TypeScript | 2023-07-19 | Deep Rock galactic save editor |
 | [nezvers/Godot-GameTemplate](https://github.com/nezvers/Godot-GameTemplate) | 1678 | 106 | GDScript | 2026-11-01 | Template for top-down shooter, with solutions for tough problems. |
 | [niyumard/Doom-Emacs-Cheat-Sheet](https://github.com/niyumard/Doom-Emacs-Cheat-Sheet) | 752 | 71 |  | 2026-11-17 | This is a cheat sheet for doom emacs, mostly from the guides I see online. |
-| [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 16982 | 3731 | C++ | 2026-12-20 | G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) |
+| [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 16994 | 3739 | C++ | 2026-12-21 | G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) |
 | [react-dnd/react-dnd](https://github.com/react-dnd/react-dnd) | 21621 | 1987 | TypeScript | 2025-07-06 | Drag and Drop for React |
 | [RobThePCGuy/Root-Bluestacks-with-Kitsune-Mask](https://github.com/RobThePCGuy/Root-Bluestacks-with-Kitsune-Mask) | 289 | 16 |  | 2026-07-24 | Steps to root Bluestacks 5 with Kitsune Mask without any external tools. |
-| [Saramagrean/CWCheat-Database-Plus-](https://github.com/Saramagrean/CWCheat-Database-Plus-) | 872 | 111 |  | 2026-12-16 | Cheat Database for PPSSPP/PSP |
+| [Saramagrean/CWCheat-Database-Plus-](https://github.com/Saramagrean/CWCheat-Database-Plus-) | 875 | 111 |  | 2026-12-16 | Cheat Database for PPSSPP/PSP |
 | [smallcatlabs/acquisition-qt](https://github.com/smallcatlabs/acquisition-qt) (fork) | 50 | 7 | C++ | 2026-12-14 | Offline item searches and forum shop management for Path of Exile since 2014 |
 | [TehCheat/PoEHelper](https://github.com/TehCheat/PoEHelper) | 157 | 85 | PowerShell | 2024-03-15 | Compiled version of Qvin0000's ExileAPI to make things easy |
-| [The-Grand-Archives/Dark-Souls-III-CT-TGA](https://github.com/The-Grand-Archives/Dark-Souls-III-CT-TGA) | 177 | 20 | C | 2025-05-19 | Dark Souls III Cheat Engine table maintained by The Grand Archives. |
-| [vsmode/pixel8](https://github.com/vsmode/pixel8) | 2132 | 64 | JavaScript | 2024-06-06 | A collection of low-res primitives for creating art and games in React |
+| [The-Grand-Archives/Dark-Souls-III-CT-TGA](https://github.com/The-Grand-Archives/Dark-Souls-III-CT-TGA) | 178 | 20 | C | 2025-05-19 | Dark Souls III Cheat Engine table maintained by The Grand Archives. |
+| [vsmode/pixel8](https://github.com/vsmode/pixel8) | 2134 | 64 | JavaScript | 2024-06-06 | A collection of low-res primitives for creating art and games in React |
 | [yumedev40/Yume-Visual-Novel-Editor](https://github.com/yumedev40/Yume-Visual-Novel-Editor) | 96 | 4 | GDScript | 2020-02-13 | Yume is an addon for the Godot game engine that provides an integrated editor for creating visual novel games. |
 
 </details>
@@ -1479,19 +1478,19 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22696 | 807 | PowerShell | 2026-12-19 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 348087 | 16226 |  | 2026-12-20 | A list of Free Software network services and web applications which can be hosted on your own servers |
-| [dwisiswant0/apkleaks](https://github.com/dwisiswant0/apkleaks) | 6426 | 608 | Python | 2025-08-20 | Scanning APK file for URIs, endpoints & secrets. |
-| [jankeesvw/omarchy-meeting-recorder](https://github.com/jankeesvw/omarchy-meeting-recorder) | 497 | 65 | Rust | 2026-12-03 | Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. |
+| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22726 | 811 | PowerShell | 2026-12-19 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 348512 | 16237 |  | 2026-12-20 | A list of Free Software network services and web applications which can be hosted on your own servers |
+| [dwisiswant0/apkleaks](https://github.com/dwisiswant0/apkleaks) | 6430 | 608 | Python | 2025-08-20 | Scanning APK file for URIs, endpoints & secrets. |
+| [jankeesvw/omarchy-meeting-recorder](https://github.com/jankeesvw/omarchy-meeting-recorder) | 498 | 65 | Rust | 2026-12-03 | Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. |
 | [josippapez/webos_lockout](https://github.com/josippapez/webos_lockout) | 5 | 0 | Shell | 2026-10-27 | Blocks LG webOS TV telemetry egress at boot on a rooted TV, via the Homebrew Channel init.d hook |
-| [morluto/rea](https://github.com/morluto/rea) | 505466 | 120759 | TypeScript | 2026-12-20 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
-| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13818 | 1836 | JavaScript | 2026-12-20 | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. |
-| [Psyhackological/AAA](https://github.com/Psyhackological/AAA) | 3223 | 97 |  | 2026-11-04 | :iphone: Curated list of THE BEST FOSS Android apps to maximize your freedom & privacy! |
-| [sybil-solutions/ai-data-extraction](https://github.com/sybil-solutions/ai-data-extraction) | 1453 | 126 | Python | 2026-10-07 | extract all your personal data history from cursor, codex, claude-code, windsurf, and trae |
-| [throwaway96/slopbro](https://github.com/throwaway96/slopbro) | 965 | 59 | Python | 2026-11-09 | PoC for jsserver vulnerability in webOS 3.5+(?) |
+| [morluto/rea](https://github.com/morluto/rea) | 506698 | 120902 | TypeScript | 2026-12-21 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
+| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13892 | 1847 | JavaScript | 2026-12-21 | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. |
+| [Psyhackological/AAA](https://github.com/Psyhackological/AAA) | 3227 | 99 |  | 2026-11-04 | :iphone: Curated list of THE BEST FOSS Android apps to maximize your freedom & privacy! |
+| [sybil-solutions/ai-data-extraction](https://github.com/sybil-solutions/ai-data-extraction) | 1455 | 126 | Python | 2026-10-07 | extract all your personal data history from cursor, codex, claude-code, windsurf, and trae |
+| [throwaway96/slopbro](https://github.com/throwaway96/slopbro) | 967 | 59 | Python | 2026-11-09 | PoC for jsserver vulnerability in webOS 3.5+(?) |
 | [wrefgtzweve/combo-gen](https://github.com/wrefgtzweve/combo-gen) | 4 | 1 | Go | 2024-02-16 | A tool to generate realistic looking email:pass combinations |
-| [you-apps/ClockYou](https://github.com/you-apps/ClockYou) | 721 | 46 | Kotlin | 2026-12-18 | Privacy focused clock app built with MD3 |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46617 | 7042 | PowerShell | 2026-12-20 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
+| [you-apps/ClockYou](https://github.com/you-apps/ClockYou) | 722 | 46 | Kotlin | 2026-12-18 | Privacy focused clock app built with MD3 |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46676 | 7041 | PowerShell | 2026-12-20 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
 
 </details>
 
@@ -1504,46 +1503,46 @@ Click a category to jump to it, then expand its section to see the repos.
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [actuallyakshat/epoch](https://github.com/actuallyakshat/epoch) | 38 | 0 | TypeScript | 2026-01-04 | a modern tui application that helps you stay on top of your tasks without ever leaving your terminal |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 67218 | 3974 | Python | 2026-12-10 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
-| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 29061 | 3101 | Rust | 2026-12-05 | Get 10X more out of Claude Code, Codex or any coding agent |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 67344 | 3977 | Python | 2026-12-10 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
+| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 29068 | 3100 | Rust | 2026-12-05 | Get 10X more out of Claude Code, Codex or any coding agent |
 | [bluzi/awesome-google-tasks](https://github.com/bluzi/awesome-google-tasks) | 114 | 22 | JavaScript | 2023-03-04 | :rocket: Google Tasks for humans: Alternative Web UI for Google Tasks made with React |
 | [btw-so/btw](https://github.com/btw-so/btw) | 1260 | 101 | JavaScript | 2026-08-15 | Open source Medium alternative- set up your personal blog in minutes. |
-| [CCExtractor/taskwarrior-flutter](https://github.com/CCExtractor/taskwarrior-flutter) | 246 | 186 | Dart | 2026-10-09 | This is the repo of mobile app of taskwarrior |
-| [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | 6251 | 390 | Python | 2026-11-13 | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. |
+| [CCExtractor/taskwarrior-flutter](https://github.com/CCExtractor/taskwarrior-flutter) | 246 | 187 | Dart | 2026-10-09 | This is the repo of mobile app of taskwarrior |
+| [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | 6254 | 390 | Python | 2026-11-13 | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. |
 | [chindaronit/Flux](https://github.com/chindaronit/Flux) | 364 | 21 | Kotlin | 2026-10-25 | Flux is an open-source Android app built around flexible workspaces and customizable spaces—enabling you to organize notes, journals, tasks, events, and more, while adapting to your own systems as it evolves. |
 | [darrikonn/td-cli](https://github.com/darrikonn/td-cli) | 216 | 10 | Python | 2026-04-14 | A todo command line todo manager ✔️ |
 | [Enveloppe/obsidian-enveloppe](https://github.com/Enveloppe/obsidian-enveloppe) | 914 | 44 | TypeScript | 2026-11-25 | Enveloppe helps you to publish your notes on a GitHub repository from your Obsidian Vault, for free! |
-| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28640 | 2646 | JavaScript | 2026-12-15 | An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. |
-| [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | 19064 | 721 | Rust | 2026-12-17 | The Fully Customizable Desktop Environment for Windows 10/11. |
-| [FancyWM/fancywm](https://github.com/FancyWM/fancywm) | 1268 | 54 | C# | 2026-09-21 | FancyWM - Dynamic Tiling Window Manager for Windows |
+| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28642 | 2645 | JavaScript | 2026-12-15 | An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. |
+| [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | 19084 | 721 | Rust | 2026-12-17 | The Fully Customizable Desktop Environment for Windows 10/11. |
+| [FancyWM/fancywm](https://github.com/FancyWM/fancywm) | 1269 | 54 | C# | 2026-09-21 | FancyWM - Dynamic Tiling Window Manager for Windows |
 | [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community) | 1862 | 183 | TypeScript | 2026-12-15 | TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control. TaskView is built for teams that want a transparent, self-hosted alternative to SaaS task managers. |
-| [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio) | 2357 | 444 | JavaScript | 2026-12-14 | Gr8r Studio: a calm, structured project management workspace. Vite + plain ES modules. |
+| [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio) | 2413 | 449 | JavaScript | 2026-12-14 | Gr8r Studio: a calm, structured project management workspace. Vite + plain ES modules. |
 | [hans/obsidian-citation-plugin](https://github.com/hans/obsidian-citation-plugin) | 1353 | 131 | TypeScript | 2024-06-13 | Obsidian plugin which integrates your academic reference manager with the Obsidian editor. Search your references from within Obsidian and automatically create and reference literature notes for papers and books. |
-| [jackyzha0/hugo-obsidian](https://github.com/jackyzha0/hugo-obsidian) 🗄️ | 156 | 64 | Go | 2023-07-12 | simple GitHub action to parse Markdown Links into a .json file for Hugo |
-| [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51842 | 10311 | Ruby | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
-| [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) | 5884 | 512 | JavaScript | 2026-12-03 | A simple, distributed task scheduler and runner with a web based UI. |
+| [jackyzha0/hugo-obsidian](https://github.com/jackyzha0/hugo-obsidian) 🗄️ | 156 | 62 | Go | 2023-07-12 | simple GitHub action to parse Markdown Links into a .json file for Hugo |
+| [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51846 | 10315 | Ruby | 2026-10-13 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby |
+| [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) | 5885 | 512 | JavaScript | 2026-12-03 | A simple, distributed task scheduler and runner with a web based UI. |
 | [JordanKnott/taskcafe](https://github.com/JordanKnott/taskcafe) | 5217 | 474 | TypeScript | 2023-07-23 | An open source project management tool with Kanban boards |
 | [kiblee/tod0](https://github.com/kiblee/tod0) | 142 | 24 | Python | 2026-07-10 | A Terminal Client for Microsoft To-Do |
 | [knennigtri/merge-markdown](https://github.com/knennigtri/merge-markdown) | 101 | 12 | JavaScript | 2026-01-26 | A tool to take in a list of markdown files and merge them with optional HTML/PDF output |
-| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | 43036 | 4963 | TypeScript | 2026-12-18 | An Open Source implementation of Notebook LM with more flexibility and features |
-| [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 29982 | 5670 |  | 2026-08-12 | Notes of the book System Desgin Interview - An Insider's Guide |
-| [Make-md/makemd](https://github.com/Make-md/makemd) | 2061 | 96 | TypeScript | 2026-07-09 |  |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 203098 | 15600 | Python | 2026-12-14 | Python tool for converting files and office documents to Markdown. |
-| [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) | 16462 | 1261 | TypeScript | 2026-12-19 | Omnivore is a complete, open source read-it-later solution for people who like reading. |
+| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | 43059 | 4964 | TypeScript | 2026-12-20 | An Open Source implementation of Notebook LM with more flexibility and features |
+| [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 30000 | 5671 |  | 2026-08-12 | Notes of the book System Desgin Interview - An Insider's Guide |
+| [Make-md/makemd](https://github.com/Make-md/makemd) | 2060 | 96 | TypeScript | 2026-07-09 |  |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 203347 | 15631 | Python | 2026-12-14 | Python tool for converting files and office documents to Markdown. |
+| [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) | 16461 | 1262 | TypeScript | 2026-12-19 | Omnivore is a complete, open source read-it-later solution for people who like reading. |
 | [one-aalam/astro-ink](https://github.com/one-aalam/astro-ink) | 595 | 87 | Astro | 2025-11-03 | Crisp, minimal, personal blog theme for Astro |
 | [ribelo/taskwarrior.nvim](https://github.com/ribelo/taskwarrior.nvim) | 129 | 16 | Lua | 2024-08-04 |  |
-| [saber-notes/saber](https://github.com/saber-notes/saber) | 5194 | 467 | Dart | 2026-12-20 | The cross-platform open-source app built for handwriting |
-| [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) | 7795 | 1689 |  | 2025-11-05 | A simple task management system for managing AI dev agents |
-| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19532 | 5404 | Rust | 2026-12-20 | WordCraft: an open-source, clean-room word processor in pure Rust |
+| [saber-notes/saber](https://github.com/saber-notes/saber) | 5199 | 466 | Dart | 2026-12-21 | The cross-platform open-source app built for handwriting |
+| [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) | 7796 | 1688 |  | 2025-11-05 | A simple task management system for managing AI dev agents |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19564 | 5413 | Rust | 2026-12-21 | WordCraft: an open-source, clean-room word processor in pure Rust |
 | [tanepiper/obsidian-garden](https://github.com/tanepiper/obsidian-garden) | 259 | 35 | JavaScript | 2022-11-15 | A knowledge management garden for https://obsidian.md, in which to grow your ideas |
 | [tbabej/taskwiki](https://github.com/tbabej/taskwiki) | 917 | 103 | Python | 2025-06-14 | Proper project management with Taskwarrior in vim. |
-| [Textualize/frogmouth](https://github.com/Textualize/frogmouth) | 3331 | 85 | Python | 2024-08-01 | A Markdown browser for your terminal |
+| [Textualize/frogmouth](https://github.com/Textualize/frogmouth) | 3332 | 85 | Python | 2024-08-01 | A Markdown browser for your terminal |
 | [Theblackcat98/tui-kanban](https://github.com/Theblackcat98/tui-kanban) | 1 | 0 | Rust | 2026-10-30 | A beautiful terminal Kanban board built with Rust and Ratatui |
 | [theowenyoung/gatsby-theme-primer-wiki](https://github.com/theowenyoung/gatsby-theme-primer-wiki) | 120 | 22 | JavaScript | 2022-04-21 | A Gatsby Theme for Wiki/Docs/Knowledge Base, which using Primer style as the UI theme, can work well with Foam or Obsibian or just markdown files. |
 | [tjackenpacken/taskbar-groups](https://github.com/tjackenpacken/taskbar-groups) | 2799 | 247 | C# | 2024-07-04 | Lightweight utility for organizing the taskbar through groups |
-| [usamaiqb/mark-reader](https://github.com/usamaiqb/mark-reader) | 80 | 7 | Kotlin | 2026-12-16 | Offline markdown and code reader with syntax highlighting |
-| [usememos/memos](https://github.com/usememos/memos) | 65217 | 5087 | Go | 2026-12-19 | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. |
-| [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) | 10959 | 389 | C++ | 2026-12-16 | A focused launcher for your desktop - native, fast, extensible |
+| [usamaiqb/mark-reader](https://github.com/usamaiqb/mark-reader) | 80 | 7 | Kotlin | 2026-12-21 | Offline markdown and code reader with syntax highlighting |
+| [usememos/memos](https://github.com/usememos/memos) | 65233 | 5093 | Go | 2026-12-21 | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. |
+| [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) | 10976 | 393 | C++ | 2026-12-16 | A focused launcher for your desktop - native, fast, extensible |
 
 </details>
 
@@ -1557,50 +1556,50 @@ Click a category to jump to it, then expand its section to see the repos.
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) | 554 | 66 | TypeScript | 2026-08-16 | A Model-Context Protocol Server for YouTube |
 | [arch-fan/neovim-raspberry](https://github.com/arch-fan/neovim-raspberry) | 14 | 5 | Shell | 2024-08-01 | Steps for building/installing neovim newer versions on Raspberry Pi (64-bit). Can also be used on any ARM device which accepts DEB. |
-| [architectds/collabosm](https://github.com/architectds/collabosm) | 107 | 7 | Python | 2026-12-20 | A local app that rents a GPU in your own Colab account and serves Qwen3.8 on it: 27B on an A100-40G, or Flash-Next (125B-A6B MoE) on an A100-80G. The cost is shown before it starts; chat with images; Codex or any OpenAI client uses a fixed local /v1. Auto-stop, CU ledger, live prefill/decode. Windows, macOS, Linux. |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 348087 | 16226 |  | 2026-12-20 | A list of Free Software network services and web applications which can be hosted on your own servers |
-| [azukaar/Cosmos-Server](https://github.com/azukaar/Cosmos-Server) | 6216 | 249 | Go | 2026-12-14 | ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot) |
-| [beclab/Olares](https://github.com/beclab/Olares) | 5431 | 341 | Go | 2026-12-20 | Open-Source Personal Cloud OS for Always-On Agents |
-| [beromir/Servas](https://github.com/beromir/Servas) | 843 | 39 | Svelte | 2026-12-01 | A self-hosted bookmark management tool. |
+| [architectds/collabosm](https://github.com/architectds/collabosm) | 106 | 7 | Python | 2026-12-20 | A local app that rents a GPU in your own Colab account and serves Qwen3.8 on it: 27B on an A100-40G, or Flash-Next (125B-A6B MoE) on an A100-80G. The cost is shown before it starts; chat with images; Codex or any OpenAI client uses a fixed local /v1. Auto-stop, CU ledger, live prefill/decode. Windows, macOS, Linux. |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 348512 | 16237 |  | 2026-12-20 | A list of Free Software network services and web applications which can be hosted on your own servers |
+| [azukaar/Cosmos-Server](https://github.com/azukaar/Cosmos-Server) | 6217 | 249 | Go | 2026-12-14 | ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot) |
+| [beclab/Olares](https://github.com/beclab/Olares) | 5429 | 340 | Go | 2026-12-21 | Open-Source Personal Cloud OS for Always-On Agents |
+| [beromir/Servas](https://github.com/beromir/Servas) | 844 | 39 | Svelte | 2026-12-01 | A self-hosted bookmark management tool. |
 | [BrainDriveAI/BrainDrive-Core](https://github.com/BrainDriveAI/BrainDrive-Core) 🗄️ | 36 | 9 | Python | 2026-03-08 | ⚠️ Archived — BrainDrive is building a new system on personalaiarchitecture.org |
-| [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30383 | 2993 | Shell | 2026-12-20 | Proxmox VE Helper-Scripts (Community Edition) |
-| [docker/compose](https://github.com/docker/compose) | 39388 | 6012 | Go | 2026-12-18 | Define and run multi-container applications with Docker |
+| [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30396 | 3000 | Shell | 2026-12-21 | Proxmox VE Helper-Scripts (Community Edition) |
+| [docker/compose](https://github.com/docker/compose) | 39406 | 5948 | Go | 2026-12-21 | Define and run multi-container applications with Docker |
 | [dondai1234/master-fetch](https://github.com/dondai1234/master-fetch) | 910 | 80 | Python | 2026-07-24 | MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys. |
-| [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou) | 2821 | 149 | Kotlin | 2026-12-20 | A material you designed app for your ADB needs |
-| [dstark5/Openlib](https://github.com/dstark5/Openlib) | 2554 | 138 | Dart | 2026-01-18 | An Open source app to download and read books from shadow library (Anna’s Archive) |
+| [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou) | 2829 | 150 | Kotlin | 2026-12-21 | A material you designed app for your ADB needs |
+| [dstark5/Openlib](https://github.com/dstark5/Openlib) | 2558 | 138 | Dart | 2026-01-18 | An Open source app to download and read books from shadow library (Anna’s Archive) |
 | [eflynch/magnolial](https://github.com/eflynch/magnolial) | 36 | 6 | SCSS | 2023-01-06 | Workflowy Inspired Self-Hosted Nested List Webapp |
-| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5359 | 425 | TypeScript | 2026-12-19 | Exa MCP for web search and web crawling! |
-| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12930 | 1575 | Python | 2026-12-20 | A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) |
+| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5359 | 427 | TypeScript | 2026-12-19 | Exa MCP for web search and web crawling! |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12935 | 1577 | Python | 2026-12-21 | A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) |
 | [flesler/mcp-tasks](https://github.com/flesler/mcp-tasks) | 47 | 8 | TypeScript | 2026-08-06 | A comprehensive and efficient MCP server for task management with multi-format support (Markdown, JSON, YAML) |
-| [gethomepage/homepage](https://github.com/gethomepage/homepage) | 34141 | 2195 | JavaScript | 2026-12-20 | A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. |
+| [gethomepage/homepage](https://github.com/gethomepage/homepage) | 34158 | 2197 | JavaScript | 2026-12-21 | A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. |
 | [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community) | 1862 | 183 | TypeScript | 2026-12-15 | TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control. TaskView is built for teams that want a transparent, self-hosted alternative to SaaS task managers. |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59720 | 7536 | Go | 2026-12-20 | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59741 | 7539 | Go | 2026-12-21 | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD |
 | [GreatScottyMac/context-portal](https://github.com/GreatScottyMac/context-portal) | 766 | 76 | Python | 2026-01-27 | Context Portal (ConPort): A memory bank MCP server building a project-specific knowledge graph to supercharge AI assistants. Enables powerful Retrieval Augmented Generation (RAG) for context-aware development in your IDE. |
-| [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) | 5884 | 512 | JavaScript | 2026-12-03 | A simple, distributed task scheduler and runner with a web based UI. |
-| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | 31333 | 1752 | TypeScript | 2026-12-14 | A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search |
-| [karma9874/AndroRAT](https://github.com/karma9874/AndroRAT) | 5374 | 1709 | Java | 2024-07-17 | A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side |
-| [Kovah/LinkAce](https://github.com/Kovah/LinkAce) | 3358 | 211 | PHP | 2026-12-14 | LinkAce is a self-hosted archive to collect links of your favorite websites. |
-| [marcopiovanello/yt-dlp-web-ui](https://github.com/marcopiovanello/yt-dlp-web-ui) 🗄️ | 2590 | 265 | Go | 2026-08-21 | A terrible web ui and RPC server for yt-dlp. Designed to be self-hosted. |
+| [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) | 5885 | 512 | JavaScript | 2026-12-03 | A simple, distributed task scheduler and runner with a web based UI. |
+| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | 31346 | 1759 | TypeScript | 2026-12-21 | A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search |
+| [karma9874/AndroRAT](https://github.com/karma9874/AndroRAT) | 5379 | 1708 | Java | 2024-07-17 | A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side |
+| [Kovah/LinkAce](https://github.com/Kovah/LinkAce) | 3359 | 211 | PHP | 2026-12-21 | LinkAce is a self-hosted archive to collect links of your favorite websites. |
+| [marcopiovanello/yt-dlp-web-ui](https://github.com/marcopiovanello/yt-dlp-web-ui) 🗄️ | 2589 | 264 | Go | 2026-08-21 | A terrible web ui and RPC server for yt-dlp. Designed to be self-hosted. |
 | [matatonic/openedai-speech](https://github.com/matatonic/openedai-speech) 🗄️ | 858 | 130 | Python | 2025-02-02 | An OpenAI API compatible text to speech server using Coqui AI's xtts_v2 and/or piper tts as the backend. |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93032 | 12089 | TypeScript | 2026-12-20 | Model Context Protocol Reference Servers |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93067 | 12096 | TypeScript | 2026-12-21 | Model Context Protocol Reference Servers |
 | [moodlebox/moodlebox](https://github.com/moodlebox/moodlebox) | 148 | 31 | Jinja | 2026-11-01 | A Moodle server and Wi-Fi router on Raspberry Pi Zero 2w, 3, 4 and 5 |
-| [nasa-gibs/worldview](https://github.com/nasa-gibs/worldview) | 1985 | 362 | JavaScript | 2026-12-18 | Interactive interface for browsing global, full-resolution satellite imagery |
-| [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) | 10967 | 1142 | PHP | 2026-12-20 | 📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance. |
-| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 96494 | 2133 | Python | 2026-12-18 | Self-hosted AI workspace. |
-| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4449 | 518 | Python | 2026-12-18 | A simple, secure MCP-to-OpenAPI proxy server |
+| [nasa-gibs/worldview](https://github.com/nasa-gibs/worldview) | 1985 | 362 | JavaScript | 2026-12-21 | Interactive interface for browsing global, full-resolution satellite imagery |
+| [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) | 10980 | 1146 | PHP | 2026-12-21 | 📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance. |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 96510 | 2138 | Python | 2026-12-21 | Self-hosted AI workspace. |
+| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4448 | 520 | Python | 2026-12-18 | A simple, secure MCP-to-OpenAPI proxy server |
 | [perslev/CanvasSync](https://github.com/perslev/CanvasSync) | 96 | 41 | Python | 2025-05-04 | Synchronise modules, assignments and files located on a Canvas by Instructure web server to your local computer. |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99404 | 23298 |  | 2026-12-16 | A collection of MCP servers. |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99452 | 23426 |  | 2026-12-16 | A collection of MCP servers. |
 | [refreshdotdev/web-eval-agent](https://github.com/refreshdotdev/web-eval-agent) 🗄️ | 1230 | 108 | Python | 2026-02-11 | An MCP server that autonomously evaluates web applications. |
-| [Roy3838/Observer](https://github.com/Roy3838/Observer) | 1830 | 163 | TypeScript | 2026-12-17 | The micro-agent framework that monitors anything for you. Running on local models. Open Source. |
+| [Roy3838/Observer](https://github.com/Roy3838/Observer) | 1829 | 163 | TypeScript | 2026-12-17 | The micro-agent framework that monitors anything for you. Running on local models. Open Source. |
 | [rumaan/astro-vercel-og](https://github.com/rumaan/astro-vercel-og) | 16 | 3 | TypeScript | 2023-03-12 | Demo for generating dynamic OG Image using satori served from Astro Server Endpoint using Vercel Serverless Functions |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47762 | 3174 | TypeScript | 2026-12-20 | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
-| [SWE-agent/SWE-ReX](https://github.com/SWE-agent/SWE-ReX) | 680 | 144 | Python | 2026-12-14 | Sandboxed code execution for AI agents, locally or on the cloud. Massively parallel, easy to extend. Powering SWE-agent and more. |
-| [TechHutTV/homelab](https://github.com/TechHutTV/homelab) | 3281 | 293 |  | 2026-11-17 | Homelab stacks, templates, and more fun resources! |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47775 | 3178 | TypeScript | 2026-12-21 | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
+| [SWE-agent/SWE-ReX](https://github.com/SWE-agent/SWE-ReX) | 683 | 143 | Python | 2026-12-14 | Sandboxed code execution for AI agents, locally or on the cloud. Massively parallel, easy to extend. Powering SWE-agent and more. |
+| [TechHutTV/homelab](https://github.com/TechHutTV/homelab) | 3282 | 293 |  | 2026-11-17 | Homelab stacks, templates, and more fun resources! |
 | [themepark-dev/theme.park](https://github.com/themepark-dev/theme.park) | 3120 | 822 | CSS | 2026-11-17 | A collection of themes/skins for 50 selfhosted apps! |
-| [traefik/traefik](https://github.com/traefik/traefik) | 66050 | 6384 | Go | 2026-12-18 | The Cloud Native Application Proxy |
+| [traefik/traefik](https://github.com/traefik/traefik) | 66072 | 6391 | Go | 2026-12-21 | The Cloud Native Application Proxy |
 | [ttommyth/interactive-mcp](https://github.com/ttommyth/interactive-mcp) | 351 | 32 | TypeScript | 2025-11-20 | Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent |
-| [upstash/context7](https://github.com/upstash/context7) | 66730 | 3416 | TypeScript | 2026-12-18 | Context7 Platform -- Up-to-date docs for AI agents |
-| [usememos/memos](https://github.com/usememos/memos) | 65217 | 5087 | Go | 2026-12-19 | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. |
+| [upstash/context7](https://github.com/upstash/context7) | 66780 | 3426 | TypeScript | 2026-12-21 | Context7 Platform -- Up-to-date docs for AI agents |
+| [usememos/memos](https://github.com/usememos/memos) | 65233 | 5093 | Go | 2026-12-21 | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. |
 | [yourselfhosted/slash](https://github.com/yourselfhosted/slash) | 3194 | 146 | TypeScript | 2026-08-24 | An open source, self-hosted platform for sharing and managing your most frequently used links. Easily create customizable, human-readable shortcuts to streamline your link management. |
 
 </details>
@@ -1613,34 +1612,34 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [code-charity/youtube](https://github.com/code-charity/youtube) | 4731 | 1071 | JavaScript | 2026-12-18 | YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback\|discovery\|extra player buttons\|quality\|codec\|full tab\|full screen\|no distraction\|shorts} |
+| [code-charity/youtube](https://github.com/code-charity/youtube) | 4733 | 1072 | JavaScript | 2026-12-18 | YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback\|discovery\|extra player buttons\|quality\|codec\|full tab\|full screen\|no distraction\|shorts} |
 | [Comfy-Themes/Spicetify](https://github.com/Comfy-Themes/Spicetify) | 810 | 57 | JavaScript | 2026-10-25 | Stay comfy while listening to music |
-| [fmhy/edit](https://github.com/fmhy/edit) | 13368 | 3480 | JavaScript | 2026-12-20 | Make changes to FMHY |
-| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32749 | 3490 | Python | 2026-09-15 | Automate the process of making money online. |
-| [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4597 | 460 | Dart | 2026-12-19 | Unlock the full potential of music: Stream effortlessly with one app! |
-| [google-ai-edge/mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | 2930 | 800 | Jupyter Notebook | 2026-12-20 |  |
+| [fmhy/edit](https://github.com/fmhy/edit) | 13376 | 3489 | JavaScript | 2026-12-21 | Make changes to FMHY |
+| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32754 | 3490 | Python | 2026-09-15 | Automate the process of making money online. |
+| [gokadzev/Musify](https://github.com/gokadzev/Musify) | 4599 | 463 | Dart | 2026-12-19 | Unlock the full potential of music: Stream effortlessly with one app! |
+| [google-ai-edge/mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) | 2930 | 801 | Jupyter Notebook | 2026-12-21 |  |
 | [grigio/llm-eval-simple](https://github.com/grigio/llm-eval-simple) 🗄️ | 73 | 3 | Python | 2026-02-28 | llm-eval-simple is a simple LLM evaluation framework with intermediate actions and prompt pattern selection |
-| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) 🗄️ | 1543 | 479 | TypeScript | 2026-12-01 | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API. |
+| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) 🗄️ | 1545 | 481 | TypeScript | 2026-12-01 | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API. |
 | [hyepartners-gmail/vibevideo-mcp](https://github.com/hyepartners-gmail/vibevideo-mcp) | 217 | 24 | TypeScript | 2025-06-05 | Agent MCP for ffmpeg |
-| [Igglybuff/awesome-piracy](https://github.com/Igglybuff/awesome-piracy) 🗄️ | 26920 | 2291 | HTML | 2023-06-18 | A curated list of awesome warez and piracy links |
-| [ItsRiprod/DeskThing](https://github.com/ItsRiprod/DeskThing) | 1209 | 53 | TypeScript | 2026-08-04 | Desk Thing: The Discord Thing, Trello Thing, The Weather Thing, The Macro Thing, Just not The Car Thing anymore |
-| [jeffshee/hidamari](https://github.com/jeffshee/hidamari) | 2171 | 87 | Python | 2026-07-09 | Video wallpaper for Linux. Written in Python. 🐍 |
-| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31809 | 1677 | Kotlin | 2026-11-25 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
+| [Igglybuff/awesome-piracy](https://github.com/Igglybuff/awesome-piracy) 🗄️ | 26914 | 2291 | HTML | 2023-06-18 | A curated list of awesome warez and piracy links |
+| [ItsRiprod/DeskThing](https://github.com/ItsRiprod/DeskThing) | 1209 | 54 | TypeScript | 2026-08-04 | Desk Thing: The Discord Thing, Trello Thing, The Weather Thing, The Macro Thing, Just not The Car Thing anymore |
+| [jeffshee/hidamari](https://github.com/jeffshee/hidamari) | 2174 | 87 | Python | 2026-07-09 | Video wallpaper for Linux. Written in Python. 🐍 |
+| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31851 | 1678 | Kotlin | 2026-11-25 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
 | [KonradIT/goprowifihack](https://github.com/KonradIT/goprowifihack) 🗄️ | 2175 | 333 |  | 2023-05-03 | Unofficial GoPro WiFi API Documentation - HTTP GET requests for commands, status, livestreaming and media query. |
-| [marcopiovanello/yt-dlp-web-ui](https://github.com/marcopiovanello/yt-dlp-web-ui) 🗄️ | 2590 | 265 | Go | 2026-08-21 | A terrible web ui and RPC server for yt-dlp. Designed to be self-hosted. |
-| [qsniyg/maxurl](https://github.com/qsniyg/maxurl) | 1689 | 108 | JavaScript | 2026-12-18 | Finds larger/original versions of images and videos |
-| [Shabinder/SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) | 11341 | 819 | Kotlin | 2024-10-06 | Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud. |
-| [spicetify/cli](https://github.com/spicetify/cli) | 25970 | 1038 | JavaScript | 2026-12-11 | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. |
-| [spotDL/spotify-downloader](https://github.com/spotDL/spotify-downloader) | 27231 | 2370 | Python | 2026-12-06 | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found). |
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 20153 | 7935 | Rust | 2026-12-20 | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust |
-| [team-spotube/spotube](https://github.com/team-spotube/spotube) | 51452 | 2470 | Kotlin | 2026-12-20 | 🎧 Open source music streaming app! Available for both desktop & mobile! |
+| [marcopiovanello/yt-dlp-web-ui](https://github.com/marcopiovanello/yt-dlp-web-ui) 🗄️ | 2589 | 264 | Go | 2026-08-21 | A terrible web ui and RPC server for yt-dlp. Designed to be self-hosted. |
+| [qsniyg/maxurl](https://github.com/qsniyg/maxurl) | 1687 | 108 | JavaScript | 2026-12-18 | Finds larger/original versions of images and videos |
+| [Shabinder/SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) | 11342 | 819 | Kotlin | 2024-10-06 | Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud. |
+| [spicetify/cli](https://github.com/spicetify/cli) | 25977 | 1039 | JavaScript | 2026-12-11 | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. |
+| [spotDL/spotify-downloader](https://github.com/spotDL/spotify-downloader) | 27245 | 2370 | Python | 2026-12-06 | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found). |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 20189 | 7936 | Rust | 2026-12-21 | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust |
+| [team-spotube/spotube](https://github.com/team-spotube/spotube) | 51469 | 2469 | Kotlin | 2026-12-20 | 🎧 Open source music streaming app! Available for both desktop & mobile! |
 | [tomyeo88/youtube-analyzer-openwebui](https://github.com/tomyeo88/youtube-analyzer-openwebui) | 1 | 0 | Python | 2025-05-29 |  |
-| [Unrud/video-downloader](https://github.com/Unrud/video-downloader) | 1249 | 145 | Python | 2026-12-13 | Download videos from websites like YouTube and many others (based on yt-dlp) |
+| [Unrud/video-downloader](https://github.com/Unrud/video-downloader) | 1249 | 146 | Python | 2026-12-13 | Download videos from websites like YouTube and many others (based on yt-dlp) |
 | [ysharma3501/FastNeuTTS](https://github.com/ysharma3501/FastNeuTTS) | 119 | 10 | Python | 2025-11-24 | A highly optimized engine for neutts-air model to generate minutes of audio in seconds. Over 200x realtime on modern hardware! |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217026 | 19260 | Python | 2026-12-18 | A feature-rich command-line audio/video downloader |
-| [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141820 | 10679 | Python | 2026-11-28 | Command-line program to download videos from YouTube.com and other video sites |
-| [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | 6876 | 662 | TypeScript | 2026-12-16 | A Desktop App for YouTube Music |
-| [zai-org/GLM-V](https://github.com/zai-org/GLM-V) | 2411 | 199 | Python | 2026-11-06 | GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217300 | 19288 | Python | 2026-12-18 | A feature-rich command-line audio/video downloader |
+| [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141831 | 10684 | Python | 2026-11-28 | Command-line program to download videos from YouTube.com and other video sites |
+| [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | 6880 | 663 | TypeScript | 2026-12-16 | A Desktop App for YouTube Music |
+| [zai-org/GLM-V](https://github.com/zai-org/GLM-V) | 2413 | 200 | Python | 2026-11-06 | GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning |
 | [zcraber/Freebies-Hub](https://github.com/zcraber/Freebies-Hub) | 268 | 37 |  | 2026-11-03 | Curated list of some super-useful but not-so-popular websites which offer FREE downloadables like images, vectors, videos, music, templates etc. |
 
 </details>
@@ -1654,20 +1653,20 @@ Click a category to jump to it, then expand its section to see the repos.
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
 | [aat440hz/SSHClient-M5Cardputer](https://github.com/aat440hz/SSHClient-M5Cardputer) | 64 | 3 | C++ | 2023-12-30 |  |
-| [FancyWM/fancywm](https://github.com/FancyWM/fancywm) | 1268 | 54 | C# | 2026-09-21 | FancyWM - Dynamic Tiling Window Manager for Windows |
+| [FancyWM/fancywm](https://github.com/FancyWM/fancywm) | 1269 | 54 | C# | 2026-09-21 | FancyWM - Dynamic Tiling Window Manager for Windows |
 | [fernandofatech/tool-m5cardputer-sshclient](https://github.com/fernandofatech/tool-m5cardputer-sshclient) | 70 | 13 | C++ | 2026-09-29 | M5Cardputer SSH client experiment for embedded, IoT and developer tooling portfolio work. |
-| [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16376 | 718 | C# | 2026-12-19 | :mag: Quick file search & app launcher for Windows with community-made plugins |
-| [Julow/Unexpected-Keyboard](https://github.com/Julow/Unexpected-Keyboard) | 3421 | 442 | Java | 2026-12-20 | A lightweight keyboard for Android |
+| [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16396 | 721 | C# | 2026-12-19 | :mag: Quick file search & app launcher for Windows with community-made plugins |
+| [Julow/Unexpected-Keyboard](https://github.com/Julow/Unexpected-Keyboard) | 3420 | 440 | Java | 2026-12-21 | A lightweight keyboard for Android |
 | [kzrtn/unnamed-3k-v2](https://github.com/kzrtn/unnamed-3k-v2) | 73 | 6 | Python | 2022-11-05 | A simple 3 key QMK hotswap keypad for osu! |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24310 | 4593 | JavaScript | 2026-12-20 | MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24311 | 4587 | JavaScript | 2026-12-21 | MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. |
 | [marivaaldo/ESP32Marauder](https://github.com/marivaaldo/ESP32Marauder) 🗄️ (fork) | 78 | 11 | C++ | 2024-11-20 | A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32 |
 | [moodlebox/moodlebox](https://github.com/moodlebox/moodlebox) | 148 | 31 | Jinja | 2026-11-01 | A Moodle server and Wi-Fi router on Raspberry Pi Zero 2w, 3, 4 and 5 |
 | [n0xa/m5stick-nemo](https://github.com/n0xa/m5stick-nemo) | 1347 | 209 | C | 2026-07-15 | M5 Stick C firmware for high-tech pranks and digital self defense |
 | [pr3y/bruce_old](https://github.com/pr3y/bruce_old) 🗄️ (fork) | 173 | 20 | C | 2024-06-01 | M5 Cardputer firmware for offensive pranks |
 | [sb-ocr/ocreeb-12](https://github.com/sb-ocr/ocreeb-12) | 432 | 64 | Python | 2024-04-14 | A 12 key macropad running KMK |
 | [sdias/win-10-virtual-desktop-enhancer](https://github.com/sdias/win-10-virtual-desktop-enhancer) 🗄️ | 1792 | 260 | AutoHotkey | 2023-10-19 | An application that enhances the Windows 10 multiple desktops feature by adding additional keyboard shortcuts and support for multiple wallpapers. |
-| [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17254 | 1166 | Shell | 2026-12-15 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
-| [wled/WLED](https://github.com/wled/WLED) | 19281 | 4585 | C++ | 2026-12-20 | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! |
+| [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) | 17258 | 1167 | Shell | 2026-12-15 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources |
+| [wled/WLED](https://github.com/wled/WLED) | 19288 | 4590 | C++ | 2026-12-21 | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! |
 
 </details>
 
@@ -1679,25 +1678,25 @@ Click a category to jump to it, then expand its section to see the repos.
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125888 | 13126 | JavaScript | 2026-12-19 | Production-grade engineering skills for AI coding agents. |
-| [android/skills](https://github.com/android/skills) | 11085 | 756 | Kotlin | 2026-12-17 |  |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 67218 | 3974 | Python | 2026-12-10 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83173 | 5721 | HTML | 2026-12-19 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
-| [chrisbanes/skills](https://github.com/chrisbanes/skills) | 1203 | 66 | Python | 2026-12-20 | Skills for Kotlin, Jetpack Compose, and Android development |
-| [Forward-Future/loopy](https://github.com/Forward-Future/loopy) | 3294 | 290 | JavaScript | 2026-09-11 | A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. |
-| [google/adk-recipes](https://github.com/google/adk-recipes) | 10807 | 3004 | Python | 2026-12-19 | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126062 | 13110 | JavaScript | 2026-12-19 | Production-grade engineering skills for AI coding agents. |
+| [android/skills](https://github.com/android/skills) | 11093 | 756 | Kotlin | 2026-12-17 |  |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 67344 | 3977 | Python | 2026-12-10 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83393 | 5635 | HTML | 2026-12-21 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
+| [chrisbanes/skills](https://github.com/chrisbanes/skills) | 1205 | 66 | Python | 2026-12-21 | Skills for Kotlin, Jetpack Compose, and Android development |
+| [Forward-Future/loopy](https://github.com/Forward-Future/loopy) | 3297 | 291 | JavaScript | 2026-09-11 | A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. |
+| [google/adk-recipes](https://github.com/google/adk-recipes) | 10813 | 3006 | Python | 2026-12-21 | A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK) |
 | [hamen/material-3-skill](https://github.com/hamen/material-3-skill) | 1677 | 85 | Shell | 2026-07-15 | Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit |
-| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 4674 | 205 | Markdown | 2026-12-18 | An agent skill that helps make your interfaces feel better. |
+| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 4689 | 209 | Markdown | 2026-12-18 | An agent skill that helps make your interfaces feel better. |
 | [JohnnyVizz/claude-kit](https://github.com/JohnnyVizz/claude-kit) | 490 | 116 | TypeScript | 2026-10-12 | Public Claude Code skills and mods |
-| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | 1185 | 48 | Shell | 2026-12-08 | A collection of AI agent skills useful for projects using Kotlin language |
-| [morluto/rea](https://github.com/morluto/rea) | 505466 | 120759 | TypeScript | 2026-12-20 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | 1186 | 48 | Shell | 2026-12-08 | A collection of AI agent skills useful for projects using Kotlin language |
+| [morluto/rea](https://github.com/morluto/rea) | 506698 | 120902 | TypeScript | 2026-12-21 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
 | [nelsonwerd/idea-to-ship-skills](https://github.com/nelsonwerd/idea-to-ship-skills) | 94 | 6 | Shell | 2026-08-04 | Composable Agent Skills (Claude + OpenAI Codex) for taking an idea from fuzzy → validated → sequenced build → shipped — a manual tier (ideate, deep-dive, prompt-pack) and an autonomous tier (autopilot, build-loop, audit-and-fix). |
-| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4465 | 298 | HTML | 2026-11-24 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
-| [prevalentWare/opencode-goal-plugin](https://github.com/prevalentWare/opencode-goal-plugin) | 535 | 42 | TypeScript | 2026-12-17 | OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus. |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 32030 | 2756 | JavaScript | 2026-10-18 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
-| [witt3rd/oh-my-hermes](https://github.com/witt3rd/oh-my-hermes) | 412 | 38 | Python | 2026-09-27 | Oh My Hermes (OMH) — Multi-agent orchestration skills for Hermes Agent. Inspired by oh-my-claudecode, rebuilt natively for Hermes primitives. |
-| [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) | 5451 | 292 | Rust | 2026-12-20 | A real browser inside your terminal |
-| [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | 1287 | 161 |  | 2026-11-03 | YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes. |
+| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4472 | 298 | HTML | 2026-11-24 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
+| [prevalentWare/opencode-goal-plugin](https://github.com/prevalentWare/opencode-goal-plugin) | 535 | 42 | TypeScript | 2026-12-21 | OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus. |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 32291 | 2773 | JavaScript | 2026-10-18 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
+| [witt3rd/oh-my-hermes](https://github.com/witt3rd/oh-my-hermes) | 413 | 38 | Python | 2026-09-27 | Oh My Hermes (OMH) — Multi-agent orchestration skills for Hermes Agent. Inspired by oh-my-claudecode, rebuilt natively for Hermes primitives. |
+| [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) | 5463 | 293 | Rust | 2026-12-21 | A real browser inside your terminal |
+| [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | 1291 | 161 |  | 2026-11-03 | YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes. |
 
 </details>
 
@@ -1705,195 +1704,199 @@ Click a category to jump to it, then expand its section to see the repos.
 
 <a id="uncategorized"></a>
 <details>
-<summary><strong>Uncategorized</strong> (185 repositories)</summary>
+<summary><strong>Uncategorized</strong> (189 repositories)</summary>
 
 | Repo | ★ | Forks | Language | Last push | Description |
 | ---- | -: | ----: | -------- | --------- | ----------- |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22948 | 2713 | Rust | 2026-12-20 | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
-| [3dneweraai/3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai) | 421 | 63 | Rust | 2026-12-20 | Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine. |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 23398 | 2753 | Rust | 2026-12-21 | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| [3dneweraai/3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai) | 425 | 64 | Rust | 2026-12-20 | Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine. |
 | [3xian/PinkCollab](https://github.com/3xian/PinkCollab) | 19 | 2 | Kotlin | 2026-11-29 | Android app for Oh My Pi (OMP). Sync PC sessions or launch new ones from mobile phone. Easily switch sessions with a quick swipe. |
 | [42-evey/hermes-plugins](https://github.com/42-evey/hermes-plugins) | 562 | 61 | Python | 2026-12-10 | Custom plugins for hermes-agent — goal management, inter-agent bridge, model selection, cost control |
 | [8dmusichannels-star/terminator](https://github.com/8dmusichannels-star/terminator) | 49 | 5 | Kotlin | 2026-11-21 | Terminator is Terminal emulator android app |
-| [AAswordman/Operit](https://github.com/AAswordman/Operit) | 10311 | 926 | Kotlin | 2026-12-20 | The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent |
-| [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) | 1622 | 125 | Shell | 2026-12-09 | A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards. |
+| [AAswordman/Operit](https://github.com/AAswordman/Operit) | 10340 | 927 | Kotlin | 2026-12-20 | The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent |
+| [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) | 1636 | 126 | Shell | 2026-12-09 | A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards. |
 | [aderumier/rustcommander](https://github.com/aderumier/rustcommander) | 3 | 0 | Rust | 2026-08-12 |  |
-| [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) | 888 | 83 | Python | 2026-12-19 | Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0. |
+| [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) | 892 | 83 | Python | 2026-12-19 | Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0. |
 | [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 943 | 20 | JavaScript | 2026-08-06 | The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship. |
 | [agiwhitelist/HUXForm](https://github.com/agiwhitelist/HUXForm) | 2 | 0 | Python | 2026-05-20 | HUXForm is a generative human-experience runtime for AI agents |
-| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 5580 | 900 | Python | 2026-10-19 | One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper. |
-| [aicodeking/pandacode](https://github.com/aicodeking/pandacode) | 1682 | 262 | Rust | 2026-12-20 | PandaCode: a calm desktop workspace for coding agents |
-| [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) | 2207 | 138 | Kotlin | 2026-12-17 | Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required. |
-| [alanfrigo/pixel-studio](https://github.com/alanfrigo/pixel-studio) | 76 | 10 | TypeScript | 2026-12-11 | Open-source AI pixel art studio for game developers: generate, edit, animate and export sprites, icons, sprite sheets, seamless textures, autotile tilesets, tile maps and nine-slice UI with exact pixel-grid control. Works with OpenRouter, OpenAI and PixelLab. |
-| [aliaihub/awesome-hermes-usecases](https://github.com/aliaihub/awesome-hermes-usecases) | 331 | 29 | Python | 2026-12-18 | Curated real-world use cases for Hermes Agent — the self-improving AI agent from Nous Research. Backed by primary sources. |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59698 | 4725 | Go | 2026-12-19 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
+| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 5584 | 901 | Python | 2026-10-19 | One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper. |
+| [aicodeking/pandacode](https://github.com/aicodeking/pandacode) | 1685 | 262 | Rust | 2026-12-21 | PandaCode: a calm desktop workspace for coding agents |
+| [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) | 2212 | 138 | Kotlin | 2026-12-17 | Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required. |
+| [alanfrigo/pixel-studio](https://github.com/alanfrigo/pixel-studio) | 78 | 10 | TypeScript | 2026-12-11 | Open-source AI pixel art studio for game developers: generate, edit, animate and export sprites, icons, sprite sheets, seamless textures, autotile tilesets, tile maps and nine-slice UI with exact pixel-grid control. Works with OpenRouter, OpenAI and PixelLab. |
+| [aliaihub/awesome-hermes-usecases](https://github.com/aliaihub/awesome-hermes-usecases) | 333 | 29 | Python | 2026-12-18 | Curated real-world use cases for Hermes Agent — the self-improving AI agent from Nous Research. Backed by primary sources. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59755 | 4630 | Go | 2026-12-21 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
 | [am-will/limux](https://github.com/am-will/limux) | 570 | 84 | Rust | 2026-12-12 | GPU-accelerated terminal multiplexer for Linux |
 | [amigoscode/infographics-skill](https://github.com/amigoscode/infographics-skill) | 14 | 1 | TypeScript | 2026-06-24 |  |
 | [amirmushichge/pixel-plays](https://github.com/amirmushichge/pixel-plays) | 712 | 70 | HTML | 2026-12-05 | Small browser games as isometric pixel dioramas. No build step, no dependencies. |
-| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | 18620 | 2163 | TypeScript | 2026-12-20 | Agent harness for learning difficult things. |
+| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | 18757 | 2181 | TypeScript | 2026-12-20 | Agent harness for learning difficult things. |
 | [ampdot-io/ai-detection-eval](https://github.com/ampdot-io/ai-detection-eval) | 49 | 7 | JavaScript | 2026-11-17 |  |
 | [Anil-matcha/awesome-jev-by-typesafe](https://github.com/Anil-matcha/awesome-jev-by-typesafe) | 11 | 3 | Python | 2026-10-13 | Evidence-backed use cases, patterns, prompts, and starter code for TypeSafe Jev — a System One model for fast, typed, confidence-aware decisions in software. |
-| [Anil-matcha/Uncensored-AI-API](https://github.com/Anil-matcha/Uncensored-AI-API) | 1531 | 335 |  | 2026-11-25 | Uncensored AI API guide for Muapi's abliterated LLMs: 21 endpoints, examples, model notes, pricing and integrations. |
-| [annayal-consumerxai/prod-FARM-IOS-Core](https://github.com/annayal-consumerxai/prod-FARM-IOS-Core) | 1984 | 351 | TypeScript | 2026-11-27 | A farm of real iPhones, run from your Mac. Open-source iOS device automation with live control, a Postgres-backed scheduler, and TikTok workflows. Self-hosted, Apache-2.0. Built at Agniverse, by An Nayal. |
-| [anomalyco/hex](https://github.com/anomalyco/hex) | 11263 | 878 | Rust | 2026-12-20 | Local voice dictation for mac, windows and linux |
-| [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) 🗄️ | 2956 | 187 | Rust | 2026-12-16 | OpenCode (Rune) desktop client and embeddable Rune session crates |
+| [Anil-matcha/Uncensored-AI-API](https://github.com/Anil-matcha/Uncensored-AI-API) | 1534 | 335 |  | 2026-11-25 | Uncensored AI API guide for Muapi's abliterated LLMs: 21 endpoints, examples, model notes, pricing and integrations. |
+| [annayal-consumerxai/prod-FARM-IOS-Core](https://github.com/annayal-consumerxai/prod-FARM-IOS-Core) | 1985 | 350 | TypeScript | 2026-11-27 | A farm of real iPhones, run from your Mac. Open-source iOS device automation with live control, a Postgres-backed scheduler, and TikTok workflows. Self-hosted, Apache-2.0. Built at Agniverse, by An Nayal. |
+| [anomalyco/hex](https://github.com/anomalyco/hex) | 11392 | 897 | Rust | 2026-12-21 | Local voice dictation for mac, windows and linux |
+| [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) 🗄️ | 2950 | 189 | Rust | 2026-12-16 | OpenCode (Rune) desktop client and embeddable Rune session crates |
 | [AnuPpuccin/AnuPpuccin](https://github.com/AnuPpuccin/AnuPpuccin) | 3479 | 235 | CSS | 2026-12-20 | Personal theme for Obsidian |
-| [apoapostolov/hermes-agent-awesome-plugins](https://github.com/apoapostolov/hermes-agent-awesome-plugins) | 68 | 7 | JavaScript | 2026-12-20 | An installable Hermes Agent plugin pack for AI power users: unified provider quotas, stalled-tool control, reasoning and iteration budgets, session appearance, pinning, scrolling, opaque composition, memory review, and RSS Reader. Reproducible SHA-pinned plugins for Hermes desktop and CLI workflows. |
-| [arcee-ai/mergekit](https://github.com/arcee-ai/mergekit) | 7522 | 825 | Python | 2026-12-07 | Tools for merging pretrained large language models. |
+| [apoapostolov/hermes-agent-awesome-plugins](https://github.com/apoapostolov/hermes-agent-awesome-plugins) | 69 | 7 | Python | 2026-12-21 | An installable Hermes Agent plugin pack for AI power users: unified provider quotas, stalled-tool control, reasoning and iteration budgets, session appearance, pinning, scrolling, opaque composition, memory review, and RSS Reader. Reproducible SHA-pinned plugins for Hermes desktop and CLI workflows. |
+| [arcee-ai/mergekit](https://github.com/arcee-ai/mergekit) | 7525 | 825 | Python | 2026-12-07 | Tools for merging pretrained large language models. |
 | [Ardenye/pending-queue-monitor](https://github.com/Ardenye/pending-queue-monitor) | 1 | 0 | Python | 2026-10-19 | Pending Monitor page and a command-palette command for viewing pending memory and skill write approvals |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 8785 | 737 | TypeScript | 2026-12-10 | 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export. |
-| [aschmelyun/print-my-profile-pic](https://github.com/aschmelyun/print-my-profile-pic) | 1916 | 6 |  | 2026-10-29 | Say cheese! Star this repo and your profile picture gets printed out on a receipt printer. |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 8939 | 751 | TypeScript | 2026-12-10 | 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export. |
+| [aschmelyun/print-my-profile-pic](https://github.com/aschmelyun/print-my-profile-pic) | 1918 | 6 |  | 2026-10-29 | Say cheese! Star this repo and your profile picture gets printed out on a receipt printer. |
 | [Asiu-x/dsh-harness2](https://github.com/Asiu-x/dsh-harness2) | 18 | 2 | JavaScript | 2026-11-18 |  |
-| [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | 4063 | 422 | TypeScript | 2026-12-18 | Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. |
+| [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | 4176 | 427 | TypeScript | 2026-12-21 | Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. |
 | [AtomScott/TeamTrack](https://github.com/AtomScott/TeamTrack) | 85 | 5 | Jupyter Notebook | 2024-04-22 | TeamTrack: An Algorithm and Benchmark Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26934 | 12048 | JavaScript | 2026-12-20 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 |
-| [bablobanov/hermes-agent-telegram-dashboard](https://github.com/bablobanov/hermes-agent-telegram-dashboard) | 8 | 1 | Python | 2026-12-17 | Read-only status dashboard for Hermes Agent as one pinned Telegram message: freshness, account limits, config drift, last backup. Plugin inside the gateway, no bot token, no Mini App |
-| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 100 | 11 | JavaScript | 2026-12-20 | 306 source-backed 3D prompts, interactive demos and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js cinematics. |
-| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 4115 | 393 |  | 2026-06-28 | List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 20931 | 3516 | Python | 2026-12-20 | Autonomous Hacking Agent for Red Team |
-| [Blackfrost-AI/Shadow_CLI](https://github.com/Blackfrost-AI/Shadow_CLI) | 12 | 2 | TypeScript | 2026-12-18 |  |
-| [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) | 11657 | 1121 | Python | 2026-12-20 | The recursive internet scanner for hackers. 🧡 |
-| [briancaffey/hermes-otel](https://github.com/briancaffey/hermes-otel) | 96 | 43 | Python | 2026-12-20 | OTel Plugin for Hermes Agent |
-| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25108 | 1920 | Python | 2026-11-30 | Fastest and cheapest web agent |
-| [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 6582 | 156 | TypeScript | 2026-12-18 | Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes. |
-| [CMU-Perceptual-Computing-Lab/openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | 34672 | 8030 | C++ | 2024-08-03 | OpenPose: Real-time multi-person keypoint detection library for body, face, hands, and foot estimation |
-| [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) | 6722 | 992 | TypeScript | 2026-12-20 | A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. |
-| [CopilotKit/OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | 4472 | 460 | TypeScript | 2026-12-19 | Open-Source Generative UI Framework |
-| [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) | 74 | 12 | Java | 2026-12-19 | OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wireless ADB app control. |
-| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | 2950 | 234 | TypeScript | 2026-12-17 | ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill. |
-| [decolua/9router](https://github.com/decolua/9router) | 33579 | 6543 | JavaScript | 2026-12-15 | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. |
-| [dellanio/hermes-kanban-empowered](https://github.com/dellanio/hermes-kanban-empowered) | 19 | 0 | Python | 2026-12-10 | Hermes Agent plugin: autonomous Kanban flow — human waits with owner and deadline, guard watch, infra-failure recovery, two-way Telegram, live panel, veto hooks |
-| [dimitr-io/antigravity-desktop-context](https://github.com/dimitr-io/antigravity-desktop-context) | 54 | 18 | Python | 2026-10-21 | Live /context side panel for the Antigravity 2.0 desktop app. |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26966 | 12176 | JavaScript | 2026-12-21 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 |
+| [bablobanov/hermes-agent-telegram-dashboard](https://github.com/bablobanov/hermes-agent-telegram-dashboard) | 8 | 1 | Python | 2026-12-21 | Read-only status dashboard for Hermes Agent as one pinned Telegram message: freshness, account limits, config drift, last backup. Plugin inside the gateway, no bot token, no Mini App |
+| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 103 | 11 | JavaScript | 2026-12-20 | 306 source-backed 3D prompts, interactive demos and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js cinematics. |
+| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 4133 | 394 |  | 2026-06-28 | List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 21765 | 3650 | Python | 2026-12-21 | Autonomous Hacking Agent for Red Team |
+| [Blackfrost-AI/Shadow_CLI](https://github.com/Blackfrost-AI/Shadow_CLI) | 12 | 3 | TypeScript | 2026-12-21 |  |
+| [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) | 11666 | 1122 | Python | 2026-12-20 | The recursive internet scanner for hackers. 🧡 |
+| [briancaffey/hermes-otel](https://github.com/briancaffey/hermes-otel) | 96 | 43 | Python | 2026-12-21 | OTel Plugin for Hermes Agent |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25117 | 1921 | Python | 2026-11-30 | Fastest and cheapest web agent |
+| [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 6586 | 157 | TypeScript | 2026-12-21 | Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes. |
+| [CMU-Perceptual-Computing-Lab/openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | 34674 | 8029 | C++ | 2024-08-03 | OpenPose: Real-time multi-person keypoint detection library for body, face, hands, and foot estimation |
+| [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) | 6723 | 993 | TypeScript | 2026-12-21 | A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. |
+| [CopilotKit/OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | 4495 | 460 | TypeScript | 2026-12-19 | Open-Source Generative UI Framework |
+| [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) | 77 | 14 | Java | 2026-12-19 | OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wireless ADB app control. |
+| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | 2994 | 236 | TypeScript | 2026-12-17 | ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill. |
+| [decolua/9router](https://github.com/decolua/9router) | 33603 | 6547 | JavaScript | 2026-12-15 | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. |
+| [dellanio/hermes-kanban-empowered](https://github.com/dellanio/hermes-kanban-empowered) | 20 | 0 | Python | 2026-12-10 | Hermes Agent plugin: autonomous Kanban flow — human waits with owner and deadline, guard watch, infra-failure recovery, two-way Telegram, live panel, veto hooks |
+| [dimitr-io/antigravity-desktop-context](https://github.com/dimitr-io/antigravity-desktop-context) | 55 | 18 | Python | 2026-10-21 | Live /context side panel for the Antigravity 2.0 desktop app. |
 | [dominikmartn/harp](https://github.com/dominikmartn/harp) | 731 | 45 | Rust | 2026-11-10 | Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you. An unofficial fork of Warp. |
-| [doop-design/doop](https://github.com/doop-design/doop) | 2864 | 371 | TypeScript | 2026-12-20 | The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. |
-| [duolahypercho/z-stack](https://github.com/duolahypercho/z-stack) | 65 | 6 | Python | 2026-12-17 | Proof-first Claude Code workflows. /z-stack:evidence shows before and after screenshots of a change. |
+| [doop-design/doop](https://github.com/doop-design/doop) | 2874 | 373 | TypeScript | 2026-12-21 | The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. |
+| [duolahypercho/z-stack](https://github.com/duolahypercho/z-stack) | 69 | 6 | Python | 2026-12-17 | Proof-first Claude Code workflows. /z-stack:evidence shows before and after screenshots of a change. |
 | [EdgarLimaDev/ff-better-findbar](https://github.com/EdgarLimaDev/ff-better-findbar) | 77 | 16 | CSS | 2026-11-25 | A mod for Firefox-based browsers |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 6915 | 622 | Python | 2026-12-16 | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 18600 | 1833 | JavaScript | 2026-12-20 | Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud. |
-| [ever-co/traduora](https://github.com/ever-co/traduora) | 2140 | 224 | TypeScript | 2026-12-13 | Ever® Traduora™ - Open Translation Management Platform - https://traduora.co |
-| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 6467 | 307 | Python | 2026-12-20 | The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration. |
-| [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) | 621 | 49 | Objective-C++ | 2026-12-20 | Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device. |
-| [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 24069 | 2738 | Jupyter Notebook | 2026-03-03 | Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. |
-| [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) | 2428 | 308 | Python | 2026-12-20 | gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google. |
-| [frappe/erpnext](https://github.com/frappe/erpnext) | 42307 | 13867 | Python | 2026-12-20 | Free and Open Source Enterprise Resource Planning (ERP) |
-| [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) | 512 | 35 | Python | 2026-12-20 | Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget. |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 16804 | 1796 | Python | 2026-12-20 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. |
-| [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals) | 921 | 67 | Python | 2026-12-20 | Run many AI agents at once on your Mac, up to 3x faster. |
-| [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | 6408 | 941 | Go | 2026-12-20 | The task manager you actually own. |
-| [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2237 | 239 | GLSL | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview. |
-| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 1357 | 97 | GLSL | 2026-12-14 | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker. |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 8131 | 519 | JavaScript | 2026-12-08 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 30130 | 2384 | TypeScript | 2026-12-10 | A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. |
-| [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | 4843 | 556 | Python | 2026-12-15 | A CLI for interacting with Google Colab runtimes |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 7029 | 626 | Python | 2026-12-16 | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 18910 | 1809 | JavaScript | 2026-12-21 | Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud. |
+| [ever-co/traduora](https://github.com/ever-co/traduora) | 2140 | 224 | TypeScript | 2026-12-21 | Ever® Traduora™ - Open Translation Management Platform - https://traduora.co |
+| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 6477 | 308 | Python | 2026-12-21 | The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration. |
+| [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) | 656 | 54 | Objective-C++ | 2026-12-20 | Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device. |
+| [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 24078 | 2740 | Jupyter Notebook | 2026-03-03 | Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. |
+| [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) | 2456 | 310 | Python | 2026-12-21 | gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google. |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 42342 | 13880 | Python | 2026-12-21 | Free and Open Source Enterprise Resource Planning (ERP) |
+| [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) | 513 | 35 | Python | 2026-12-21 | Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget. |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 17064 | 1826 | Python | 2026-12-20 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. |
+| [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals) | 921 | 67 | Python | 2026-12-21 | Run many AI agents at once on your Mac, up to 3x faster. |
+| [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | 6425 | 942 | Go | 2026-12-21 | The task manager you actually own. |
+| [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 2262 | 239 | GLSL | 2026-12-14 | 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview. |
+| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 1474 | 103 | GLSL | 2026-12-14 | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker. |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 8215 | 525 | JavaScript | 2026-12-21 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 30154 | 2386 | TypeScript | 2026-12-10 | A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. |
+| [google/GNM](https://github.com/google/GNM) | 6409 | 567 | Python | 2026-12-21 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | 4883 | 563 | Python | 2026-12-15 | A CLI for interacting with Google Colab runtimes |
 | [GraceThings/bubble-notice-android](https://github.com/GraceThings/bubble-notice-android) | 119 | 8 | Kotlin | 2026-10-12 | A lightweight bubble notice tool for android phones, no "Root/Shizuku" required. |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | 32609 | 2632 | JavaScript | 2026-11-04 | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin. |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | 32714 | 2643 | JavaScript | 2026-11-04 | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin. |
 | [haydenkz/local-chat](https://github.com/haydenkz/local-chat) | 9 | 0 | Kotlin | 2026-12-15 | Native Android client for local ai |
-| [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) | 4270 | 1051 | Rust | 2026-12-16 | herdr desktop app |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 110906 | 10363 | TypeScript | 2026-12-20 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 75324 | 9274 | Python | 2026-12-19 | Hindsight: Agent Memory That Learns |
-| [itpartypattaya/hermes-dreaming](https://github.com/itpartypattaya/hermes-dreaming) | 44 | 5 | Python | 2026-12-18 | Nightly deterministic memory consolidation ("dreaming") skill for Hermes Agent |
+| [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) | 4295 | 1060 | Rust | 2026-12-21 | herdr desktop app |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 111523 | 10450 | TypeScript | 2026-12-21 | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 75655 | 9278 | Python | 2026-12-21 | Hindsight: Agent Memory That Learns |
+| [itpartypattaya/hermes-dreaming](https://github.com/itpartypattaya/hermes-dreaming) | 45 | 5 | Python | 2026-12-18 | Nightly deterministic memory consolidation ("dreaming") skill for Hermes Agent |
 | [jarojarojaro-jaro/7900-xtx](https://github.com/jarojarojaro-jaro/7900-xtx) | 16 | 0 | Python | 2026-12-20 | Fast local LLM setups on one AMD Radeon RX 7900 XTX: Qwen4-35B-A3B SC117 at 254.7 t/s with 450K context (Vulkan) |
-| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | 1733 | 224 | TypeScript | 2026-11-28 | A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle. |
-| [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 6727 | 2542 | JavaScript | 2026-11-06 |  |
-| [joelbqz/writer-computer](https://github.com/joelbqz/writer-computer) | 1802 | 140 | TypeScript | 2026-12-14 | Local-first desktop markdown editor |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | 1738 | 224 | TypeScript | 2026-11-28 | A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle. |
+| [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 6777 | 2550 | JavaScript | 2026-11-06 |  |
+| [joelbqz/writer-computer](https://github.com/joelbqz/writer-computer) | 1805 | 140 | TypeScript | 2026-12-14 | Local-first desktop markdown editor |
 | [jqssun/android-titanium-extension](https://github.com/jqssun/android-titanium-extension) | 198 | 7 | JavaScript | 2026-08-21 | Open-source extension for Chromium browsers to support Android download managers, installing from Opera and Edge Addons, and other advanced privacy enhancements |
-| [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) | 6128 | 669 | Python | 2026-12-17 | 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting. |
+| [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) | 6136 | 670 | Python | 2026-12-21 | 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting. |
+| [kazuho/citri-museglimmer15-rx7900xtx](https://github.com/kazuho/citri-museglimmer15-rx7900xtx) | 8 | 3 | Ruby | 2026-12-21 |  |
 | [killown/flux](https://github.com/killown/flux) | 57 | 5 | Rust | 2026-11-27 | A keyboard-first GTK4/Libadwaita file manager in Rust. Multi-threaded directory loading (Rayon), async I/O (Tokio), FTS5 filename index, and in-archive thumbnail cache, built for sub-100ms cold launch. |
-| [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | 20939 | 3490 | TypeScript | 2026-12-20 | Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours. |
+| [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | 20945 | 3490 | TypeScript | 2026-12-21 | Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours. |
 | [kosta4a/tactile-design](https://github.com/kosta4a/tactile-design) | 118 | 3 |  | 2026-11-01 | Tactile, layered, quiet product UI: a design-engineering skill for agents. Decisions, tokens, buttons, surfaces, motion and mobile, for any typeface and colours. |
-| [krasun/isometriccity](https://github.com/krasun/isometriccity) | 51 | 25 | TypeScript | 2026-12-15 | Isometric maps of real cities, built from open data |
-| [LasCC/HackTools](https://github.com/LasCC/HackTools) | 7163 | 784 | TypeScript | 2025-01-05 | The all-in-one browser extension for offensive security professionals 🛠 |
-| [lgse/strata](https://github.com/lgse/strata) | 1907 | 148 | Rust | 2026-12-20 | The best file manager on Linux |
-| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | 4811 | 383 |  | 2026-11-23 | Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI |
-| [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | 951 | 99 | JavaScript | 2026-12-14 | Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline. |
-| [MaartenGr/BERTopic](https://github.com/MaartenGr/BERTopic) | 8016 | 942 | Python | 2026-12-18 | Leveraging BERT and c-TF-IDF to create easily interpretable topics. |
-| [makeplane/plane](https://github.com/makeplane/plane) | 64458 | 6781 | TypeScript | 2026-12-19 | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. |
+| [krasun/isometriccity](https://github.com/krasun/isometriccity) | 51 | 26 | TypeScript | 2026-12-15 | Isometric maps of real cities, built from open data |
+| [LasCC/HackTools](https://github.com/LasCC/HackTools) | 7167 | 783 | TypeScript | 2025-01-05 | The all-in-one browser extension for offensive security professionals 🛠 |
+| [lgse/strata](https://github.com/lgse/strata) | 1912 | 150 | Rust | 2026-12-21 | The best file manager on Linux |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | 4868 | 395 |  | 2026-11-23 | Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI |
+| [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | 971 | 100 | JavaScript | 2026-12-14 | Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline. |
+| [MaartenGr/BERTopic](https://github.com/MaartenGr/BERTopic) | 8017 | 943 | Python | 2026-12-21 | Leveraging BERT and c-TF-IDF to create easily interpretable topics. |
+| [makeplane/plane](https://github.com/makeplane/plane) | 64496 | 6795 | TypeScript | 2026-12-21 | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. |
 | [maxtuzz/tern-agents](https://github.com/maxtuzz/tern-agents) | 5 | 0 | Luau | 2026-10-08 | Tern plugin: run Claude, Codex, Gemini, OpenCode or any agent CLI as a Tern agent block, with run presets |
 | [melnkakis/openchaos](https://github.com/melnkakis/openchaos) | 948 | 66 | JavaScript | 2026-12-18 | The repo where the internet decides what gets merged. |
-| [meta/astryx](https://github.com/meta/astryx) | 36802 | 2849 | TypeScript | 2026-12-20 | An open source design system that's fully customizable and agent ready |
-| [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 150 | 33 | HTML | 2026-11-09 | Claude Fable 5.2 HTML Files — 76 visual studies with screenshots and original prompts |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 32947 | 4774 | TypeScript | 2026-12-20 | Open-source Grok Bot alternative with a virtual machine that bots can use |
-| [mjakeman/extension-manager](https://github.com/mjakeman/extension-manager) | 1417 | 98 | C | 2026-12-20 | A utility for browsing and installing GNOME Shell Extensions. |
-| [mojomast/hyperrizz](https://github.com/mojomast/hyperrizz) | 16 | 1 | JavaScript | 2026-11-10 | A production-minded agent skill for distinctive HyperFrames films. Art direction, motion, audio, deterministic rendering, and verified delivery. |
-| [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | 411 | 62 | Python | 2026-10-25 | Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos |
-| [mrprogrammer2938/Black-Tool](https://github.com/mrprogrammer2938/Black-Tool) | 674 | 87 | Python | 2024-05-02 | Install the tools and start  Attacking , black-tool v5.5.5 ! ⬛ |
+| [meta/astryx](https://github.com/meta/astryx) | 36930 | 2804 | TypeScript | 2026-12-21 | An open source design system that's fully customizable and agent ready |
+| [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 149 | 33 | HTML | 2026-11-09 | Claude Fable 5.2 HTML Files — 76 visual studies with screenshots and original prompts |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 33019 | 4756 | TypeScript | 2026-12-21 | Open-source Grok Bot alternative with a virtual machine that bots can use |
+| [mjakeman/extension-manager](https://github.com/mjakeman/extension-manager) | 1417 | 98 | C | 2026-12-21 | A utility for browsing and installing GNOME Shell Extensions. |
+| [mojomast/hyperrizz](https://github.com/mojomast/hyperrizz) | 17 | 1 | JavaScript | 2026-11-10 | A production-minded agent skill for distinctive HyperFrames films. Art direction, motion, audio, deterministic rendering, and verified delivery. |
+| [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | 414 | 62 | Python | 2026-10-25 | Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos |
+| [mrprogrammer2938/Black-Tool](https://github.com/mrprogrammer2938/Black-Tool) | 675 | 87 | Python | 2024-05-02 | Install the tools and start  Attacking , black-tool v5.5.5 ! ⬛ |
+| [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | 2717 | 181 | Rust | 2026-12-21 | The Native Rust OpenCode Client for Developers |
 | [nico-martin/gemma4-browser-extension](https://github.com/nico-martin/gemma4-browser-extension) | 1179 | 192 | TypeScript | 2026-08-13 | On-device AI agent Chrome extension powered by Transformers.js and Gemma 4 |
 | [nik012003/ripdrag](https://github.com/nik012003/ripdrag) | 744 | 25 | Rust | 2026-12-17 | Drag and Drop utilty written in Rust and GTK4 |
-| [nikships/muse-cli](https://github.com/nikships/muse-cli) | 250 | 65 | Python | 2026-12-16 | CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed. |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 71630 | 4137 | CSS | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59420 | 4121 | Shell | 2026-12-14 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
-| [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) | 10914 | 1198 | TypeScript | 2026-12-20 | AI-native design editor. Open-source Figma alternative. |
-| [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) | 4834 | 341 | Rust | 2026-12-20 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development. |
-| [opencoredev/islandcn](https://github.com/opencoredev/islandcn) | 914 | 71 | TypeScript | 2026-12-19 | The open-source Dynamic Island for React, installed with shadcn. |
-| [OpenSenseNova/SenseNova-Loop](https://github.com/OpenSenseNova/SenseNova-Loop) | 374 | 31 | Python | 2026-12-02 |  |
-| [OrRon/EpicInfographics](https://github.com/OrRon/EpicInfographics) | 518 | 43 | JavaScript | 2026-08-27 | A simple skill that will make your Agent create beautiful Infographics |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 123265 | 20592 | TypeScript | 2026-12-20 | The open-source app everyone uses to manage agents at work |
+| [nikships/muse-cli](https://github.com/nikships/muse-cli) | 252 | 65 | Python | 2026-12-21 | CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed. |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 71895 | 4166 | CSS | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59521 | 4128 | Shell | 2026-12-14 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) | 10960 | 1201 | TypeScript | 2026-12-21 | AI-native design editor. Open-source Figma alternative. |
+| [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) | 4845 | 342 | Rust | 2026-12-21 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development. |
+| [opencoredev/islandcn](https://github.com/opencoredev/islandcn) | 917 | 71 | TypeScript | 2026-12-19 | The open-source Dynamic Island for React, installed with shadcn. |
+| [OpenSenseNova/SenseNova-Loop](https://github.com/OpenSenseNova/SenseNova-Loop) | 375 | 31 | Python | 2026-12-02 |  |
+| [OrRon/EpicInfographics](https://github.com/OrRon/EpicInfographics) | 519 | 43 | JavaScript | 2026-08-27 | A simple skill that will make your Agent create beautiful Infographics |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 123527 | 20628 | TypeScript | 2026-12-21 | The open-source app everyone uses to manage agents at work |
 | [patrickluvsoj/hermes-token-lens](https://github.com/patrickluvsoj/hermes-token-lens) | 8 | 3 | Python | 2026-12-19 | Token consumption analytics + reduction suggestions for Hermes Agent — calibrated attribution and evidence-backed copy-paste fixes. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128805 | 7868 | Rust | 2026-12-20 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| [pengxiaoan/autocad-dwg-redraw-skill](https://github.com/pengxiaoan/autocad-dwg-redraw-skill) | 544 | 97 | Python | 2026-12-17 |  |
-| [petergpt/3d-prompt-collection](https://github.com/petergpt/3d-prompt-collection) | 563 | 80 |  | 2026-07-02 | A presentation-order collection of 3D prompts for copying and reuse. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 129239 | 7911 | Rust | 2026-12-21 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| [pengxiaoan/autocad-dwg-redraw-skill](https://github.com/pengxiaoan/autocad-dwg-redraw-skill) | 548 | 97 | Python | 2026-12-17 |  |
+| [petergpt/3d-prompt-collection](https://github.com/petergpt/3d-prompt-collection) | 564 | 80 |  | 2026-07-02 | A presentation-order collection of 3D prompts for copying and reuse. |
 | [phareworks/ComfyUI-Photoshoot](https://github.com/phareworks/ComfyUI-Photoshoot) | 310 | 31 | Python | 2026-12-11 | Build a person once, then shoot a whole series: framing, pose, placement, expression and aspect ratio vary while the person stays the same. ComfyUI nodes. |
-| [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | 7638 | 785 | Python | 2026-12-16 | let your agent control your phone |
-| [PickleHik3/herdr-nightglass](https://github.com/PickleHik3/herdr-nightglass) | 40 | 2 | JavaScript | 2026-12-17 | Tokyo Night layout for the Herdr app (layout, theme, multi-role mod) |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 106424 | 17777 | TypeScript | 2026-12-20 | The best way to control Claude Code, Codex and more from any computer or phone |
-| [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9) | 2266 | 176 | C | 2026-12-18 | USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80521 | 7095 | TypeScript | 2026-12-19 | 🎥      Make videos programmatically with React |
+| [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | 7679 | 786 | Python | 2026-12-21 | let your agent control your phone |
+| [PickleHik3/herdr-nightglass](https://github.com/PickleHik3/herdr-nightglass) | 45 | 2 | JavaScript | 2026-12-21 | Tokyo Night layout for the Herdr app (layout, theme, multi-role mod) |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 107628 | 17936 | TypeScript | 2026-12-21 | The best way to control Claude Code, Codex and more from any computer or phone |
+| [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9) | 2309 | 183 | C | 2026-12-18 | USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80739 | 7132 | TypeScript | 2026-12-21 | 🎥      Make videos programmatically with React |
 | [rhythmcache/Dioxamine](https://github.com/rhythmcache/Dioxamine) | 329 | 36 | Kotlin | 2026-11-18 | Dioxamine lets you use ADB, Fastboot, and scrcpy directly on Android. |
-| [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6817 | 575 | Python | 2026-12-20 | ⚚ The agentic coding framework built for hermes agent |
+| [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6838 | 576 | Python | 2026-12-21 | ⚚ The agentic coding framework built for hermes agent |
 | [robbyczgw-cla/hermes-ui-cards](https://github.com/robbyczgw-cla/hermes-ui-cards) | 7 | 0 | JavaScript | 2026-11-25 | Interactive answer cards for Hermes Agent: Hermes asks with a card, you tap, your answer is the next message. Desktop + Webapp, text fallback elsewhere. |
 | [rock3r/pioneer](https://github.com/rock3r/pioneer) | 5 | 0 | TypeScript | 2026-12-10 | Safely delegate reviews and isolated skill evals from coding agents to Pi |
-| [rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) | 273 | 65 | TypeScript | 2026-12-18 | 🔓 Free open-source AI text humanizer — bypass GPTZero, Turnitin & AI detectors with 16+ Languages support. 35 providers, 4 rewrite levels, 6 Writing Styles, 9 Text Purposes, 13 Tone Presets, multi-pass ninja mode. No login. Built for students & writers. |
-| [runkids/skillshare](https://github.com/runkids/skillshare) | 3782 | 307 | Go | 2026-12-20 | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. |
+| [rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) | 274 | 65 | TypeScript | 2026-12-21 | 🔓 Free open-source AI text humanizer — bypass GPTZero, Turnitin & AI detectors with 16+ Languages support. 35 providers, 4 rewrite levels, 6 Writing Styles, 9 Text Purposes, 13 Tone Presets, multi-pass ninja mode. No login. Built for students & writers. |
+| [runkids/skillshare](https://github.com/runkids/skillshare) | 3797 | 258 | Go | 2026-12-21 | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. |
 | [Sahil-SS9/hermes-agent-radio-plugin](https://github.com/Sahil-SS9/hermes-agent-radio-plugin) | 14 | 2 | Python | 2026-12-19 | Hermes Agent Radio: a 24/7 station about Hermes Agent, inside Hermes Desktop, with 8 agent tools |
-| [schematrix/HAS_Disk](https://github.com/schematrix/HAS_Disk) | 923 | 101 | Shell | 2026-12-15 | Raspberry Pi 5 üzerinde çevrimdışı bilgi arşivi: Wikipedia, haritalar ve hayatta kalma kaynakları kendi Wi-Fi ağı üzerinden sunulur, internet gerekmez. Internet-in-a-Box tabanlıdır.Offline knowledge archive on Raspberry Pi 5: Wikipedia, maps and survival resources served over its own Wi-Fi hotspot, no internet required. Built on Internet-in-a-Box. |
-| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 1680 | 188 | JavaScript | 2026-12-03 | Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone. |
+| [schematrix/HAS_Disk](https://github.com/schematrix/HAS_Disk) | 925 | 102 | Shell | 2026-12-15 | Raspberry Pi 5 üzerinde çevrimdışı bilgi arşivi: Wikipedia, haritalar ve hayatta kalma kaynakları kendi Wi-Fi ağı üzerinden sunulur, internet gerekmez. Internet-in-a-Box tabanlıdır.Offline knowledge archive on Raspberry Pi 5: Wikipedia, maps and survival resources served over its own Wi-Fi hotspot, no internet required. Built on Internet-in-a-Box. |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 1741 | 195 | JavaScript | 2026-12-03 | Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone. |
 | [secemp9/deckle](https://github.com/secemp9/deckle) | 3 | 0 | JavaScript | 2026-06-25 | UI design tool |
-| [sgaofen/humanizer-local-model](https://github.com/sgaofen/humanizer-local-model) | 1374 | 220 | Python | 2026-10-19 | Rewrites AI drafts so they read like a person wrote them — runs locally, keeps the facts |
-| [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) | 2473 | 228 | Rust | 2026-12-20 | Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon. |
-| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | 3025 | 290 | JavaScript | 2026-11-25 |  |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52592 | 7636 | Python | 2026-12-20 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23722 | 2285 | Python | 2026-12-20 | Automate browser based workflows with AI |
+| [sgaofen/humanizer-local-model](https://github.com/sgaofen/humanizer-local-model) | 1377 | 220 | Python | 2026-10-19 | Rewrites AI drafts so they read like a person wrote them — runs locally, keeps the facts |
+| [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) | 2483 | 229 | Rust | 2026-12-21 | Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon. |
+| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | 3044 | 292 | JavaScript | 2026-11-25 |  |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 53412 | 7695 | Python | 2026-12-21 | 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23733 | 2287 | Python | 2026-12-21 | Automate browser based workflows with AI |
 | [slickdaddyy/gamehub-oss](https://github.com/slickdaddyy/gamehub-oss) 🗄️ | 1100 | 49 | Smali | 2026-01-07 | privacy oriented gamehub |
 | [SoFriendly/orca](https://github.com/SoFriendly/orca) | 83 | 4 | TypeScript | 2026-12-08 | Orca is a workspace for vibe coding built upon the principals of tracking what the agent changes and only keeping what you want |
-| [stablyai/orca](https://github.com/stablyai/orca) | 198483 | 12844 | TypeScript | 2026-12-20 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 201845 | 13090 | TypeScript | 2026-12-21 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
 | [Statecraft-Labs/isometric-cities](https://github.com/Statecraft-Labs/isometric-cities) | 91 | 12 | Python | 2026-11-18 | Make isometric city maps on Apple Silicon with your coding agent. DC and Edinburgh examples, local models, interactive explorers and films. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 54360 | 10681 | Rust | 2026-12-19 | Craft Anything: understand how any software works, and craft your own. |
-| [Subhan-code/Amicro--Micro-transitions-](https://github.com/Subhan-code/Amicro--Micro-transitions-) | 2918 | 129 | TypeScript | 2026-11-17 |  |
-| [sybil-solutions/canvi](https://github.com/sybil-solutions/canvi) | 255 | 23 | JavaScript | 2026-12-11 | A canvas for a tailnet: agents publish, people edit and comment |
-| [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 563 | 189 | Python | 2026-12-20 | Local AI registry: one validated recipe per machine, with the evidence attached |
-| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | 1592 | 163 | Python | 2026-11-21 | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task |
-| [sylirre/ghostty-android-terminal](https://github.com/sylirre/ghostty-android-terminal) | 40 | 10 | Java | 2026-10-30 | Linux shell for Android OS, backed by ARM64 userspace emulator and Ghostty lib. |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 22334 | 3249 | Rust | 2026-12-20 | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. |
-| [tenfoldmarc/video-edit-skill](https://github.com/tenfoldmarc/video-edit-skill) | 221 | 42 | Python | 2026-10-15 | Claude Code skill: turn raw talking-head clips into a finished, premium Instagram reel |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 2491 | 217 | Rust | 2026-12-21 | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 54687 | 10726 | Rust | 2026-12-21 | Craft Anything: understand how any software works, and craft your own. |
+| [Subhan-code/Amicro--Micro-transitions-](https://github.com/Subhan-code/Amicro--Micro-transitions-) | 2920 | 130 | TypeScript | 2026-11-17 |  |
+| [sybil-solutions/canvi](https://github.com/sybil-solutions/canvi) | 259 | 23 | JavaScript | 2026-12-11 | A canvas for a tailnet: agents publish, people edit and comment |
+| [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 563 | 189 | Python | 2026-12-21 | Local AI registry: one validated recipe per machine, with the evidence attached |
+| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | 1616 | 165 | Python | 2026-11-21 | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task |
+| [sylirre/ghostty-android-terminal](https://github.com/sylirre/ghostty-android-terminal) | 39 | 10 | Java | 2026-10-30 | Linux shell for Android OS, backed by ARM64 userspace emulator and Ghostty lib. |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 22465 | 3280 | Rust | 2026-12-21 | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. |
+| [tenfoldmarc/video-edit-skill](https://github.com/tenfoldmarc/video-edit-skill) | 222 | 42 | Python | 2026-10-15 | Claude Code skill: turn raw talking-head clips into a finished, premium Instagram reel |
 | [Theblackcat98/anatomy-threejs](https://github.com/Theblackcat98/anatomy-threejs) | 1 | 0 | JavaScript | 2026-11-30 | Interactive 3D technical figures in Three.js with cel-shaded four-tone ramps, silhouette outlines, kinematic readouts, and the agent skill that builds them. |
 | [Theblackcat98/droid-harness](https://github.com/Theblackcat98/droid-harness) | 2 | 0 | Python | 2026-12-14 |  |
-| [Theblackcat98/github-stars](https://github.com/Theblackcat98/github-stars) | 1 | 0 | HTML | 2026-12-19 | My GitHub stars, kept up to date by a daily workflow |
+| [Theblackcat98/github-stars](https://github.com/Theblackcat98/github-stars) | 1 | 0 | HTML | 2026-12-20 | My GitHub stars, kept up to date by a daily workflow |
 | [Theblackcat98/pomodoro](https://github.com/Theblackcat98/pomodoro) | 1 | 0 | Go | 2026-11-30 | TUI Pomodoro timer built to exercise a terminal UI toolkit's full feature set. |
-| [theblazehen/awesome-tern](https://github.com/theblazehen/awesome-tern) | 368 | 69 | Python | 2026-12-20 | A curated list of plugins, apps, tools and resources for Tern, Stencil's Rust-native neoterminal |
-| [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 10382 | 816 | Rust | 2026-12-20 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 17586 | 1995 | C++ | 2026-12-20 | Open an app. You're in iOS. |
+| [theblazehen/awesome-tern](https://github.com/theblazehen/awesome-tern) | 379 | 71 | Python | 2026-12-21 | A curated list of plugins, apps, tools and resources for Tern, Stencil's Rust-native neoterminal |
+| [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 10498 | 824 | Rust | 2026-12-21 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 18211 | 2071 | C++ | 2026-12-21 | Open an app. You're in iOS. |
 | [ToFpon/Nautilus-Extensions](https://github.com/ToFpon/Nautilus-Extensions) | 49 | 4 | Python | 2026-11-01 | Nautilus Extensions |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 29030 | 6080 |  | 2026-12-14 | LIST OF ALL MY JAILBREAKS |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 29202 | 6104 |  | 2026-12-14 | LIST OF ALL MY JAILBREAKS |
 | [togg53192-cmd/recon](https://github.com/togg53192-cmd/recon) | 64 | 17 | Python | 2026-03-28 | OSINT aggregator using publicly available tools and external tools ( optional ) like blackbird, sherlock to give the best result |
-| [TripoGrowthLab/awesome-astra-prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) | 458 | 40 | JavaScript | 2026-12-16 | 200+ Curated GPT-6 Astra prompts and 3D examples for games, Blender scenes and interactive worlds. 14 languages, previews and source links. Updated twice daily. Curated by Tripo. |
-| [trycua/cua](https://github.com/trycua/cua) | 36523 | 2763 | Rust | 2026-12-20 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 112664 | 7747 | JavaScript | 2026-12-20 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| [TripoGrowthLab/awesome-astra-prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) | 463 | 40 | JavaScript | 2026-12-16 | 200+ Curated GPT-6 Astra prompts and 3D examples for games, Blender scenes and interactive worlds. 14 languages, previews and source links. Updated twice daily. Curated by Tripo. |
+| [trycua/cua](https://github.com/trycua/cua) | 36690 | 2789 | Rust | 2026-12-21 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 113004 | 7772 | JavaScript | 2026-12-21 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
 | [Tudmotu/gnome-shell-extension-clipboard-indicator](https://github.com/Tudmotu/gnome-shell-extension-clipboard-indicator) | 1333 | 285 | JavaScript | 2026-11-14 | The most popular clipboard manager for GNOME, with over 2M downloads |
 | [unclecode/claude-compress](https://github.com/unclecode/claude-compress) | 6 | 1 | Python | 2025-12-27 | Claude Code /compress command - compress chat sessions |
 | [velloo-design/velloo](https://github.com/velloo-design/velloo) | 15 | 12 | TypeScript | 2026-12-17 | The open-source design canvas your coding agent works in. Explore directions with mood boards and mocks, decide with your team, and build the one you choose from your app's own components. Local-first, for Claude Code, Codex, Cursor and any MCP client. |
-| [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38310 | 4540 |  | 2026-12-15 | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 35650 | 6068 | Python | 2026-12-18 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
-| [webstonehq/tuxedo](https://github.com/webstonehq/tuxedo) | 1928 | 106 | Rust | 2026-12-14 | A fast, keyboard-driven terminal UI for todo.txt. |
-| [WeZZard/antigravity-flow](https://github.com/WeZZard/antigravity-flow) | 327 | 33 |  | 2026-11-21 | Antigravity plugin for Google Flow powered by Antigravity's built-in browser |
+| [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38433 | 4555 |  | 2026-12-21 | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 38372 | 6474 | Python | 2026-12-21 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
+| [webstonehq/tuxedo](https://github.com/webstonehq/tuxedo) | 1929 | 108 | Rust | 2026-12-21 | A fast, keyboard-driven terminal UI for todo.txt. |
+| [WeZZard/antigravity-flow](https://github.com/WeZZard/antigravity-flow) | 328 | 33 |  | 2026-11-21 | Antigravity plugin for Google Flow powered by Antigravity's built-in browser |
 | [williamchange/material-maker-mobile](https://github.com/williamchange/material-maker-mobile) | 39 | 3 | GDScript | 2026-12-15 | unofficial android material maker builds with touch support |
-| [windoliver/deepbuild](https://github.com/windoliver/deepbuild) | 3 | 0 | TypeScript | 2026-12-20 | Where your agents show, not tell. Describe it, and your agents show you films, figures, 3D scenes and a live map of their work, checked before you see it. Agent-native and local-first. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 33842 | 2580 | Rust | 2026-12-14 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
-| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 3309 | 252 | JavaScript | 2026-12-19 | An Agent Skill for making pixel art games and animations |
-| [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | 465 | 47 | JavaScript | 2026-12-09 | Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene |
-| [your-moon/tern](https://github.com/your-moon/tern) | 77 | 7 | Rust | 2026-12-14 | A fast, low-memory SSH terminal built with Rust and GPUI |
-| [Yu-369/VibeCurb](https://github.com/Yu-369/VibeCurb) | 1032 | 65 | JavaScript | 2026-08-05 | VibeCurb - Injects taste into AI workflows to stop agents from generating boring, AI slop. |
-| [yusen-dev/living-ascii](https://github.com/yusen-dev/living-ascii) | 918 | 38 | JavaScript | 2026-11-04 | Bring a still image to life as a seamless ASCII loop — hundreds of thousands of strands swaying like a school of fish, with ASCII glyphs that turn with them. three.js + custom shaders. |
-| [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | 82822 | 9345 | Python | 2026-12-08 | ALL IN ONE Hacking Tool For Hackers |
-| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | 10864 | 657 | TypeScript | 2026-12-20 | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop |
+| [windoliver/deepbuild](https://github.com/windoliver/deepbuild) | 3 | 0 | TypeScript | 2026-12-21 | Where your agents show, not tell. Describe it, and your agents show you films, figures, 3D scenes and a live map of their work, checked before you see it. Agent-native and local-first. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 35177 | 2694 | Rust | 2026-12-21 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
+| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 3375 | 255 | JavaScript | 2026-12-19 | An Agent Skill for making pixel art games and animations |
+| [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | 469 | 48 | JavaScript | 2026-12-09 | Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene |
+| [your-moon/tern](https://github.com/your-moon/tern) | 77 | 7 | Rust | 2026-12-21 | A fast, low-memory SSH terminal built with Rust and GPUI |
+| [Yu-369/VibeCurb](https://github.com/Yu-369/VibeCurb) | 1033 | 65 | JavaScript | 2026-08-05 | VibeCurb - Injects taste into AI workflows to stop agents from generating boring, AI slop. |
+| [yusen-dev/living-ascii](https://github.com/yusen-dev/living-ascii) | 920 | 39 | JavaScript | 2026-11-04 | Bring a still image to life as a seamless ASCII loop — hundreds of thousands of strands swaying like a school of fish, with ASCII glyphs that turn with them. three.js + custom shaders. |
+| [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | 82860 | 9349 | Python | 2026-12-08 | ALL IN ONE Hacking Tool For Hackers |
+| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | 10869 | 658 | TypeScript | 2026-12-21 | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop |
 
 </details>
 <!-- STARS:END -->
